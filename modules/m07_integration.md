@@ -1,9 +1,11 @@
 # Module 07 — Batch Integration
 
 ## When to use
+
 When donor/site/chemistry drives clusters or embeddings. Integrate **before** clustering and DE; never integrate away biological condition.
 
 ## Decisions
+
 | Situation | Python | R |
 |---|---|---|
 | Fast, PCA-level correction | Harmony (`sc.external.pp.harmony_integrate`) | `HarmonyIntegration` |
@@ -18,6 +20,7 @@ When donor/site/chemistry drives clusters or embeddings. Integrate **before** cl
 - Do not integrate across **conditions** unless required — it can erase the effect you want to test.
 
 ## Python template (scanpy)
+
 ```python
 import scanpy as sc
 
@@ -38,6 +41,7 @@ sc.tl.ingest(adata_query, adata_ref, obs="cell_type")
 ```
 
 ## R template (Seurat v6)
+
 ```r
 # split layers by batch, then integrate
 obj[["RNA"]] <- split(obj[["RNA"]], f = obj$sample)
@@ -56,6 +60,7 @@ obj <- RunUMAP(obj, reduction = "harmony", dims = 1:30)
 ```
 
 ## Data experience / pitfalls
+
 - Over-integration: rare populations collapse into neighbours. Check per-cell-type marker expression after integration.
 - Under-integration: batch still visible in UMAP and in cluster composition. Check `DimPlot(split.by=)` / batch entropy.
 - scVI needs raw counts and a discrete `batch_key`; continuous covariates go in `continuous_covariate_keys`.
@@ -64,6 +69,7 @@ obj <- RunUMAP(obj, reduction = "harmony", dims = 1:30)
 - `ingest` is asymmetric: reference must cover query cell types; absent types map incorrectly.
 
 ## Acceptance checks
+
 - [ ] UMAP colored by batch shows mixing; colored by cell type shows separation.
 - [ ] Cluster composition per batch inspected (no donor-only clusters).
 - [ ] Marker genes for key populations still detectable post-integration.
@@ -73,6 +79,7 @@ obj <- RunUMAP(obj, reduction = "harmony", dims = 1:30)
 ## Parameter reference (source-level)
 
 ### `sc.pp.harmony_integrate` (Scanpy 1.13 signature)
+
 `harmony_integrate(adata, batch, *, use=None, out=False, dtype=float64, flavor='harmony2', n_clusters=None, max_iter_harmony=10, max_iter_clustering=None, tol_harmony=None, tol_clustering=None, sigma=0.1, theta=2.0, tau=0, ridge_lambda=1.0, alpha=0.2, batch_prune_threshold=1e-05, correction_method='fast', block_proportion=0.05, stop_rule='reference_record', seeding=None, seeding_lloyd_steps=0, seeding_cells_per_cluster=None, penalty_combine='product', recompute_counts=True, low_memory=False, rng=None)`
 
 | Param | Default | Effect / guidance |
@@ -91,6 +98,7 @@ obj <- RunUMAP(obj, reduction = "harmony", dims = 1:30)
 Output: `obsm["X_pca_harmony"]` (or `key_added`-style name in newer versions). Old PCA retained.
 
 ### `sc.pp.neighbors`
+
 `neighbors(adata, n_neighbors=15, n_pcs=None, *, distances=None, use=None, use_rep=None, knn=True, method='umap', transformer=None, metric=None, metric_kwds={}, rng=None, key_added=None, copy=False)`
 
 | Param | Default | Guidance |
@@ -105,6 +113,7 @@ Output: `obsm["X_pca_harmony"]` (or `key_added`-style name in newer versions). O
 | `key_added` | `None` | store under `uns[key_added]` for multiple graphs |
 
 ### `sc.tl.ingest` (asymmetric mapping)
+
 `ingest(adata, adata_ref, *, obs=None, embedding_method=('umap','pca'), labeling_method='knn', neighbors_key=None, inplace=True, **kwargs)`
 
 | Param | Default | Guidance |
@@ -117,6 +126,7 @@ Output: `obsm["X_pca_harmony"]` (or `key_added`-style name in newer versions). O
 | `neighbors_key` | `None` | reuse an existing neighbor graph |
 
 ### `sc.external.pp.bbknn`
+
 `bbknn(adata, *, batch_key='batch', use_rep='X_pca', approx=True, use_annoy=True, metric='euclidean', neighbors_within_batch=3, n_pcs=50, trim=None, annoy_n_trees=10, pynndescent_n_neighbors=30, use_faiss=True, set_op_mix_ratio=1.0, local_connectivity=1, **kwargs)`
 
 | Param | Default | Guidance |
@@ -129,6 +139,7 @@ Output: `obsm["X_pca_harmony"]` (or `key_added`-style name in newer versions). O
 | `trim` | `None` | trim batch edges (e.g. `10`) for very unbalanced batches |
 
 ### `IntegrateLayers` (Seurat v5/v6)
+
 `IntegrateLayers(object, method, orig.reduction = "pca", new.reduction = "integrated", normalization.method = "LogNormalize", features = NULL, layers = NULL, verbose = TRUE, ...)`
 
 | Param | Default | Guidance |
@@ -144,13 +155,16 @@ Output: `obsm["X_pca_harmony"]` (or `key_added`-style name in newer versions). O
 Post-step: `JoinLayers(obj[["RNA"]])`; then `FindNeighbors(reduction = new.reduction)`, `FindClusters`, `RunUMAP(reduction = new.reduction)`.
 
 ### Decision thresholds
+
 - Harmony `theta` 2 → 4 when batch mixing is insufficient; stop increasing once marker expression collapses.
 - `neighbors_within_batch` 3 → 5 when one batch dominates composition.
 - Integration is only warranted if batch explains a large share of variance; test with `DimPlot(split.by=)` before paying the cost.
 
 ## API quick reference
+
 Python: `sc.external.pp.harmony_integrate`, `sc.pp.bbknn`, `scvi.model.SCVI/SCANVI`, `sc.tl.ingest`, `sca.models.SCVI`.
 R: `IntegrateLayers`, `HarmonyIntegration`, `CCAIntegration`, `RPCAIntegration`, `scVIIntegration`, `JoinLayers`, `MapQuery`, `RunAzimuth`.
 
 ## Connects to
+
 - m05 clustering, m06 annotation, m15 scale (scVI on large data), reference/seurat_api.md.

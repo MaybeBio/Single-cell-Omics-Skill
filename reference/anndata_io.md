@@ -1,6 +1,7 @@
 # AnnData IO Quick Reference
 
 ## Object slots
+
 | Slot | Shape | Holds |
 |---|---|---|
 | `X` | n_obs × n_vars | working matrix (counts or normalized) |
@@ -14,6 +15,7 @@
 Subsetting returns a **view**; mutating a view auto-copies. String index = `.loc`, integer = `.iloc`.
 
 ## Reading / writing
+
 | Task | Call |
 |---|---|
 | 10x dir | `sc.read_10x_mtx(dir, var_names="gene_symbols")` |
@@ -28,11 +30,13 @@ Subsetting returns a **view**; mutating a view auto-copies. String index = `.loc
 | accessor refs | `from anndata.acc import A; A.obsm["pca"][:, 0]` |
 
 ## On-disk encoding (h5ad / zarr)
+
 Root group `encoding-type="anndata"`; children tag `array`, `csr_matrix`/`csc_matrix`, `dataframe` (`_index`, `column-order`), `categorical` (`categories`,`codes`,`ordered`), `string-array`, `nullable-*` (`values`,`mask`), `dict`, `awkward-array`, `accessor`.
 
 Zarr v3: consolidated metadata by default (store immutable); mutate with `zarr.open_group(..., use_consolidated=False)` then `zarr.consolidate_metadata()`.
 
 ## Interoperability
+
 | Language | Library |
 |---|---|
 | R | anndataR (h5ad + zarr → Seurat/SCE), zellkonverter |
@@ -41,6 +45,7 @@ Zarr v3: consolidated metadata by default (store immutable); mutate with `zarr.o
 | Rust | anndata-rs |
 
 ## Practical rules
+
 - Save `layers["counts"]` immediately after loading.
 - Prefer zarr for large/remote; h5ad for single-file exchange.
 - Materialize lazy `obs`/`var` (`to_memory()`) before scanpy.

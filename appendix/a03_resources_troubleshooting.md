@@ -1,6 +1,7 @@
 # Appendix A3 — Atlases, Benchmarks & Troubleshooting
 
 ## Atlases & references
+
 | Need | Resource |
 |---|---|
 | Immune cell types | CellTypist `Immune_All_Low/High` |
@@ -10,6 +11,7 @@
 | Reference mapping | Azimuth references (Seurat); scArches models |
 
 ## Benchmarks (choose before adopting a method)
+
 | Task | Benchmark |
 |---|---|
 | Integration | scIB (Bio 0.6 / Batch 0.4), scib-metrics |
@@ -18,6 +20,7 @@
 | ATAC | scATAC-benchmarking |
 
 ## Troubleshooting map
+
 | Symptom | Likely cause | Fix |
 |---|---|---|
 | Clusters track donor | No integration / over-integration | m07; check batch entropy |
@@ -33,10 +36,12 @@
 | ADT clusters donor-driven | No ADT batch correction | Harmony on ADT PCA (m13) |
 
 ## Data-hygiene rules
+
 - Record versions (scanpy/anndata/Seurat, reference DBs) in `uns`/`misc`.
 - Keep raw counts immutable; every transform is a new layer.
 - Fixed seeds for Leiden/UMAP/DE.
 - One notebook per stage, outputs saved to disk (`.h5ad`/`.rds`), not only in memory.
 
 ## Connects to
+
 - All modules; m15 ecosystem choice.

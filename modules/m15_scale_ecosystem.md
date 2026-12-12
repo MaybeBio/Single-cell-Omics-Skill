@@ -1,9 +1,11 @@
 # Module 15 — Large-Scale Data, IO & Ecosystem Choice
 
 ## When to use
+
 Datasets that exceed RAM (~>1M cells), cloud/remote data, or when choosing the ecosystem (Python vs R) and acceleration path.
 
 ## Decisions
+
 - **Format**: zarr + `read_lazy` (Python) is the scalable default; `.h5ad` for exchange; `.rds` for R-only.
 - **Out-of-core**:
   - Python: dask-backed `X`, `AnnCollection`/`annbatch.Loader`, incremental PCA.
@@ -14,6 +16,7 @@ Datasets that exceed RAM (~>1M cells), cloud/remote data, or when choosing the e
 - Validate scalability decisions: runtime, peak RAM, and result stability against a full-data subset.
 
 ## Python template (zarr + lazy + AnnCollection)
+
 ```python
 import anndata as ad, zarr, scanpy as sc
 from anndata.experimental import read_lazy
@@ -39,6 +42,7 @@ rsc.tl.leiden(adata, resolution=0.5)
 ```
 
 ## R template (BPCells + sketch)
+
 ```r
 library(Seurat); library(BPCells)
 
@@ -61,6 +65,7 @@ obj <- ProjectData(object = obj, assay = "RNA",
 ```
 
 ## Data experience / pitfalls
+
 - `read_lazy` gives lazy `obs`/`var`: materialize them before scanpy calls.
 - dask + scipy.sparse is fragile; go through scanpy/anndata or densify per chunk.
 - Sketching changes cluster resolution: re-tune resolution on the sketch.
@@ -69,6 +74,7 @@ obj <- ProjectData(object = obj, assay = "RNA",
 - Benchmark claims (10x) depend on threads: `setThreads()` (Seurat v6) / `OMP_NUM_THREADS`.
 
 ## Acceptance checks
+
 - [ ] Peak RAM and runtime recorded; pipeline completes without full in-memory load.
 - [ ] Sketch-based clusters validated against a full-data subset (ARI or label agreement).
 - [ ] Lazy `obs`/`var` materialized before analysis.
@@ -76,8 +82,10 @@ obj <- ProjectData(object = obj, assay = "RNA",
 - [ ] Integration benchmarked with scIB when method choice is contested.
 
 ## API quick reference
+
 Python: `ad.experimental.read_lazy`, `read_elem_lazy`, `AnnCollection`, `annbatch.Loader`, `IncrementalPCA`, `rapids_singlecell`, `scib-metrics`.
 R: `BPCells::open_matrix_dir`, `SketchData`, `ProjectData`, `setThreads`, `future`/`BiocParallel`.
 
 ## Connects to
+
 - m01 IO, m07 integration, m12 spatial, appendix/a03 resources.

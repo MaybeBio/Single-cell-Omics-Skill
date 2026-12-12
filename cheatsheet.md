@@ -1,6 +1,7 @@
 # Cheatsheet — Decisions, Thresholds, Defaults
 
 ## Standard pipeline (pick one ecosystem)
+
 ```
 load → QC(per sample) → doublets → normalize → HVG → PCA
 → [integrate] → neighbors → cluster(sweep) → annotate
@@ -8,6 +9,7 @@ load → QC(per sample) → doublets → normalize → HVG → PCA
 ```
 
 ## Thresholds
+
 | Metric | Default | Notes |
 |---|---|---|
 | min genes/cell | 100–200 | permissive first |
@@ -25,6 +27,7 @@ load → QC(per sample) → doublets → normalize → HVG → PCA
 | Pearson residuals | theta=100, clip=±√n | dense output |
 
 ## Method pickers
+
 | Question | Pick |
 |---|---|
 | Condition DE | pseudobulk + DESeq2 |
@@ -45,6 +48,7 @@ load → QC(per sample) → doublets → normalize → HVG → PCA
 | Large data | zarr+dask / BPCells+sketch |
 
 ## Ecosystem translation
+
 | Task | scanpy | Seurat |
 |---|---|---|
 | normalize | `normalize_total`+`log1p` | `NormalizeData` / `SCTransform` |
@@ -58,6 +62,7 @@ load → QC(per sample) → doublets → normalize → HVG → PCA
 | DE | PyDESeq2 | `FindMarkers(test.use="DESeq2")` |
 
 ## Red flags → fix
+
 | Signal | Cause | Action |
 |---|---|---|
 | clusters by donor | no integration | m07 |

@@ -1,9 +1,11 @@
 # Module 11 — Gene Regulatory Networks & Cell–Cell Communication
 
 ## When to use
+
 Mechanistic hypotheses: which TFs drive a state (GRN), which ligand–receptor pairs plausibly connect cell types (CCC).
 
 ## Decisions
+
 - **GRN**: SCENIC 3-step (co-expression → motif pruning → AUCell activity). Run **per condition/sample** or on integrated data with batch as covariate — never across confounded batches.
 - Multiome (RNA+ATAC): SCENIC+ / FigR for enhancer-driven regulons.
 - **CCC**: ligand–receptor methods answer *plausibility* (LIANA consensus, CellPhoneDB); NicheNet answers *functional activity* (ligand predicts receiver DE). Run both and intersect.
@@ -12,6 +14,7 @@ Mechanistic hypotheses: which TFs drive a state (GRN), which ligand–receptor p
 - Treat outputs as ranked hypotheses; validate with perturbation/orthogonal data.
 
 ## Python template (LIANA + NicheNet)
+
 ```python
 import liana as li
 import scanpy as sc
@@ -28,6 +31,7 @@ from nichenetpy import NicheNet  # or use the R nichenetr via rpy2
 ```
 
 ## R template (SCENIC + NicheNet)
+
 ```r
 library(SCENIC); library(nichenetr)
 
@@ -48,6 +52,7 @@ ligand_activities <- predict_ligand_activities(
 ```
 
 ## Data experience / pitfalls
+
 - Co-expression is confounded by cell type and batch: SCENIC on all cells recovers lineage markers as "regulons".
 - Regulon activity (AUCell) is relative; compare within a run, and check regulon size.
 - LIANA aggregate ranks are not p-values; use `specificity`/`magnitude` and expression filters.
@@ -56,6 +61,7 @@ ligand_activities <- predict_ligand_activities(
 - CCC methods disagree; consensus + intersection is the robust default.
 
 ## Acceptance checks
+
 - [ ] SCENIC run per condition/batch; regulons size-filtered and listed.
 - [ ] Regulon activity validated against known TF targets.
 - [ ] CCC: expressed-gene filter applied; consensus across ≥2 methods.
@@ -63,8 +69,10 @@ ligand_activities <- predict_ligand_activities(
 - [ ] Top candidates reported with method, score, and caveats.
 
 ## API quick reference
+
 Python: `li.mt.rank_aggregate`, `li.pl.dotplot`, `pyscenic grn/ctx/aucell`, `scenicplus`, `squidpy.gr.ligrec`.
 R: `SCENIC::runSCENIC_*`, `AUCell`, `nichenetr::predict_ligand_activities`, `CellChat`, `FigR`.
 
 ## Connects to
+
 - m08 DE (receiver genes), m09 gene sets, m12 spatial CCC, appendix/a01 ATAC (SCENIC+).

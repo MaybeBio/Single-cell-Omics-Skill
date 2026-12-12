@@ -1,9 +1,11 @@
 # Module 08 — Differential Expression & Composition
 
 ## When to use
+
 Comparing conditions, genotypes, or cell types. The unit of analysis decides validity: **pseudobulk per sample** for condition effects, per-cell tests only for cell-type identity questions.
 
 ## Decisions
+
 - **Condition comparison** → pseudobulk counts per `sample × cell type`, then DESeq2/edgeR/limma-voom. Per-cell tests cause pseudoreplication and inflated significance.
 - **Cell-type markers** → per-cell tests are acceptable (Wilcoxon), because cells within one donor are the natural unit for "is this gene higher in this type".
 - **Composition** → scCODA (Python) / `speckle`/`propeller` (R); proportions are compositional, don't use t-tests on percentages.
@@ -12,6 +14,7 @@ Comparing conditions, genotypes, or cell types. The unit of analysis decides val
 - Multiple testing: BH-FDR; report effect size (`log2FC`) and `pct.1/pct.2`, not just p.
 
 ## Python template (scanpy + decoupler + PyDESeq2)
+
 ```python
 import scanpy as sc, decoupler as dc
 from pydeseq2.dds import DeseqDataSet
@@ -39,6 +42,7 @@ import sccoda.model as model
 ```
 
 ## R template (Seurat + DESeq2)
+
 ```r
 # per-cell markers
 all.markers <- FindAllMarkers(obj, only.pos = TRUE, min.pct = 0.25,
@@ -55,6 +59,7 @@ de <- FindMarkers(pseudo, ident.1 = "stim", ident.2 = "ctrl",
 ```
 
 ## Data experience / pitfalls
+
 - `FindMarkers` default `test.use="wilcox"` treats cells as replicates — fine for identity, wrong for condition.
 - Pseudobulk with <10 cells per sample × type is noise; filter or merge.
 - Batch and condition confounded (each donor one condition) ⇒ no valid condition test; report this.
@@ -63,6 +68,7 @@ de <- FindMarkers(pseudo, ident.1 = "stim", ident.2 = "ctrl",
 - Report `avg_log2FC` sign conventions: Seurat = group1 vs group2; scanpy = group vs rest.
 
 ## Acceptance checks
+
 - [ ] Unit of analysis stated (cell vs sample) and matches the question.
 - [ ] ≥3 replicates per condition, or limitation documented.
 - [ ] Design formula includes donor/covariates; confounders checked.
@@ -72,6 +78,7 @@ de <- FindMarkers(pseudo, ident.1 = "stim", ident.2 = "ctrl",
 ## Parameter reference (source-level)
 
 ### `sc.tl.rank_genes_groups` (Scanpy 1.13 signature)
+
 `rank_genes_groups(adata, groupby, *, mask=None, use_raw=None, groups='all', reference='rest', n_genes=None, rankby_abs=False, pts=False, method='t-test', corr_method='benjamini-hochberg', tie_correct=False, use=None, mean_in_log_space=True, out=False, key_added=None, layer=None, mask_var=None, copy=False, **kwds)`
 
 | Param | Default | Effect / guidance |
@@ -91,10 +98,12 @@ de <- FindMarkers(pseudo, ident.1 = "stim", ident.2 = "ctrl",
 Note: default `method` is `t-test`; the book's recommended marker test is `wilcoxon`. For condition DE do **not** use this function on per-cell data.
 
 ### `sc.get.rank_genes_groups_df`
+
 `get.rank_genes_groups_df(adata, group, *, key='rank_genes_groups', pval_cutoff=None, log2fc_min=None, log2fc_max=None, gene_symbols=None)`
 Returns columns `names, scores, logfoldchanges, pvals, pvals_adj` (plus `pct_nz_*` when `pts=True`).
 
 ### `sc.pp.pseudobulk` (decoupler)
+
 `pseudobulk(adata, sample_col, groups_col=None, layer='counts', mode='sum', min_cells=10, min_counts=1000, ...)`
 
 | Param | Default | Guidance |
@@ -107,6 +116,7 @@ Returns columns `names, scores, logfoldchanges, pvals, pvals_adj` (plus `pct_nz_
 | `min_counts` | `1000` | drop low-depth profiles |
 
 ### `FindMarkers` (Seurat v6, default method)
+
 `FindMarkers(object, slot='data', cells.1=NULL, cells.2=NULL, features=NULL, logfc.threshold=0.1, test.use='wilcox', min.pct=0.01, min.diff.pct=-Inf, verbose=TRUE, only.pos=FALSE, max.cells.per.ident=Inf, random.seed=1, latent.vars=NULL, min.cells.feature=3, min.cells.group=3, fc.results=NULL, densify=FALSE, ...)`
 
 | Param | Default | Effect / guidance |
@@ -125,9 +135,11 @@ Returns columns `names, scores, logfoldchanges, pvals, pvals_adj` (plus `pct_nz_
 | `base` | `2` | log base for fold changes |
 
 ### `FindAllMarkers`
+
 Same core parameters plus `group.by = NULL` (metadata column) and `node = NULL` (cluster tree node); default `only.pos = FALSE`, so set `only.pos = TRUE` for markers.
 
 ### `AggregateExpression` (Seurat pseudobulk)
+
 `AggregateExpression(object, assays=NULL, features=NULL, return.seurat=FALSE, group.by='ident', add.ident=NULL, normalization.method='LogNormalize', scale.factor=10000, margin=1, verbose=TRUE, ...)`
 
 | Param | Default | Guidance |
@@ -139,6 +151,7 @@ Same core parameters plus `group.by = NULL` (metadata column) and `node = NULL` 
 | `margin` | `1` | aggregate over cells (rows) |
 
 ### PyDESeq2 (`DeseqDataSet` / `DeseqStats`)
+
 | Arg | Guidance |
 |---|---|
 | `counts` | samples × genes integer matrix (transpose AnnData if needed) |
@@ -148,13 +161,16 @@ Same core parameters plus `group.by = NULL` (metadata column) and `node = NULL` 
 | `DeseqStats(dds, contrast=[factor, test, ref])` | explicit contrast; `summary()` then `results_df` |
 
 ### Thresholds
+
 - Markers: `|log2FC| ≥ 0.25–0.5`, `pct.1 ≥ 0.1–0.25`, FDR < 0.05.
 - Condition DE: FDR < 0.05, `|log2FC| ≥ 0.5–1` (effect size first).
 - Replicates: ≥3 per condition; <3 → report descriptively.
 
 ## API quick reference
+
 Python: `sc.tl.rank_genes_groups`, `sc.get.rank_genes_groups_df`, `dc.pp.pseudobulk`, `DeseqDataSet`, `DeseqStats`, `sccoda`.
 R: `FindMarkers`, `FindAllMarkers`, `AggregateExpression`, `FindMarkers(test.use="DESeq2")`, `DESeq2`, `speckle::propeller`.
 
 ## Connects to
+
 - m03 normalization (counts for pseudobulk), m09 gene sets, m15 scale.

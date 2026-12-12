@@ -3,6 +3,7 @@
 Conventions: `sc.pp` transforms the matrix; `sc.tl` adds annotations; results live in `adata.obs/obsm/uns/obsp`; in-place unless `copy=True`.
 
 ## IO
+
 | Function | Purpose | Key args |
 |---|---|---|
 | `sc.read_10x_mtx` | 10x mtx dir | `var_names="gene_symbols"`, `cache` |
@@ -12,6 +13,7 @@ Conventions: `sc.pp` transforms the matrix; `sc.tl` adds annotations; results li
 | `adata.write_zarr` / `write_h5ad` | persist | `compat=` |
 
 ## Preprocessing (`sc.pp`)
+
 | Function | Output | Notes |
 |---|---|---|
 | `calculate_qc_metrics(adata, qc_vars=[...], log1p=True)` | `obs/var` metrics | |
@@ -29,6 +31,7 @@ Conventions: `sc.pp` transforms the matrix; `sc.tl` adds annotations; results li
 | `combat` / `scanorama_integrate` | corrected `X` | |
 
 ## Tools (`sc.tl`)
+
 | Function | Output |
 |---|---|
 | `umap()` / `tsne()` / `diffmap()` / `draw_graph()` | `obsm["X_*"]` |
@@ -43,6 +46,7 @@ Conventions: `sc.pp` transforms the matrix; `sc.tl` adds annotations; results li
 | `embedding_density(groupby=)` | `obs["*_density"]` |
 
 ## Extraction & metrics
+
 | Function | Purpose |
 |---|---|
 | `sc.get.rank_genes_groups_df(adata, group=)` | DE → DataFrame |
@@ -53,10 +57,13 @@ Conventions: `sc.pp` transforms the matrix; `sc.tl` adds annotations; results li
 | `sc.queries.mitochondrial_genes` | mito symbols by organism |
 
 ## Experimental
+
 `sc.experimental.pp.normalize_pearson_residuals`, `highly_variable_genes(flavor="pearson_residuals")`, `recipe_pearson_residuals` (dense output).
 
 ## Plotting (`sc.pl`)
+
 `dotplot`, `violin`, `stacked_violin`, `matrixplot`, `heatmap`, `tracksplot`, `umap/tsne/pca`, `embedding`, `paga`, `paga_path`, `dendrogram`, `correlation_matrix`, `rank_genes_groups_*` variants. `show=False` → Axes; `return_fig=True` → Figure; `ax=` to compose.
 
 ## Array support
+
 Most `pp/tl` accept ndarray, csr/csc; a subset accept dask (⚡ in docs). `flavor="seurat_v3"` with `batch_key` is not dask-supported.

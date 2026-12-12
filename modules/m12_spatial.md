@@ -1,9 +1,11 @@
 # Module 12 — Spatial Transcriptomics
 
 ## When to use
+
 Visium / Visium HD / Xenium / CosMx / MERFISH / Stereo-seq / Slide-seq. The **resolution tier** decides the pipeline before any tool choice.
 
 ## Decisions
+
 | Tier | Platforms | Core step |
 |---|---|---|
 | Spot (multi-cell) | Visium, Slide-seq, Curio | deconvolution (cell2location / RCTD) |
@@ -15,6 +17,7 @@ Visium / Visium HD / Xenium / CosMx / MERFISH / Stereo-seq / Slide-seq. The **re
 - Always check coordinate alignment and tissue orientation before analysis; rotate/flip errors are common.
 
 ## Python template (scanpy + squidpy)
+
 ```python
 import scanpy as sc, squidpy as sq
 
@@ -35,6 +38,7 @@ import cell2location
 ```
 
 ## R template (Seurat spatial)
+
 ```r
 library(Seurat); library(spacexr)
 
@@ -54,6 +58,7 @@ SpatialDimPlot(obj, group.by = "seurat_clusters")
 ```
 
 ## Data experience / pitfalls
+
 - Visium spot ≠ cell: never interpret per-spot DE as per-cell expression without deconvolution.
 - Coordinates must match barcode order; verify with `sq.pl.spatial_scatter` lowres image overlay.
 - Xenium/CosMx: segmentation errors create doublets/false cells; inspect cell area and transcript counts.
@@ -62,6 +67,7 @@ SpatialDimPlot(obj, group.by = "seurat_clusters")
 - `Read10X_Image` must load the correct resolution image (lowres for plotting, hires for coordinates).
 
 ## Acceptance checks
+
 - [ ] Coordinates align with H&E/immunofluorescence image.
 - [ ] QC metrics appropriate for spatial (counts per spot/cell, genes, area).
 - [ ] Deconvolution applied for spot-level data, with reference quality reported.
@@ -71,6 +77,7 @@ SpatialDimPlot(obj, group.by = "seurat_clusters")
 ## Parameter reference (source-level)
 
 ### `sc.read_visium` (Scanpy)
+
 `read_visium(path, genome=None, *, count_file='filtered_feature_bc_matrix.h5', library_id=None, load_images=True, source_image_path=None)`
 
 | Param | Default | Guidance |
@@ -82,6 +89,7 @@ SpatialDimPlot(obj, group.by = "seurat_clusters")
 | `source_image_path` | `None` | override the H&E image file |
 
 ### `squidpy.gr.spatial_neighbors`
+
 `spatial_neighbors(adata, spatial_key='spatial', coord_type='grid', n_neighs=6, n_rings=1, delaunay=False, radius=None, key_added='spatial', set_diag=False)`
 
 | Param | Default | Guidance |
@@ -94,6 +102,7 @@ SpatialDimPlot(obj, group.by = "seurat_clusters")
 | `key_added` | `'spatial'` | graph key in `obsp` |
 
 ### `squidpy.gr.nhood_enrichment`
+
 `nhood_enrichment(adata, cluster_key, *, n_perms=1000, n_jobs=1, seed=0, copy=False)`
 
 | Param | Default | Guidance |
@@ -106,6 +115,7 @@ SpatialDimPlot(obj, group.by = "seurat_clusters")
 Output: `uns[f"{cluster_key}_nhood_enrichment"]` with `zscore`, `count`, `pvalues`.
 
 ### `squidpy.gr.spatial_autocorr`
+
 `spatial_autocorr(adata, mode='moran', genes=None, *, layer=None, n_perms=100, n_jobs=1, copy=False)`
 
 | Param | Default | Guidance |
@@ -116,15 +126,18 @@ Output: `uns[f"{cluster_key}_nhood_enrichment"]` with `zscore`, `count`, `pvalue
 | `layer` | `None` | run on `X`; specify `"counts"`/`"lognorm"` deliberately |
 
 ### `squidpy.gr.co_occurrence`
+
 `co_occurrence(adata, cluster_key, intervals=50, *, n_splits=10, n_jobs=1, copy=False)` — quadrat-based co-occurrence of cluster pairs across distance intervals.
 
 ### `cell2location` (external; key params)
+
 - `RegressionModel(adata_ref, X_data, labels, n_hidden=128, dropout_rate=0.1, batch_key=...)` → `model.train(max_epochs=250)` → `export_posterior()` → cell-type signatures.
 - `Cell2location(adata_sp, cell_state_df=signatures, N_cells_per_location=30, detection_alpha=20)` → `train(max_epochs=30000)` → `export_posterior()`.
 - `N_cells_per_location` = expected cells per spot (Visium ≈ 20–40); `detection_alpha` 20 = technical noise prior.
 - Output: `obsm["q05_cell_abundance_w_sf"]` (5% quantile abundance, per cell type per spot).
 
 ### `Read10X_Image` (Seurat)
+
 `Read10X_Image(image.dir, image.name='tissue_lowres_image.png', assay='Spatial', slice='slice1', filter.matrix=TRUE, image.type='VisiumV2', cells=NULL)`
 
 | Param | Default | Guidance |
@@ -135,21 +148,26 @@ Output: `uns[f"{cluster_key}_nhood_enrichment"]` with `zscore`, `count`, `pvalue
 | `image.type` | `'VisiumV2'` | `VisiumV1` for older datasets |
 
 ### `SpatialFeaturePlot` / `SpatialDimPlot` (Seurat)
+
 `SpatialFeaturePlot(object, features, images=NULL, slice=NULL, combine=TRUE, pt.size.factor=1.6, alpha=1, ...)`; `SpatialDimPlot(object, group.by=NULL, label=FALSE, label.size=4, repel=TRUE, ...)`.
 `pt.size.factor` controls spot size; `alpha` reveals underlying H&E; `label=TRUE` annotates clusters on tissue.
 
 ### `spacexr` RCTD
+
 `create.RCTD(spatialRNA, reference, max_cores=4, test_mode=FALSE)` → `run.RCTD(rctd, doublet_mode='full'|'doublet'|'none', max_iter=30)` → `rctd@results$weights` (spot × cell type).
 
 ### Thresholds & checks
+
 - Visium: ≥500 counts/spot typical; low-count spots are edge/necrotic.
 - Moran's I: >0.3 + FDR <0.05 is a common SVG cutoff; report both analytic and permutation p-values.
 - nhood enrichment: |z| > 2 with FDR correction.
 - Deconvolution: report reference marker coverage and total abundance sanity per spot.
 
 ## API quick reference
+
 Python: `sc.read_visium`, `sq.gr.spatial_neighbors`, `sq.gr.nhood_enrichment`, `sq.gr.co_occurrence`, `sq.gr.spatial_autocorr`, `sq.pl.spatial_scatter`, `cell2location`.
 R: `Read10X_Image`, `CreateSeuratObject(assay="Spatial")`, `SpatialFeaturePlot`, `SpatialDimPlot`, `spacexr::create.RCTD`, `Banksy`.
 
 ## Connects to
+
 - m02 QC, m04 dimred, m07 integration (spatial + scRNA), m13 multimodal, appendix/a02.

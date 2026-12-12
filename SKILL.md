@@ -62,7 +62,9 @@ m01 data & IO → m02 QC/doublets → m03 normalize → m04 HVG/PCA
 ## Templates
 
 Python (`templates/py/`): `01_qc_normalize.py`, `02_cluster_annotate.py`, `03_integrate.py`, `04_de_pseudobulk.py`, `05_spatial.py`, `06_citeseq.py`, `07_airr.py`, `08_trajectory.py`.
+
 R (`templates/r/`): `01_qc_cluster.R`, `02_integrate.R`, `03_de_pseudobulk.R`, `04_spatial.R`, `05_multimodal.R`.
+
 Each script takes CLI args, prints what it wrote, and encodes the module's defaults.
 
 ## References & appendices

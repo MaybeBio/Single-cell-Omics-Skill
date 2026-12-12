@@ -311,7 +311,6 @@ Single-cell-Omics-Skill/          # v2：根目录即 skill（v1 已发布 relea
 │   ├── scRNA-seq/ (2 catalogs) · scATAC-seq/ · scHiC/ · spatial_omics/
 │   └── README.md
 ├── tools/                       # 文档抓取/体检脚本
-├── sc-best-practices/           # 原书源材料（16 章 .ipynb / .md）
 ├── CLAUDE.md · README.md
 ```
 

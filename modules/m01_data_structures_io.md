@@ -1,9 +1,11 @@
 # Module 01 — Data Structures & IO
 
 ## When to use
+
 Starting any project: read 10x output into AnnData / Seurat, attach metadata, keep raw counts, persist with the right format. Everything downstream depends on where `X`/`counts` live.
 
 ## Decisions
+
 - **Python**: AnnData is the contract. `X` = working matrix; `layers["counts"]` = raw counts; `obs`/`var` = metadata; `obsm` = embeddings/QC; `uns` = params.
 - **R**: Seurat object. v5+ uses **layers** (`pbmc[["RNA"]]$counts`), not slots; `DefaultAssay()` controls context; multi-assay = multimodal.
 - **File format**: zarr + `read_lazy` for large/remote (Python); `.rds` for R; `.h5ad` for cross-language (anndataR / zellkonverter).
@@ -11,6 +13,7 @@ Starting any project: read 10x output into AnnData / Seurat, attach metadata, ke
 - Use **Categorical** everywhere (Python) and factor (R) for group columns.
 
 ## Python template (scanpy / anndata)
+
 ```python
 import scanpy as sc, anndata as ad
 
@@ -33,6 +36,7 @@ adata.write_h5ad("data/adata.h5ad", compression="gzip")
 ```
 
 ## R template (Seurat v6)
+
 ```r
 library(Seurat); library(dplyr)
 setThreads(4)                          # v6 multithreading
@@ -52,6 +56,7 @@ saveRDS(obj, "data/obj.rds")
 ```
 
 ## Data experience / pitfalls
+
 - 10x `features.tsv.gz` has Ensembl IDs + symbols; choose `var_names="gene_symbols"` and dedupe.
 - `.h5ad` written by scanpy may not round-trip through Seurat without `zellkonverter`/`anndataR`; prefer zarr + `anndataR` for R↔Python.
 - In Seurat v5+, `GetAssayData(slot=)` is legacy; use `layer=` (`counts`, `data`, `scale.data`).
@@ -59,14 +64,17 @@ saveRDS(obj, "data/obj.rds")
 - AnnData integer index vs string index: constructor coerces to string; subset with strings (`loc`) and integers (`iloc`) accordingly.
 
 ## Acceptance checks
+
 - [ ] `adata.shape` / `dim(obj)` match expected cell × gene counts.
 - [ ] `adata.layers["counts"]` exists and equals the pre-normalization matrix (spot-check sums).
 - [ ] `obs`/`meta.data` has sample, donor, condition columns with no NAs.
 - [ ] Round-trip: write → read → shape and a gene's counts identical.
 
 ## API quick reference
+
 Python: `sc.read_10x_mtx`, `sc.read_10x_h5`, `sc.read_h5ad`, `sc.read_zarr`, `AnnData.write_zarr`, `obs_names_make_unique`, `var_names_make_unique`.
 R: `Read10X`, `Read10X_h5`, `CreateSeuratObject`, `CreateAssayObject`, `merge`, `JoinLayers`, `SplitObject`, `LayerData`, `Assays`, `DefaultAssay`.
 
 ## Connects to
+
 - m02 QC (needs raw counts), m15 scale (zarr/dask), reference/anndata_io.md, reference/seurat_api.md.

@@ -1,9 +1,11 @@
 # Module 04 — Feature Selection & Dimensionality Reduction
 
 ## When to use
+
 After normalization, before neighbors/clustering/integration: select informative genes, scale, run PCA, choose the number of components.
 
 ## Decisions
+
 - **HVG method**: `seurat_v3` (on raw counts, batch-aware) is the safe default; `cell_ranger` for 10x-like data; `pearson_residuals` when using residual normalization; `deviance` for well-behaved alternatives. R: `vst` (or SCT's built-in selection).
 - **Batch-aware HVG**: pass `batch_key` so genes variable only in one batch aren't over-weighted.
 - **Scale only the HVG** and only for PCA; cap values (`max_value=10`) to stop outliers dominating.
@@ -12,6 +14,7 @@ After normalization, before neighbors/clustering/integration: select informative
 - For integration, compute PCA **after** merging/splitting layers (R) or on the merged object with batch key (Python).
 
 ## Python template (scanpy)
+
 ```python
 import scanpy as sc
 
@@ -32,6 +35,7 @@ adata.varm["PCs"] = adata_hvg.varm["PCs"]
 ```
 
 ## R template (Seurat)
+
 ```r
 obj <- FindVariableFeatures(obj, selection.method = "vst", nfeatures = 2000)
 VariableFeaturePlot(obj)
@@ -43,6 +47,7 @@ DimHeatmap(obj, dims = 1:10, cells = 500, balanced = TRUE)
 ```
 
 ## Data experience / pitfalls
+
 - Selecting HVG on normalized `X` with `flavor="seurat_v3"` is wrong — that flavor expects counts; use `layer="counts"`.
 - Scaling the full matrix is memory-expensive and unnecessary; scale HVG only.
 - PCA on unscaled data is dominated by highly expressed genes.
@@ -51,14 +56,17 @@ DimHeatmap(obj, dims = 1:10, cells = 500, balanced = TRUE)
 - `npcs` must be ≥ the `dims` used later (`FindNeighbors(dims=1:30)` needs 30 PCs).
 
 ## Acceptance checks
+
 - [ ] HVG count as expected (default 2000) and marker genes present in the list.
 - [ ] PCA variance-ratio elbow identifiable; chosen `n_pcs` recorded.
 - [ ] PC1/PC2 plots show no single batch/QC metric driving the whole manifold.
 - [ ] `varm["PCs"]` / `Loadings` available for downstream.
 
 ## API quick reference
+
 Python: `sc.pp.highly_variable_genes`, `sc.pp.scale`, `sc.tl.pca`, `sc.pl.pca_variance_ratio`, `sc.pl.highly_variable_genes`.
 R: `FindVariableFeatures`, `VariableFeaturePlot`, `ScaleData`, `RunPCA`, `ElbowPlot`, `DimHeatmap`, `JackStraw` (optional).
 
 ## Connects to
+
 - m05 clustering, m07 integration, m15 scale (incremental PCA for out-of-core).

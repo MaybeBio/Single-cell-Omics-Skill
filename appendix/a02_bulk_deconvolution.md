@@ -1,15 +1,18 @@
 # Appendix A2 — Bulk Deconvolution
 
 ## When to use
+
 Bulk RNA-seq (or pseudo-bulk spatial spots) where cell-type proportions are needed. Requires a matched single-cell reference signature.
 
 ## Decisions
+
 - **Reference**: matched tissue/condition scRNA-seq, pseudobulked per cell type; check marker overlap before deconvolution.
 - **Methods**: MuSiC / Bisque (R), CIBERSORTx (web/container), AutoGeneS for signature selection; Tangram/cell2location for spatial.
 - Validate with simulated mixtures and independent proportions.
 - Cell-type signatures are condition-dependent: a disease reference may not fit healthy bulk.
 
 ## R template (MuSiC)
+
 ```r
 library(MuSiC); library(SingleCellExperiment)
 
@@ -20,6 +23,7 @@ props <- music_prop(bulk.mtx = bulk, sc.sce = sce,
 ```
 
 ## Python template (AutoGeneS + NNLS)
+
 ```python
 import autogenes as ag
 import pandas as pd
@@ -31,13 +35,16 @@ signature = ag.select(index=0)           # reduced gene signature
 ```
 
 ## Pitfalls & checks
+
 - Signatures from one platform rarely transfer cleanly to another (10x vs Smart-seq).
 - Proportions are relative and compositional; do not interpret absolute abundance.
 - Validate on held-out mixtures; report residuals.
 
 ## API quick reference
+
 R: `MuSiC::music_prop`, `Bisque`, `CIBERSORT`, `DWLS`.
 Python: `autogenes`, `tangram`, `cell2location`.
 
 ## Connects to
+
 - m12 spatial (spot deconvolution), m08 composition.

@@ -1,9 +1,11 @@
 # Module 03 — Normalization & Variance Stabilization
 
 ## When to use
+
 After QC. Choose the representation that downstream steps consume: log-normalized `X` for visualization/DE, Pearson residuals or SCT for variance stabilization, CLR/dsb for ADT.
 
 ## Decisions
+
 - **Default RNA**: `normalize_total(target_sum=1e4)` → `log1p`; keep raw in `layers["counts"]`.
 - **Variance-stabilized alternative**: analytic Pearson residuals (`sc.experimental.pp`, Lause 2021) or Seurat `SCTransform` (v2 flavor). Use when depth/mean-variance confounds matter; output is dense → subset HVG first.
 - **DE**: pseudobulk counts + DESeq2 is the reference; scran size factors are a valid alternative for per-cell DE.
@@ -12,6 +14,7 @@ After QC. Choose the representation that downstream steps consume: log-normalize
 - **Do not** scale before HVG/clustering selection; `scale` for PCA only.
 
 ## Python template (scanpy)
+
 ```python
 import scanpy as sc
 adata.layers["counts"] = adata.X.copy()
@@ -32,6 +35,7 @@ mu.prot.pp.dsb(mdata, mdata_raw, isotype_controls=["IgG1", "IgG2a"])
 ```
 
 ## R template (Seurat)
+
 ```r
 # log-normalize
 obj <- NormalizeData(obj, normalization.method = "LogNormalize", scale.factor = 1e4)
@@ -44,6 +48,7 @@ obj <- NormalizeData(obj, assay = "ADT", normalization.method = "CLR")
 ```
 
 ## Data experience / pitfalls
+
 - `target_sum` matters for cross-sample comparability: use the same value everywhere; 1e4 is CP10K, 1e6 is CPM.
 - Log-normalization inflates variance for highly expressed genes; HVG selection may then pick housekeeping genes — check `highly_variable_genes` plot.
 - Pearson residuals output is **dense**; on 1M cells, subset to 2–3k HVG before calling it, and tune `chunksize`.
@@ -52,14 +57,17 @@ obj <- NormalizeData(obj, assay = "ADT", normalization.method = "CLR")
 - Never re-normalize an already normalized matrix; re-load from `layers["counts"]`.
 
 ## Acceptance checks
+
 - [ ] Raw counts intact in `layers["counts"]` / `counts` layer.
 - [ ] Library-size distribution of normalized `X` is flat (no depth trend in PCA).
 - [ ] ADT normalized by dsb/CLR only; isotype controls excluded from downstream.
 - [ ] Pearson-residual / SCT run recorded in `uns`/`misc` with parameters.
 
 ## API quick reference
+
 Python: `sc.pp.normalize_total`, `sc.pp.log1p`, `sc.pp.scale`, `sc.experimental.pp.normalize_pearson_residuals`, `mu.prot.pp.dsb`, `mu.prot.pp.clr`.
 R: `NormalizeData`, `SCTransform`, `GetResidual`, `PercentageFeatureSet`, `NormalizeData(method="CLR")`.
 
 ## Connects to
+
 - m04 HVG/PCA, m08 DE (pseudobulk counts), m13 ADT normalization.

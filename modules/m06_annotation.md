@@ -1,9 +1,11 @@
 # Module 06 — Cell-Type Annotation
 
 ## When to use
+
 After clustering. Label clusters with marker genes, automated reference classifiers, or reference mapping — then validate agreement.
 
 ## Decisions
+
 - Run **at least two independent approaches**: (a) marker dotplot/manual, (b) automated (CellTypist / SingleR / Azimuth), and compare. Agreement = confidence; disagreement = investigate.
 - **CellTypist** (immune/general atlases) for Python; **SingleR** (Bioconductor) or **Azimuth** (Seurat) for R.
 - **scArches / reference mapping** when a matched scVI/Azimuth reference exists — gives labels + uncertainty.
@@ -12,6 +14,7 @@ After clustering. Label clusters with marker genes, automated reference classifi
 - Remove doublet-like clusters and low-quality clusters before naming.
 
 ## Python template (scanpy + CellTypist)
+
 ```python
 import scanpy as sc
 import celltypist
@@ -34,6 +37,7 @@ adata.obs["celltypist"] = pred.predicted_labels["majority_voting"]
 ```
 
 ## R template (Seurat + SingleR)
+
 ```r
 markers <- list(T = c("CD3D","CD3E"), B = c("MS4A1","CD79A"),
                 NK = c("GNLY","NKG7"), Mono = c("LYZ","CD14"))
@@ -54,6 +58,7 @@ obj$singler <- pred$labels
 ```
 
 ## Data experience / pitfalls
+
 - Automated models fail on tissues/ontologies they never saw: always inspect `conf_score`/`pruned.labels`.
 - CellTypist `majority_voting=True` smooths labels within over-clusters — good for naming, bad for detecting rare states.
 - Marker genes can be ambient: check co-expression with canonical markers and `pct` expressing.
@@ -61,6 +66,7 @@ obj$singler <- pred$labels
 - Annotation labels belong in `obs["cell_type"]` (categorical), never overwrite `leiden`.
 
 ## Acceptance checks
+
 - [ ] At least one marker dotplot supports each label.
 - [ ] ≥2 annotation methods compared; disagreements listed.
 - [ ] Automated confidence scores inspected; low-confidence clusters flagged.
@@ -68,8 +74,10 @@ obj$singler <- pred$labels
 - [ ] Final `cell_type` column is categorical and covers all cells.
 
 ## API quick reference
+
 Python: `sc.tl.rank_genes_groups`, `sc.get.rank_genes_groups_df`, `sc.pl.dotplot`, `sc.pl.rank_genes_groups_dotplot`, `celltypist.annotate`, `sc.tl.ingest`.
 R: `FindAllMarkers`, `FindMarkers`, `DotPlot`, `VlnPlot`, `SingleR`, `RunAzimuth`, `RenameIdents`, `Idents<-`.
 
 ## Connects to
+
 - m05 clustering, m07 integration (reference mapping), m08 DE.

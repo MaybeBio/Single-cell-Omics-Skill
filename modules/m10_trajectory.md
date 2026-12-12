@@ -1,9 +1,11 @@
 # Module 10 — Trajectory Inference & RNA Velocity
 
 ## When to use
+
 Developmental/transitional systems where ordering cells matters: differentiation, activation, cell-fate branching. Pseudotime is a **hypothesis about order**, not measured time.
 
 ## Decisions
+
 - **Linear/one-fate** → DPT (diffusion pseudotime) on the neighbor graph.
 - **Branching/multi-fate** → Palantir (needs terminal states) or Slingshot/Monocle3; PAGA for coarse topology.
 - **Directionality from splicing** → scVelo (dynamical mode preferred); needs spliced/unspliced counts (velocyto/alevin-fry/kb-python).
@@ -12,6 +14,7 @@ Developmental/transitional systems where ordering cells matters: differentiation
 - Cyclic processes are not well handled by DPT; use RNA velocity or specialized methods.
 
 ## Python template (scanpy + scVelo)
+
 ```python
 import scanpy as sc, numpy as np
 
@@ -34,6 +37,7 @@ scv.pl.velocity_embedding_stream(adata, color="cell_type")
 ```
 
 ## R template (Seurat + Monocle3)
+
 ```r
 library(monocle3); library(SeuratWrappers)
 
@@ -48,6 +52,7 @@ plot_cells(cds, color_cells_by = "pseudotime", label_cell_groups = FALSE)
 ```
 
 ## Data experience / pitfalls
+
 - Pseudotime is scale-free: values are only meaningful relative to the chosen root and graph.
 - UMAP geometry ≠ trajectory; compute on the graph/reduction used for neighbors.
 - DPT with a wrong root produces plausible-looking nonsense — justify the root.
@@ -56,6 +61,7 @@ plot_cells(cds, color_cells_by = "pseudotime", label_cell_groups = FALSE)
 - Disconnected graph components produce undefined pseudotime (infinite values).
 
 ## Acceptance checks
+
 - [ ] Root cells explicitly defined and biologically justified.
 - [ ] Pseudotime correlates with known marker progression.
 - [ ] Branch points align with detectable fate markers.
@@ -63,8 +69,10 @@ plot_cells(cds, color_cells_by = "pseudotime", label_cell_groups = FALSE)
 - [ ] Batch contribution to trajectory inspected.
 
 ## API quick reference
+
 Python: `sc.tl.paga`, `sc.pl.paga`, `sc.tl.dpt`, `sc.tl.diffmap`, `scv.pp.moments`, `scv.tl.recover_dynamics`, `scv.tl.velocity`, `scv.pl.velocity_embedding_stream`.
 R: `monocle3::learn_graph`, `order_cells`, `plot_cells`, `slingshot`, `SeuratWrappers::as.cell_data_set`.
 
 ## Connects to
+
 - m05 clustering, m06 annotation, m11 GRN, m15 scale.

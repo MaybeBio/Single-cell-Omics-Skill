@@ -34,19 +34,24 @@ Full texts live in `manuals/`; use them for exhaustive lists, citations, and alt
 | large data | rapids-singlecell, dask/zarr | BPCells, sketching | m15 |
 
 ## scATAC-seq: task → tool
+
 ArchR (default, R, >1M cells) · Signac (Seurat-native) · SnapATAC2 (Rust/Python, very large) · cisTopic (topic models) · chromVAR (TF activity) · FigR / SCENIC+ (RNA+ATAC GRN) · AMULET + scDblFinder (doublets) · scOpen (imputation). Preprocessing: TF-IDF + LSI, drop LSI-1.
 
 ## scHi-C: task → tool
+
 BandNorm (normalization) · Higashi / Fast-Higashi (imputation, clustering) · scHiCluster (imputation+clustering) · scGHOST (subcompartments) · SnapHiC2 / scGSLoop (loops) · DeDoc2 (TAD-like domains) · hickit (diploid 3D) · SimpleDiff (differential contacts). Sparse modality: impute before clustering.
 
 ## Spatial: task → tool
+
 Segmentation: Baysor, Cellpose. Domains: SpaGCN (histology-aware), STAGATE, BANKSY, PRECAST. SVG: Moran's I (`squidpy`), nnSVG, SpatialDE. Deconvolution: cell2location (best), RCTD (fast), Tangram (imputation). Neighbourhoods: `squidpy.gr.*`. Multi-section alignment: PASTE.
 
 ## How to use a catalog without drowning
+
 1. Start from the stage table above; open the catalog only when you need alternatives.
 2. In `seandavi`, search by task keyword (`doublet`, `trajectory`, `spatial`) — entries include paper links and language.
 3. In `mdozmorov` notes, use the Table of Contents; entries are grouped by pipeline stage and benchmark.
 4. Cross-check any candidate with `appendix/a03` benchmarks (scIB / pipeComp / scATAC-benchmarking) before adopting.
 
 ## Connects to
+
 - m01–m15 (stage modules), `appendix/a01` (ATAC), `appendix/a03` (benchmarks).

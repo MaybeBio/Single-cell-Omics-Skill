@@ -1,9 +1,11 @@
 # Module 14 — Adaptive Immune Receptor Repertoire (TCR/BCR)
 
 ## When to use
+
 10x V(D)J, AIRR-seq, or CITE-seq + VDJ. Goal: clonotypes, chain pairing, repertoire overlap, specificity, and AIR + gene expression jointly.
 
 ## Decisions
+
 - **Chain QC first**: `scirpy.pp.index_chains` / `ir.tl.chain_qc`; remove `multichain` (doublet-like) and decide on orphan chains.
 - **Clonotype definition**: identity (identical CDR3 nucleotide/AA) is strict; distance-based (TCRdist/TCRmatch) captures similar specificity. For BCR, SHM means identity is too strict → Dandelion with `hh_s5f`.
 - **Specificity**: database lookup (VDJdb/IEDB), distance clustering, or ML prediction (ERGO-II etc.). Run ≥2 and intersect; check predictor training bias.
@@ -12,6 +14,7 @@
 - TCR/BCR **distance clusters share specificity, not ancestry** — do not read them as lineage.
 
 ## Python template (scirpy)
+
 ```python
 import scirpy as ir
 import scanpy as sc
@@ -35,6 +38,7 @@ ir.pl.repertoire_overlap(adata, groupby="sample")
 ```
 
 ## R template (scRepertoire / Dandelion)
+
 ```r
 library(scRepertoire); library(SingleCellExperiment)
 
@@ -54,6 +58,7 @@ library(dandelion)
 ```
 
 ## Data experience / pitfalls
+
 - `multichain` cells are usually doublets; leaving them in inflates "public" clones.
 - CDR3 nucleotide vs amino-acid grouping changes clonotype counts; pick one and document it.
 - BCR SHM creates many near-identical clones; identity grouping undercounts.
@@ -62,6 +67,7 @@ library(dandelion)
 - AIR data are sparse per cell; per-clone aggregation is often more interpretable.
 
 ## Acceptance checks
+
 - [ ] Chain QC applied; multichain/extra chains handled explicitly.
 - [ ] Clonotype metric (identity vs distance) stated with cutoff.
 - [ ] BCR uses SHM-aware method where relevant.
@@ -69,8 +75,10 @@ library(dandelion)
 - [ ] Specificity predictions cross-checked and marked as predictions.
 
 ## API quick reference
+
 Python: `ir.read_10x_vdj`, `ir.tl.chain_qc`, `ir.pp.ir_dist`, `ir.tl.define_clonotypes`, `ir.tl.define_clonotype_clusters`, `ir.tl.repertoire_overlap`, `ir.pl.clonotype_network`.
 R: `combineTCR`, `combineBCR`, `combineExpression`, `clonalNetwork`, `dandelion::define_clones`, `immunarch`.
 
 ## Connects to
+
 - m06 annotation, m13 multimodal, m09 gene sets.

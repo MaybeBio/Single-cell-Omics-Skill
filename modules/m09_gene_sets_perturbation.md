@@ -1,9 +1,11 @@
 # Module 09 — Gene Sets, Pathway Activity & Perturbation
 
 ## When to use
+
 After DE or instead of it: is a pathway/regulon shifted, which cell types respond to a perturbation, what would a perturbation do to an unseen cell type.
 
 ## Decisions
+
 - **Gene-set enrichment**: `decoupler` (Python) with GSEA/ORA/MLM; `fgsea`/`limma-fry` (R). Prefer fgsea for ranked lists; limma-fry for self-contained tests with inter-gene correlation.
 - **Per-cell pathway/regulon activity**: AUCell (both ecosystems); `decoupler` AUCell/mlm for continuous scores.
 - **Perturbation prioritization**: Augur (which cell types respond) → then DE within responding types.
@@ -12,6 +14,7 @@ After DE or instead of it: is a pathway/regulon shifted, which cell types respon
 - Always filter gene sets to genes present in the dataset and report coverage.
 
 ## Python template (scanpy + decoupler)
+
 ```python
 import decoupler as dc
 
@@ -33,6 +36,7 @@ import augur
 ```
 
 ## R template (Seurat + fgsea/AUCell)
+
 ```r
 library(fgsea); library(msigdbr); library(AUCell)
 
@@ -51,6 +55,7 @@ obj$HALLMARK_score <- getAUC(cells_AUC)["HALLMARK_INFLAMMATORY_RESPONSE", ]
 ```
 
 ## Data experience / pitfalls
+
 - GSEA needs a **ranked full gene list** (all genes), not a filtered top-N.
 - Gene-set databases differ (MSigDB H/C2, Collectri, PROGENy): state the source and version.
 - AUCell scores depend on the number of genes; compare within a run, not across runs.
@@ -59,6 +64,7 @@ obj$HALLMARK_score <- getAUC(cells_AUC)["HALLMARK_INFLAMMATORY_RESPONSE", ]
 - Augur AUC near 0.5 = no response; compare deltas, not raw values across datasets.
 
 ## Acceptance checks
+
 - [ ] Gene sets filtered to expressed genes; coverage reported.
 - [ ] Ranked-list method uses all genes; FDR + NES/score reported.
 - [ ] Pathway scores stored in `obsm`/`obs` with method and database version.
@@ -66,8 +72,10 @@ obj$HALLMARK_score <- getAUC(cells_AUC)["HALLMARK_INFLAMMATORY_RESPONSE", ]
 - [ ] Cell-type response ranking (Augur) computed before gene-level claims.
 
 ## API quick reference
+
 Python: `dc.get_collectri`, `dc.run_gsea`, `dc.run_mlm`, `dc.run_aucell`, `dc.get_acts`, `augur.run`, `scgen`.
 R: `fgsea`, `msigdbr`, `AUCell_buildRankings`, `AUCell_calcAUC`, `limma::fry`, `Mixscape`, `Augur::calculate_auc`.
 
 ## Connects to
+
 - m08 DE, m11 GRN (regulon activity), m13 multimodal.
