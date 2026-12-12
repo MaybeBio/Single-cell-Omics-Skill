@@ -1,0 +1,311 @@
+# Seurat Official Documentation — Local Mirror
+
+Source: <https://satijalab.org/seurat/> — 300 pages.
+
+Numbering is contiguous in official site order (overview → articles → reference).
+
+## Overview & Articles
+
+- [001](001_seurat_index.md) — Tools for Single Cell Genomics
+- [002](002_authors.md) — Authors and Citation
+- [003](003_install.md) — Installing Seurat
+- [004](004_get_started.md) — Getting Started with Seurat
+- [005](005_announcements.md) — News
+- [006](006_archive.md) — Documentation Archive
+- [007](007_atacseq_integration_vignette.md) — Integrating scRNA-seq and scATAC-seq data
+- [008](008_atera_tutorial.md) — Loading and visualizing 10x Atera data
+- [009](009_bpcells_interaction_vignette.md) — Using BPCells with Seurat Objects
+- [010](010_cell_cycle_vignette.md) — Cell-Cycle Scoring and Regression
+- [011](011_covid_sctmapping.md) — Map COVID PBMC datasets to a healthy reference
+- [012](012_de_vignette.md) — Differential expression testing
+- [013](013_essential_commands.md) — Seurat Essential Commands
+- [014](014_extensions.md) — Extensions
+- [015](015_hashing_vignette.md) — Demultiplexing with hashtag oligos (HTOs)
+- [016](016_integration.md) — Integrative analysis in Seurat v5
+- [017](017_integration_bridge.md) — Dictionary Learning for cross-modality integration
+- [018](018_integration_introduction.md) — Introduction to scRNA-seq integration
+- [019](019_integration_mapping.md) — Mapping and annotating query datasets
+- [020](020_intro_azimuthapi_vignette.md) — Cell type annotation with Pan-human Azimuth
+- [021](021_mixscape_vignette.md) — Mixscape Vignette
+- [022](022_multimodal_reference_mapping.md) — Multimodal reference mapping
+- [023](023_multimodal_vignette.md) — Using Seurat with multimodal data
+- [024](024_parsebio_sketch_integration.md) — Sketch integration using a 1 million cell dataset from Parse Biosciences
+- [025](025_pbmc3k_tutorial.md) — Seurat - Guided Clustering Tutorial
+- [026](026_rna_fingerprinting.md) — Analyzing perturbation responses with RNA fingerprinting
+- [027](027_scslide_vignette.md) — scSLIDE for single-cell sample-level analysis
+- [028](028_sctransform_vignette.md) — Using sctransform in Seurat
+- [029](029_sketch_analysis.md) — Sketch-based analysis in Seurat v5
+- [030](030_spatial_vignette.md) — Analysis, visualization, and integration of spatial datasets with Seurat
+- [031](031_spatial_vignette_2.md) — Analysis of Image-based Spatial Data in Seurat
+- [032](032_visiumhd_analysis_cell_segmentations.md) — Analysis and visualization of Visium HD data with cell segmentations in Seurat
+- [033](033_visiumhd_analysis_vignette.md) — Analysis, visualization, and integration of Visium HD spatial datasets with Seurat
+- [034](034_visualization_vignette.md) — Data visualization methods in Seurat
+- [035](035_weighted_nearest_neighbor_analysis.md) — Weighted Nearest Neighbor Analysis
+- [036](036_articles_index.md) — Articles
+- [037](037_news_index.md) — Changelog
+- [038](038_reference_index.md) — Package index
+
+## Reference (function / class docs)
+
+- [039](039_ref_AddAzimuthResults.md) — Add Azimuth Results — AddAzimuthResults
+- [040](040_ref_AddAzimuthScores.md) — Add Azimuth Scores — AddAzimuthScores
+- [041](041_ref_AddModuleScore.md) — Calculate module scores for feature expression programs in single cells — AddModuleScore
+- [042](042_ref_AggregateExpression.md) — Aggregated feature expression by identity class — AggregateExpression
+- [043](043_ref_AnchorSet-class.md) — The AnchorSet Class — AnchorSet-class
+- [044](044_ref_AnnotateAnchors.md) — Add info to anchor matrix — AnnotateAnchors
+- [045](045_ref_Assay-class.md) — The Assay Class — Assay-class
+- [046](046_ref_AugmentPlot.md) — Augments ggplot2-based plot with a PNG image. — AugmentPlot
+- [047](047_ref_AutoPointSize.md) — Automagically calculate a point size for ggplot2-based scatter plots — AutoPointSize
+- [048](048_ref_AverageExpression.md) — Averaged feature expression by identity class — AverageExpression
+- [049](049_ref_BGTextColor.md) — Determine text color based on background color — BGTextColor
+- [050](050_ref_BarcodeInflectionsPlot.md) — Plot the Barcode Distribution and Calculated Inflection Points — BarcodeInflectionsPlot
+- [051](051_ref_BridgeCellsRepresentation.md) — Construct a dictionary representation for each unimodal dataset — BridgeCellsRepresentation
+- [052](052_ref_BridgeReferenceSet-class.md) — The BridgeReferenceSet Class The BridgeReferenceSet is an output from PrepareBridgeReference — BridgeReferenceSet-class
+- [053](053_ref_BuildClusterTree.md) — Phylogenetic Analysis of Identity Classes — BuildClusterTree
+- [054](054_ref_BuildNicheAssay.md) — Construct an assay for spatial niche analysis — BuildNicheAssay
+- [055](055_ref_CCAIntegration.md) — Seurat-CCA Integration — CCAIntegration
+- [056](056_ref_CalcDispersion.md) — Calculate dispersion of features — CalcDispersion
+- [057](057_ref_CalcPerturbSig.md) — Calculate a perturbation Signature — CalcPerturbSig
+- [058](058_ref_CalculateBarcodeInflections.md) — Calculate the Barcode Distribution Inflection — CalculateBarcodeInflections
+- [059](059_ref_CaseMatch.md) — Match the case of character vectors — CaseMatch
+- [060](060_ref_CellCycleScoring.md) — Score cell cycle phases — CellCycleScoring
+- [061](061_ref_CellScatter.md) — Cell-cell scatter plot — CellScatter
+- [062](062_ref_CellSelector.md) — Cell Selector — CellSelector
+- [063](063_ref_Cells.md) — Get Cell Names — Cells.SCTModel
+- [064](064_ref_CellsByImage.md) — Get a vector of cell names associated with an image (or set of images) — CellsByImage
+- [065](065_ref_CollapseEmbeddingOutliers.md) — Move outliers towards center on dimension reduction plot — CollapseEmbeddingOutliers
+- [066](066_ref_CollapseSpeciesExpressionMatrix.md) — Slim down a multi-species expression matrix, when only one species is primarily of interenst. — CollapseSpeciesExpressionMatrix
+- [067](067_ref_ColorDimSplit.md) — Color dimensional reduction plot by tree split — ColorDimSplit
+- [068](068_ref_CombinePlots.md) — Combine ggplot2-based plots into a single plot — CombinePlots
+- [069](069_ref_CountSketch.md) — Generate CountSketch random matrix — CountSketch
+- [070](070_ref_CreateCategoryMatrix.md) — Create one hot matrix for a given label — CreateCategoryMatrix
+- [071](071_ref_CreateSCTAssayObject.md) — Create a SCT Assay object — CreateSCTAssayObject
+- [072](072_ref_CustomDistance.md) — Run a custom distance function on an input data matrix — CustomDistance
+- [073](073_ref_CustomPalette.md) — Create a custom color palette — BlackAndWhite
+- [074](074_ref_DEenrichRPlot.md) — DE and EnrichR pathway visualization barplot — DEenrichRPlot
+- [075](075_ref_DISP.md) — Find variable features based on dispersion — DISP
+- [076](076_ref_DietSeurat.md) — Slim down a Seurat object — DietSeurat
+- [077](077_ref_DimHeatmap.md) — Dimensional reduction heatmap — DimHeatmap
+- [078](078_ref_DimPlot.md) — Dimensional reduction plot — DimPlot
+- [079](079_ref_DimReduc-class.md) — The DimReduc Class — DimReduc-class
+- [080](080_ref_DiscretePalette.md) — Discrete colour palettes from pals — DiscretePalette
+- [081](081_ref_DoHeatmap.md) — Feature expression heatmap — DoHeatmap
+- [082](082_ref_DotPlot.md) — Dot plot visualization — DotPlot
+- [083](083_ref_ElbowPlot.md) — Quickly Pick Relevant Dimensions — ElbowPlot
+- [084](084_ref_ExpMean.md) — Calculate the mean of logged values — ExpMean
+- [085](085_ref_ExpSD.md) — Calculate the standard deviation of logged values — ExpSD
+- [086](086_ref_ExpVar.md) — Calculate the variance of logged values — ExpVar
+- [087](087_ref_FastRPCAIntegration.md) — Perform integration on the joint PCA cell embeddings. — FastRPCAIntegration
+- [088](088_ref_FastRowScale.md) — Scale and/or center matrix rowwise — FastRowScale
+- [089](089_ref_FeaturePlot.md) — Visualize 'features' on a dimensional reduction plot — FeaturePlot
+- [090](090_ref_FeatureScatter.md) — Scatter plot of single cell data — FeatureScatter
+- [091](091_ref_FetchResidualSCTModel.md) — Calculate pearson residuals of features not in the scale.data This function is the secondary function under FetchResiduals — FetchResidualSCTModel
+- [092](092_ref_FetchResiduals.md) — Get the Pearson residuals from an sctransform-normalized dataset. — FetchResiduals
+- [093](093_ref_FetchResiduals_reference.md) — temporal function to get residuals from reference — FetchResiduals_reference
+- [094](094_ref_FilterSlideSeq.md) — Filter stray beads from Slide-seq puck — FilterSlideSeq
+- [095](095_ref_FindAllMarkers.md) — Gene expression markers for all identity classes — FindAllMarkers
+- [096](096_ref_FindBridgeAnchor.md) — Find bridge anchors between two unimodal datasets — FindBridgeAnchor
+- [097](097_ref_FindBridgeIntegrationAnchors.md) — Find integration bridge anchors between query and extended bridge-reference — FindBridgeIntegrationAnchors
+- [098](098_ref_FindBridgeTransferAnchors.md) — Find bridge anchors between query and extended bridge-reference — FindBridgeTransferAnchors
+- [099](099_ref_FindClusters.md) — Cluster Determination — FindClusters
+- [100](100_ref_FindConservedMarkers.md) — Finds markers that are conserved between the groups — FindConservedMarkers
+- [101](101_ref_FindIntegrationAnchors.md) — Find integration anchors — FindIntegrationAnchors
+- [102](102_ref_FindMarkers.md) — Gene expression markers of identity classes — FindMarkers
+- [103](103_ref_FindMultiModalNeighbors.md) — Construct weighted nearest neighbor graph — FindMultiModalNeighbors
+- [104](104_ref_FindNeighbors.md) — (Shared) Nearest-neighbor graph construction — FindNeighbors
+- [105](105_ref_FindSpatiallyVariableFeatures.md) — Find spatially variable features — FindSpatiallyVariableFeatures
+- [106](106_ref_FindSubCluster.md) — Find subclusters under one cluster — FindSubCluster
+- [107](107_ref_FindTransferAnchors.md) — Find transfer anchors — FindTransferAnchors
+- [108](108_ref_FindVariableFeatures.md) — Find variable features — FindVariableFeatures
+- [109](109_ref_FindmmNN.md) — Find Multi-Modal Nearest Neighbors — FindmmNN
+- [110](110_ref_FindsmNN.md) — Find Single-Modality Nearest Neighbors — FindsmNN
+- [111](111_ref_FoldChange.md) — Fold Change — FoldChange
+- [112](112_ref_GaussianSketch.md) — Gaussian sketching — GaussianSketch
+- [113](113_ref_GenerateSampleObject.md) — Generate a sample-level count matrix based on landmark assay and its weighted.nn object — GenerateSampleObject
+- [114](114_ref_GetAssay.md) — Get an Assay object from a given Seurat object. — GetAssay
+- [115](115_ref_GetImage.md) — Get Image Data — GetImage.SlideSeq
+- [116](116_ref_GetIntegrationData.md) — Get integration data — GetIntegrationData
+- [117](117_ref_GetResidual.md) — Calculate pearson residuals of features not in the scale.data — GetResidual
+- [118](118_ref_GetTissueCoordinates.md) — Get Tissue Coordinates — GetTissueCoordinates.SlideSeq
+- [119](119_ref_GetTransferPredictions.md) — Get the predicted identity — GetTransferPredictions
+- [120](120_ref_Graph-class.md) — The Graph Class — Graph-class
+- [121](121_ref_GroupCorrelation.md) — Compute the correlation of features broken down by groups with another covariate — GroupCorrelation
+- [122](122_ref_GroupCorrelationPlot.md) — Boxplot of correlation of a variable (e.g. number of UMIs) with expression data — GroupCorrelationPlot
+- [123](123_ref_HTODemux.md) — Demultiplex samples based on data from cell 'hashing' — HTODemux
+- [124](124_ref_HTOHeatmap.md) — Hashtag oligo heatmap — HTOHeatmap
+- [125](125_ref_HVFInfo.SCTAssay.md) — Get Variable Feature Information — HVFInfo.SCTAssay
+- [126](126_ref_HarmonyIntegration.md) — Harmony Integration — HarmonyIntegration
+- [127](127_ref_HoverLocator.md) — Hover Locator — HoverLocator
+- [128](128_ref_IFeaturePlot.md) — Visualize features in dimensional reduction space interactively — IFeaturePlot
+- [129](129_ref_ISpatialDimPlot.md) — Visualize clusters spatially and interactively — ISpatialDimPlot
+- [130](130_ref_ISpatialFeaturePlot.md) — Visualize features spatially and interactively — ISpatialFeaturePlot
+- [131](131_ref_ImageDimPlot.md) — Spatial Cluster Plots — ImageDimPlot
+- [132](132_ref_ImageFeaturePlot.md) — Spatial Feature Plots — ImageFeaturePlot
+- [133](133_ref_IntegrateData.md) — Integrate data — IntegrateData
+- [134](134_ref_IntegrateEmbeddings.md) — Integrate low dimensional embeddings — IntegrateEmbeddings
+- [135](135_ref_IntegrateLayers.md) — Integrate Layers — IntegrateLayers
+- [136](136_ref_IntegrationAnchorSet-class.md) — The IntegrationAnchorSet Class — IntegrationAnchorSet-class
+- [137](137_ref_IntegrationData-class.md) — The IntegrationData Class — IntegrationData-class
+- [138](138_ref_InteractiveSpatialPlot.md) — Interactive Spatial Cell Selection Tool — InteractiveSpatialPlot
+- [139](139_ref_JackStraw.md) — Determine statistical significance of PCA scores. — JackStraw
+- [140](140_ref_JackStrawData-class.md) — The JackStrawData Class — JackStrawData-class
+- [141](141_ref_JackStrawPlot.md) — JackStraw Plot — JackStrawPlot
+- [142](142_ref_JointPCAIntegration.md) — Seurat-Joint PCA Integration — JointPCAIntegration
+- [143](143_ref_L2CCA.md) — L2-Normalize CCA — L2CCA
+- [144](144_ref_L2Dim.md) — L2-normalization — L2Dim
+- [145](145_ref_LabelClusters.md) — Label clusters on a ggplot2-based scatter plot — LabelClusters
+- [146](146_ref_LabelPoints.md) — Add text labels to a ggplot2 plot — LabelPoints
+- [147](147_ref_LeverageScore.md) — Leverage Score Calculation — LeverageScore
+- [148](148_ref_LinkedPlots.md) — Visualize spatial and clustering (dimensional reduction) data in a linked, interactive framework — LinkedPlots
+- [149](149_ref_Load10X_Spatial.md) — Load a 10x Genomics Visium Spatial Experiment into a Seurat object — Load10X_Spatial
+- [150](150_ref_LoadAnnoyIndex.md) — Load the Annoy index file — LoadAnnoyIndex
+- [151](151_ref_LoadAteraCodewords.md) — Load per-codeword transcript breakdowns for specific genes — LoadAteraCodewords
+- [152](152_ref_LoadAteraMolecules.md) — Fetch additional Atera transcript molecules for genes not yet loaded — LoadAteraMolecules
+- [153](153_ref_LoadAteraSegmentations.md) — Add segmentation polygons to an Atera field of view, for only the cells currently present in it — LoadAteraSegmentations
+- [154](154_ref_LoadCurioSeeker.md) — Load Curio Seeker data — LoadCurioSeeker
+- [155](155_ref_LoadSTARmap.md) — Load STARmap data — LoadSTARmap
+- [156](156_ref_LocalStruct.md) — Calculate the local structure preservation metric — LocalStruct
+- [157](157_ref_LogNormalize.md) — Normalize Raw Data — LogNormalize
+- [158](158_ref_LogVMR.md) — Calculate the variance to mean ratio of logged values — LogVMR
+- [159](159_ref_MULTIseqDemux.md) — Demultiplex samples based on classification method from MULTI-seq (McGinnis et al., bioRxiv 2018) — MULTIseqDemux
+- [160](160_ref_MVP.md) — Find variable features based on mean.var.plot — MVP
+- [161](161_ref_MapQuery.md) — Map query cells to a reference — MapQuery
+- [162](162_ref_MappingScore.md) — Metric for evaluating mapping success — MappingScore
+- [163](163_ref_MetaFeature.md) — Aggregate expression of multiple features into a single feature — MetaFeature
+- [164](164_ref_MinMax.md) — Apply a ceiling and floor to all values in a matrix — MinMax
+- [165](165_ref_MixingMetric.md) — Calculates a mixing metric — MixingMetric
+- [166](166_ref_MixscapeHeatmap.md) — Differential expression heatmap for mixscape — MixscapeHeatmap
+- [167](167_ref_MixscapeLDA.md) — Linear discriminant analysis on pooled CRISPR screen data. — MixscapeLDA
+- [168](168_ref_ModalityWeights-class.md) — The ModalityWeights Class — ModalityWeights-class
+- [169](169_ref_NNPlot.md) — Highlight Neighbors in DimPlot — NNPlot
+- [170](170_ref_NNtoGraph.md) — Convert Neighbor class to an asymmetrical Graph class — NNtoGraph
+- [171](171_ref_Neighbor-class.md) — The Neighbor Class — Neighbor-class
+- [172](172_ref_NormalizeChiSquared.md) — Apply Chi-squared normalization to a Seurat object — NormalizeChiSquared
+- [173](173_ref_NormalizeData.md) — Normalize Data — NormalizeData
+- [174](174_ref_PCASigGenes.md) — Significant genes from a PCA — PCASigGenes
+- [175](175_ref_PercentAbove.md) — Calculate the percentage of a vector above some threshold — PercentAbove
+- [176](176_ref_PercentageFeatureSet.md) — Calculate the percentage of all counts that belong to a given set of features — PercentageFeatureSet
+- [177](177_ref_PlotAnnotatedHeatmap.md) — Plot an annotated expression heatmap of features across cells — PlotAnnotatedHeatmap
+- [178](178_ref_PlotClusterTree.md) — Plot clusters as a tree — PlotClusterTree
+- [179](179_ref_PlotPerturbScore.md) — Function to plot perturbation score distributions. — PlotPerturbScore
+- [180](180_ref_PolyDimPlot.md) — Polygon DimPlot — PolyDimPlot
+- [181](181_ref_PolyFeaturePlot.md) — Polygon FeaturePlot — PolyFeaturePlot
+- [182](182_ref_PredictAssay.md) — Predict value from nearest neighbors — PredictAssay
+- [183](183_ref_PrepLDA.md) — Function to prepare data for Linear Discriminant Analysis. — PrepLDA
+- [184](184_ref_PrepSCTFindMarkers.md) — Prepare object to run differential expression on SCT assay with multiple models — PrepSCTFindMarkers
+- [185](185_ref_PrepSCTIntegration.md) — Prepare an object list normalized with sctransform for integration. — PrepSCTIntegration
+- [186](186_ref_PrepareBridgeReference.md) — Prepare the bridge and reference datasets — PrepareBridgeReference
+- [187](187_ref_PrepareSampleObject.md) — Perform preprocessing procedures for a Seurat object to prepare for the sample-level analysis — PrepareSampleObject
+- [188](188_ref_ProjectCellEmbeddings.md) — Project query data to the reference dimensional reduction — ProjectCellEmbeddings
+- [189](189_ref_ProjectData.md) — Project full data to the sketch assay — ProjectData
+- [190](190_ref_ProjectDim.md) — Project Dimensional reduction onto full dataset — ProjectDim
+- [191](191_ref_ProjectDimReduc.md) — Project query data to reference dimensional reduction — ProjectDimReduc
+- [192](192_ref_ProjectIntegration.md) — Integrate embeddings from the integrated sketched.assay — ProjectIntegration
+- [193](193_ref_ProjectUMAP.md) — Project query into UMAP coordinates of a reference
+- [194](194_ref_PseudobulkExpression.md) — Pseudobulk Expression — PseudobulkExpression
+- [195](195_ref_QuickCorTest.md) — Perform cor.test between each gene and a response variable given a Seurat object — QuickCorTest
+- [196](196_ref_RPCAIntegration.md) — Seurat-RPCA Integration — RPCAIntegration
+- [197](197_ref_Radius.md) — Get Spot Radius — Radius.SlideSeq
+- [198](198_ref_Read10X.md) — Load in data from 10X — Read10X
+- [199](199_ref_Read10X_Coordinates.md) — Load 10X Genomics Visium Tissue Positions — Read10X_Coordinates
+- [200](200_ref_Read10X_HD_GeoJson.md) — Load 10X Genomics GeoJson — Read10X_HD_GeoJson
+- [201](201_ref_Read10X_Image.md) — Load a 10X Genomics Visium Image — Read10X_Image
+- [202](202_ref_Read10X_ScaleFactors.md) — Load 10X Genomics Visium Scale Factors — Read10X_ScaleFactors
+- [203](203_ref_Read10X_Segmentations.md) — Load 10X Genomics Visium Cell Segmentations — Read10X_Segmentations
+- [204](204_ref_Read10X_h5.md) — Read 10X hdf5 file — Read10X_h5
+- [205](205_ref_Read10X_probe_metadata.md) — Read10x Probe Metadata — Read10X_probe_metadata
+- [206](206_ref_ReadAkoya.md) — Read and Load Akoya CODEX data — ReadAkoya
+- [207](207_ref_ReadAtera.md) — Load Atera spatial data — ReadAtera
+- [208](208_ref_ReadMtx.md) — Load in data from remote or local mtx files — ReadMtx
+- [209](209_ref_ReadNanostring.md) — Read and Load Nanostring SMI data — ReadNanostring
+- [210](210_ref_ReadParseBio.md) — Read output from Parse Biosciences — ReadParseBio
+- [211](211_ref_ReadSTARsolo.md) — Read output from STARsolo — ReadSTARsolo
+- [212](212_ref_ReadSlideSeq.md) — Load Slide-seq spatial data — ReadSlideSeq
+- [213](213_ref_ReadVitessce.md) — Read Data From Vitessce — ReadVitessce
+- [214](214_ref_ReadVizgen.md) — Read and Load MERFISH Input from Vizgen — ReadVizgen
+- [215](215_ref_ReadXenium.md) — Read and Load 10x Genomics Xenium in-situ data — LoadXenium
+- [216](216_ref_RegroupIdents.md) — Regroup idents based on meta.data info — RegroupIdents
+- [217](217_ref_RelativeCounts.md) — Normalize raw data to fractions — RelativeCounts
+- [218](218_ref_RenameCells.md) — Rename Cells in an Object — RenameCells.SCTAssay
+- [219](219_ref_RidgePlot.md) — Single cell ridge plot — RidgePlot
+- [220](220_ref_RunCCA.md) — Perform Canonical Correlation Analysis — RunCCA
+- [221](221_ref_RunDiffusionMap.md) — Run Diffusion Map — RunDiffusionMap
+- [222](222_ref_RunGraphLaplacian.md) — Run Graph Laplacian Eigendecomposition — RunGraphLaplacian
+- [223](223_ref_RunICA.md) — Run Independent Component Analysis on gene expression — RunICA
+- [224](224_ref_RunLDA.md) — Run Linear Discriminant Analysis — RunLDA
+- [225](225_ref_RunLeiden.md) — Run Leiden clustering algorithm — RunLeiden
+- [226](226_ref_RunMarkVario.md) — Run the mark variogram computation on a given position matrix and expression matrix. — RunMarkVario
+- [227](227_ref_RunMixscape.md) — Run Mixscape — RunMixscape
+- [228](228_ref_RunMoransI.md) — Compute Moran's I value. — RunMoransI
+- [229](229_ref_RunPCA.md) — Run Principal Component Analysis — RunPCA
+- [230](230_ref_RunPLS.md) — Run Partial Least Squares (PLS) on Seurat Objects — RunPLS
+- [231](231_ref_RunSLSI.md) — Run Supervised Latent Semantic Indexing — RunSLSI
+- [232](232_ref_RunSPCA.md) — Run Supervised Principal Component Analysis — RunSPCA
+- [233](233_ref_RunTSNE.md) — Run t-distributed Stochastic Neighbor Embedding — RunTSNE
+- [234](234_ref_RunUMAP.md) — Run UMAP — RunUMAP
+- [235](235_ref_SCTAssay-class.md) — The SCTModel Class — SCTAssay-class
+- [236](236_ref_SCTResults.md) — Get SCT results from an Assay — SCTResults
+- [237](237_ref_SCTransform.md) — Perform sctransform-based normalization — SCTransform
+- [238](238_ref_STARmap-class.md) — The STARmap class — STARmap-class
+- [239](239_ref_SampleUMI.md) — Sample UMI — SampleUMI
+- [240](240_ref_SaveAnnoyIndex.md) — Save the Annoy index — SaveAnnoyIndex
+- [241](241_ref_ScaleData.md) — Scale and center the data. — ScaleData
+- [242](242_ref_ScaleFactors.md) — Get image scale factors — ScaleFactors
+- [243](243_ref_ScoreJackStraw.md) — Compute Jackstraw scores significance. — ScoreJackStraw
+- [244](244_ref_SelectIntegrationFeatures.md) — Select integration features — SelectIntegrationFeatures
+- [245](245_ref_SelectIntegrationFeatures5.md) — Select integration features — SelectIntegrationFeatures5
+- [246](246_ref_SelectSCTIntegrationFeatures.md) — Select SCT integration features — SelectSCTIntegrationFeatures
+- [247](247_ref_SetIntegrationData.md) — Set integration data — SetIntegrationData
+- [248](248_ref_SetQuantile.md) — Find the Quantile of Data — SetQuantile
+- [249](249_ref_Seurat-class.md) — The Seurat Class — Seurat-class
+- [250](250_ref_Seurat-package.md) — Seurat: Tools for Single Cell Genomics — Seurat-package
+- [251](251_ref_SeuratCommand-class.md) — The SeuratCommand Class — SeuratCommand-class
+- [252](252_ref_SeuratTheme.md) — Seurat Themes — SeuratTheme
+- [253](253_ref_SingleCorPlot.md) — A single correlation plot — SingleCorPlot
+- [254](254_ref_SingleDimPlot.md) — Plot a single dimension — SingleDimPlot
+- [255](255_ref_SingleExIPlot.md) — Plot a single expression by identity on a plot — SingleExIPlot
+- [256](256_ref_SingleImageMap.md) — A single heatmap from base R using image — SingleImageMap
+- [257](257_ref_SingleImagePlot.md) — Single Spatial Plot — SingleImagePlot
+- [258](258_ref_SingleRasterMap.md) — A single heatmap from ggplot2 using geom_raster — SingleRasterMap
+- [259](259_ref_SingleSpatialPlot.md) — Base plotting function for all Spatial plots — SingleSpatialPlot
+- [260](260_ref_SketchData.md) — Sketch Data — SketchData
+- [261](261_ref_SketchDataByGroup.md) — Sketch Data by Group — SketchDataByGroup
+- [262](262_ref_SlideSeq-class.md) — The SlideSeq class — SlideSeq-class
+- [263](263_ref_SpatialImage-class.md) — The SpatialImage Class — SpatialImage-class
+- [264](264_ref_SpatialPlot.md) — Visualize spatial clustering and expression data. — SpatialPlot
+- [265](265_ref_SplitObject.md) — Splits object into a list of subsetted objects. — SplitObject
+- [266](266_ref_SubsetByBarcodeInflections.md) — Subset a Seurat Object based on the Barcode Distribution Inflection Points — SubsetByBarcodeInflections
+- [267](267_ref_TopCells.md) — Find cells with highest scores for a given dimensional reduction technique — TopCells
+- [268](268_ref_TopFeatures.md) — Find features with highest scores for a given dimensional reduction technique — TopFeatures
+- [269](269_ref_TopNeighbors.md) — Get nearest neighbors for given cell — TopNeighbors
+- [270](270_ref_TrajDETest.md) — Trajectory Differential Expression Test — TrajDETest
+- [271](271_ref_TransferAnchorSet-class.md) — The TransferAnchorSet Class — TransferAnchorSet-class
+- [272](272_ref_TransferData.md) — Transfer data — TransferData
+- [273](273_ref_TransferSketchLabels.md) — Transfer data from sketch data to full data — TransferSketchLabels
+- [274](274_ref_UnSketchEmbeddings.md) — Transfer embeddings from sketched cells to the full data — UnSketchEmbeddings
+- [275](275_ref_UpdateSCTAssays.md) — Update pre-V4 Assays generated with SCTransform in the Seurat to the new SCTAssay class — UpdateSCTAssays
+- [276](276_ref_UpdateSymbolList.md) — Get updated synonyms for gene symbols — UpdateSymbolList
+- [277](277_ref_VST.md) — Variance Stabilizing Transformation — VST
+- [278](278_ref_VariableFeaturePlot.md) — View variable features — VariableFeaturePlot
+- [279](279_ref_VisiumV1-class.md) — The VisiumV1 class — VisiumV1-class
+- [280](280_ref_VisiumV2-class.md) — The VisiumV2 class — VisiumV2-class
+- [281](281_ref_VizDimLoadings.md) — Visualize Dimensional Reduction genes — VizDimLoadings
+- [282](282_ref_VlnPlot.md) — Single cell violin plot — VlnPlot
+- [283](283_ref_as.CellDataSet.md) — Convert objects to CellDataSet objects — as.CellDataSet
+- [284](284_ref_as.Seurat.md) — Convert objects to Seurat objects — as.Seurat.CellDataSet
+- [285](285_ref_as.SingleCellExperiment.md) — Convert objects to SingleCellExperiment objects — as.SingleCellExperiment
+- [286](286_ref_as.sparse.md) — Cast to Sparse — as.sparse.H5Group
+- [287](287_ref_cc.genes.md) — Cell cycle genes — cc.genes
+- [288](288_ref_cc.genes.updated.2019.md) — Cell cycle genes: 2019 update — cc.genes.updated.2019
+- [289](289_ref_contrast-theory.md) — Get the intensity and/or luminance of a color — contrast-theory
+- [290](290_ref_cppls_ondisk.IterableMatrix.md) — CPLS (Canonical PLS) for IterableMatrix — cppls_ondisk.IterableMatrix
+- [291](291_ref_cppls_ondisk.md) — CPLS (Canonical PLS) for On-Disk Matrices — cppls_ondisk
+- [292](292_ref_fortify-Spatial.md) — Prepare Coordinates for Spatial Plots — fortify-Spatial
+- [293](293_ref_getThreads.md) — Get the number of threads being used for parallel processing in Seurat — getThreads
+- [294](294_ref_kernelpls.IterableMatrix.md) — Kernel Partial Least Squares for IterableMatrix — kernelpls.IterableMatrix
+- [295](295_ref_kernelpls.md) — Kernel Partial Least Squares — kernelpls
+- [296](296_ref_merge.SCTAssay.md) — Merge SCTAssay objects — merge.SCTAssay
+- [297](297_ref_reexports.md) — Objects exported from other packages — components
+- [298](298_ref_setThreads.md) — Set the number of threads to use for parallel processing in Seurat — setThreads
+- [299](299_ref_subset.AnchorSet.md) — Subset an AnchorSet object — subset.AnchorSet
+- [300](300_ref_writing-integration.md) — Writing Integration Method Functions — writing-integration

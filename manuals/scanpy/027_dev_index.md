@@ -1,0 +1,47 @@
+# Contributing
+
+> Source: https://scanpy.scverse.org/en/stable/dev/index.html
+
+Contributions to scanpy are welcome! This section of the docs provides some guidelines and tips to follow when contributing.
+
+- [Contributing code](https://scanpy.scverse.org/en/stable/dev/code.html)
+  - [Development workflow](https://scanpy.scverse.org/en/stable/dev/code.html#development-workflow)
+  - [Code style](https://scanpy.scverse.org/en/stable/dev/code.html#code-style)
+- [Getting set up](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html)
+  - [Working with `git`](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html#working-with-git)
+    - [Forking and cloning](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html#forking-and-cloning)
+    - [Commit hooks](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html#pre-commit)
+    - [Creating a branch for your feature](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html#creating-a-branch)
+    - [Open a pull request](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html#open-a-pr)
+  - [Development environments](https://scanpy.scverse.org/en/stable/dev/getting-set-up.html#dev-environments)
+- [Tests](https://scanpy.scverse.org/en/stable/dev/testing.html)
+  - [Running the tests](https://scanpy.scverse.org/en/stable/dev/testing.html#running-the-tests)
+    - [Miscellaneous tips](https://scanpy.scverse.org/en/stable/dev/testing.html#miscellaneous-tips)
+  - [Writing tests](https://scanpy.scverse.org/en/stable/dev/testing.html#writing-tests)
+    - [What to test](https://scanpy.scverse.org/en/stable/dev/testing.html#what-to-test)
+    - [Performance](https://scanpy.scverse.org/en/stable/dev/testing.html#performance)
+    - [Plotting tests](https://scanpy.scverse.org/en/stable/dev/testing.html#plotting-tests)
+- [Documentation](https://scanpy.scverse.org/en/stable/dev/documentation.html)
+  - [Building the docs](https://scanpy.scverse.org/en/stable/dev/documentation.html#building-the-docs)
+  - [Adding to the docs](https://scanpy.scverse.org/en/stable/dev/documentation.html#adding-to-the-docs)
+  - [docstrings format](https://scanpy.scverse.org/en/stable/dev/documentation.html#docstrings-format)
+    - [Plots in docstrings](https://scanpy.scverse.org/en/stable/dev/documentation.html#plots-in-docstrings)
+    - [`Params` section](https://scanpy.scverse.org/en/stable/dev/documentation.html#params-section)
+    - [`Returns` section](https://scanpy.scverse.org/en/stable/dev/documentation.html#returns-section)
+      - [Examples](https://scanpy.scverse.org/en/stable/dev/documentation.html#examples)
+- [CI](https://scanpy.scverse.org/en/stable/dev/ci.html)
+  - [Plotting tests](https://scanpy.scverse.org/en/stable/dev/ci.html#plotting-tests)
+    - [Viewing plots from failed tests](https://scanpy.scverse.org/en/stable/dev/ci.html#viewing-plots-from-failed-tests)
+    - [Misc](https://scanpy.scverse.org/en/stable/dev/ci.html#misc)
+- [Versioning](https://scanpy.scverse.org/en/stable/dev/versioning.html)
+  - [Semantic versioning](https://scanpy.scverse.org/en/stable/dev/versioning.html#semantic-versioning)
+    - [Version numbers](https://scanpy.scverse.org/en/stable/dev/versioning.html#version-numbers)
+  - [Tooling](https://scanpy.scverse.org/en/stable/dev/versioning.html#versioning-tooling)
+    - [Technical details](https://scanpy.scverse.org/en/stable/dev/versioning.html#technical-details)
+- [Making a release](https://scanpy.scverse.org/en/stable/dev/release.html)
+  - [Preparing the release](https://scanpy.scverse.org/en/stable/dev/release.html#preparing-the-release)
+  - [Actually making the release](https://scanpy.scverse.org/en/stable/dev/release.html#actually-making-the-release)
+  - [After making a release](https://scanpy.scverse.org/en/stable/dev/release.html#after-making-a-release)
+  - [Debugging the build process](https://scanpy.scverse.org/en/stable/dev/release.html#debugging-the-build-process)
+
+Parts of the guidelines have been adapted from the [pandas](https://pandas.pydata.org/pandas-docs/stable/development/index.html) and [MDAnalysis](https://userguide.mdanalysis.org/stable/contributing.html) guides. These are both excellent guides and we highly recommend checking them out.

@@ -1,0 +1,111 @@
+# scanpy.pl.MatrixPlot
+
+> Source: https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.html
+
+class scanpy.pl.MatrixPlot(*adata*, *var_names*, *groupby*, *\**, *use_raw=None*, *log=False*, *num_categories=7*, *categories_order=None*, *title=None*, *figsize=None*, *gene_symbols=None*, *var_group_positions=None*, *var_group_labels=None*, *var_group_rotation=None*, *layer=None*, *standard_scale=None*, *ax=None*, *values_df=None*, *vmin=None*, *vmax=None*, *vcenter=None*, *norm=None*, *\*\*kwds*)  
+Bases: `BasePlot`
+
+Allows the visualization of values using a color map.
+
+Parameters:  
+**adata** [`AnnData`](https://anndata.scverse.org/en/stable/generated/anndata.AnnData.html#anndata.AnnData "(in anndata v0.13.3.post0)")  
+Annotated data matrix.
+
+**var_names** [`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") \| [`Sequence`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Sequence "(in Python v3.15)")\[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")\] \| [`Mapping`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")\[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") \| [`Sequence`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Sequence "(in Python v3.15)")\[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")\]\]  
+`var_names` should be a valid subset of `adata.var_names` or, when `gene_symbols` is set, of the `adata.var[gene_symbols]` column. When `use_raw` is in effect, `adata.raw.var` is used instead of `adata.var`. If `var_names` is a mapping, then the key is used as label to group the values (see `var_group_labels`). The mapping values should be sequences of valid `var_names`. In this case either coloring or ‘brackets’ are used for the grouping of var names depending on the plot. When `var_names` is a mapping, then the `var_group_labels` and `var_group_positions` are set.
+
+**groupby** [`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") \| [`Sequence`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Sequence "(in Python v3.15)")\[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")\]  
+The key of the observation grouping to consider.
+
+**use_raw** [`bool`](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Use `raw` attribute of `adata` if present.
+
+**log** [`bool`](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") (default: `False`)  
+Plot on logarithmic axis.
+
+**num_categories** [`int`](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") (default: `7`)  
+Only used if groupby observation is not categorical. This value determines the number of groups into which the groupby observation should be subdivided.
+
+**categories_order** [`Sequence`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Sequence "(in Python v3.15)")\[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")\] \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Order in which to show the categories. Note: add_dendrogram or add_totals can change the categories order.
+
+**figsize** [`tuple`](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")\[[`float`](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [`float`](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")\] \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Figure size when `multi_panel=True`. Otherwise the `rcParam['figure.figsize]` value is used. Format is (width, height)
+
+**dendrogram**  
+If True or a valid dendrogram key, a dendrogram based on the hierarchical clustering between the `groupby` categories is added. The dendrogram information is computed using [`scanpy.tl.dendrogram()`](https://scanpy.scverse.org/en/stable/api/generated/scanpy.tl.dendrogram.html#scanpy.tl.dendrogram "scanpy.tl.dendrogram"). If `tl.dendrogram` has not been called previously the function is called with default parameters.
+
+**gene_symbols** [`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Column name in `.var` DataFrame that stores gene symbols. By default `var_names` are looked up in the index column of the `.var` DataFrame; setting this option looks them up in the `gene_symbols` column instead.
+
+**var_group_positions** [`Sequence`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Sequence "(in Python v3.15)")\[[`tuple`](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")\[[`int`](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [`int`](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")\]\] \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Use this parameter to highlight groups of `var_names`. This will draw a ‘bracket’ or a color block between the given start and end positions. If the parameter `var_group_labels` is set, the corresponding labels are added on top/left. E.g. `var_group_positions=[(4,10)]` will add a bracket between the fourth `var_name` and the tenth `var_name`. By giving more positions, more brackets/color blocks are drawn.
+
+**var_group_labels** [`Sequence`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Sequence "(in Python v3.15)")\[[`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")\] \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Labels for each of the `var_group_positions` that want to be highlighted.
+
+**var_group_rotation** [`float`](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Label rotation degrees. By default, labels larger than 4 characters are rotated 90 degrees.
+
+**layer** [`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Name of the AnnData object layer that wants to be plotted. By default adata.raw.X is plotted. If `use_raw=False` is set, then `adata.X` is plotted. If `layer` is set to a valid layer name, then the layer is plotted. `layer` takes precedence over `use_raw`.
+
+**title** [`str`](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Title for the figure.
+
+**expression_cutoff**  
+Expression cutoff that is used for binarizing the gene expression and determining the fraction of cells expressing given genes. A gene is expressed only if the expression value is greater than this threshold.
+
+**mean_only_expressed**  
+If True, gene expression is averaged only over the cells expressing the given genes.
+
+**standard_scale** [`Literal`](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")\[`'var'`, `'group'`\] \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Whether or not to standardize that dimension between 0 and 1, meaning for each variable or group, subtract the minimum and divide each by its maximum.
+
+**values_df** [`DataFrame`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.1)") \| [`None`](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") (default: `None`)  
+Optionally, a dataframe with the values to plot can be given. The index should be the grouby categories and the columns the genes names.
+
+**kwds**  
+Are passed to [`matplotlib.pyplot.scatter()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.scatter.html#matplotlib.pyplot.scatter "(in Matplotlib v3.11.2)").
+
+See also
+
+[`matrixplot()`](https://scanpy.scverse.org/en/stable/api/generated/scanpy.pl.matrixplot.html#scanpy.pl.matrixplot "scanpy.pl.matrixplot")  
+Simpler way to call MatrixPlot but with less options.
+
+[`rank_genes_groups_matrixplot()`](https://scanpy.scverse.org/en/stable/api/generated/scanpy.pl.rank_genes_groups_matrixplot.html#scanpy.pl.rank_genes_groups_matrixplot "scanpy.pl.rank_genes_groups_matrixplot")  
+to plot marker genes identified using the [`rank_genes_groups()`](https://scanpy.scverse.org/en/stable/api/generated/scanpy.tl.rank_genes_groups.html#scanpy.tl.rank_genes_groups "scanpy.tl.rank_genes_groups") function.
+
+Examples
+
+Simple visualization of the average expression of a few genes grouped by the category ‘bulk_labels’.
+
+    import scanpy as sc
+    adata = sc.datasets.pbmc68k_reduced()
+    markers = ['C1QA', 'PSAP', 'CD79A', 'CD79B', 'CST3', 'LYZ']
+    sc.pl.MatrixPlot(adata, markers, groupby='bulk_labels').show()
+
+![](https://scanpy.scverse.org/en/stable/_images/059f0475959504e77c2ebf3ef2bde9d29f795d541931587f30036fb487265a98.png)
+
+Same visualization but passing var_names as dict, which adds a grouping of the genes on top of the image:
+
+    markers = {'T-cell': 'CD3D', 'B-cell': 'CD79A', 'myeloid': 'CST3'}
+    sc.pl.MatrixPlot(adata, markers, groupby='bulk_labels').show()
+
+![](https://scanpy.scverse.org/en/stable/_images/0079f316078279b60542ce537c8147ac24e9d3f9d71a224939d3b4088cb166df.png)
+
+Attributes
+
+|                                                                                                                                                                                                                                                   |     |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
+| [`DEFAULT_COLORMAP`](https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.DEFAULT_COLORMAP.html#scanpy.pl.MatrixPlot.DEFAULT_COLORMAP "scanpy.pl.MatrixPlot.DEFAULT_COLORMAP")                                         |     |
+| [`DEFAULT_COLOR_LEGEND_TITLE`](https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.DEFAULT_COLOR_LEGEND_TITLE.html#scanpy.pl.MatrixPlot.DEFAULT_COLOR_LEGEND_TITLE "scanpy.pl.MatrixPlot.DEFAULT_COLOR_LEGEND_TITLE") |     |
+| [`DEFAULT_EDGE_COLOR`](https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.DEFAULT_EDGE_COLOR.html#scanpy.pl.MatrixPlot.DEFAULT_EDGE_COLOR "scanpy.pl.MatrixPlot.DEFAULT_EDGE_COLOR")                                 |     |
+| [`DEFAULT_EDGE_LW`](https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.DEFAULT_EDGE_LW.html#scanpy.pl.MatrixPlot.DEFAULT_EDGE_LW "scanpy.pl.MatrixPlot.DEFAULT_EDGE_LW")                                             |     |
+| [`DEFAULT_SAVE_PREFIX`](https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.DEFAULT_SAVE_PREFIX.html#scanpy.pl.MatrixPlot.DEFAULT_SAVE_PREFIX "scanpy.pl.MatrixPlot.DEFAULT_SAVE_PREFIX")                             |     |
+
+Methods
+
+|                                                                                                                                                                                              |                                |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
+| [`style`](https://scanpy.scverse.org/en/stable/api/generated/classes/scanpy.pl.MatrixPlot.style.html#scanpy.pl.MatrixPlot.style "scanpy.pl.MatrixPlot.style")(\[cmap, edge_color, edge_lw\]) | Modify plot visual parameters. |

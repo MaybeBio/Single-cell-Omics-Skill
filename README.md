@@ -11,16 +11,18 @@
 [![Book v0.2.0](https://img.shields.io/badge/Source%20Book-v0.2.0-lightgrey)](https://sc-best-practices.org)
 <br>
 
-**蒸馏教程 theislab/single-cell-best-practices v0.2.0 (2026-06-11) + 6 个社区 awesome-lists，**
+**蒸馏教程 theislab/single-cell-best-practices v0.2.0 (2026-06-11) + 四站官方文档镜像（scanpy / anndata / Seurat / best-practices），**
 
 **让单细胞最佳实践直接落地你的下一轮分析，适配单细胞多组学、空间转录组分析等各类场景**
+
+> **当前版本：v2（coding-first，根目录即 skill）** —— 15 个分析阶段模块（决策 → Python 模板 → R 模板 → 坑 → 验收 → API）+ 13 个可运行脚本 + 6 个社区工具目录。v1 已发布 release，可从历史版本获取。
 
 <br>
 
 <img src="image.png" alt="alt text" width="500">
 
 <br>
-原教程 16 章 50+ notebook + 6 个 awesome-lists + anndata/Scanpy 官方文档 → 24 个章节文件 + 4 个支撑索引
+原教程 16 章 50+ notebook + 四站官方文档镜像 → v1：24 个章节文件 + 4 个索引；v2：15 个阶段模块 + 13 个可运行模板
 
 覆盖从 FASTQ 到多模态整合的完整工作流 + 按模态的工具生态
 
@@ -65,7 +67,7 @@ Skill     ❯ 别直接套 RNA 的 QC 阈值。ADT 的分布是双峰的
             然后 dsb normalization（如果有 empty droplets + isotype
             controls）。CLR 只是 fallback。
 
-            详见 chapters/ch10-surface-protein.md
+            详见 modules/m13_surface_protein_multimodal.md
 ```
 
 ```
@@ -85,8 +87,8 @@ Skill     ❯ 看你手上是什么数据：
             Bio 看 ASW_label / NMI / ARI / isolated_label_silhouette，
             Batch 看 PCR_batch / graph_conn / iLISI / kBET。
 
-            详见 chapters/ch03-cellular-structure.md 和
-            chapters/ch12-multimodal-integration.md
+            详见 modules/m05_clustering.md 和
+            modules/m13_surface_protein_multimodal.md
 ```
 
 ```
@@ -108,7 +110,7 @@ Skill     ❯ 别用 identical CDR3。BCR 会经历 somatic hypermutation
             TCR 没这个问题，scirpy 的 define_clonotype_clusters
             （receptor_arms="all"）就够了。
 
-            详见 chapters/ch11-airr.md
+            详见 modules/m14_airr.md
 ```
 
 ```
@@ -128,7 +130,7 @@ Skill     ❯ 因为 pseudoreplication。把每个细胞当独立样本会严重
             想要 cluster-level enrichment 用 GSEA。
             复杂设计（cell_type × condition）用 limma-fry。
 
-            详见 chapters/ch05-conditions.md
+            详见 modules/m08_differential_expression.md
 ```
 
 ```
@@ -151,7 +153,7 @@ Skill     ❯ 看你数据规模和已有生态：
                -- 不要信 motif enrichment（cluster-level，≠ TF activity）
             6. 配对 RNA+ATAC 跑 FigR 做 GRN（DORC + chromVAR + 相关性）
 
-            详见 chapters/ch14-scatac-seq-tools.md
+            详见 appendix/a01_atac.md
 ```
 
 这不是查询文档。Skill 用的是「per-modality QC 专业化」「normalization 匹配分布」「scVI for raw counts」「BCR 需要 SHM-aware 距离」「pseudobulk 避免 pseudoreplication」「ATAC 用 TF-IDF+LSI 丢 comp 1」这些心智模型在帮你做决策，不是在复读章节标题。
@@ -188,10 +190,12 @@ npx skills add MaybeBio/Single-cell-Omics-Skill -a claude-code
 
 ## 它蒸馏了什么
 
+> 以下为 v1（章节式学习 skill）的构建过程说明，保留作历史记录；v2 已改为根目录的 15 个阶段模块 + 可运行模板。
+
 蒸馏一本 16 章的单细胞领域圣经 + 6 个社区 awesome-lists，需要提取比章节标题更深的东西。这个 Skill 提取两层、五层结构：
 
 - **理论层（Ch 01-12）**--来自 theislab/single-cell-best-practices，每模态的 QC / normalization / 整合 / 下游分析 best practice
-- **工具生态层（Ch 13-17）**--来自 6 个 awesome-lists，按 pipeline stage 组装的工具目录 + 决策规则
+- **工具生态层（Ch 13-17）**--最初来自 6 个 awesome-lists，按 pipeline stage 组装的工具目录 + 决策规则（这些 awesome-lists 已归档；当前 `manuals/` 只保留四站官方文档镜像）
 
 每章提取五层：
 
@@ -269,7 +273,7 @@ npx skills add MaybeBio/Single-cell-Omics-Skill -a claude-code
 **1. 文本提取**——两路来源：
 
 - 原教程：43 个 `.ipynb` + 7 个 `.md` 文件（含代码 cell）→ nbformat 提取 → 合并成 208K token 的 `full_text.txt`
-- 工具目录：6 个 awesome-lists README（seandavi/awesome-single-cell、mdozmorov/sc{RNA,ATAC,HiC}-notes、crazyhottommy/{scRNAseq-analysis-notes,awesome_spatial_omics}）→ 合并成 ~100K token 的补充语料
+- 工具目录：6 个 awesome-lists README（seandavi/awesome-single-cell、mdozmorov/sc{RNA,ATAC,HiC}-notes、crazyhottommy/{scRNAseq-analysis-notes,awesome_spatial_omics}）→ 合并成 ~100K token 的补充语料（现已归档；`manuals/` 现为 scanpy / anndata / Seurat / best-practices 四站官方文档镜像）
 
 **2. 章节切片**——原教程 16 章切到 12 个 per-chapter source 文件（Outlook / Acknowledgements / Glossary / Changelog 合并为 backmatter）；工具目录按模态切到 5 个 tool-ecosystem source 文件。
 
@@ -293,51 +297,22 @@ Key Takeaways → Connects To
 ## 仓库结构
 
 ```
-Single-cell-Omics-Skill/
-├── CLAUDE.md                    # 仓库说明（双层级结构 + 查询路径）
-├── SKILL.md                     # skill 主文件（18 个 Core Frameworks + 24 章索引）
-├── glossary.md                  # 术语表（含工具生态术语）
-├── patterns.md                  # 任务级技术模式（含工具选择模式）
-├── cheatsheet.md                # 决策规则速查（含工具套件选择）
-├── chapters/                    # 24 个蒸馏后的章节文件
-│   ├── ch01-introduction.md
-│   ├── ch02-preprocessing-visualization.md
-│   ├── ch03-cellular-structure.md
-│   ├── ch04-trajectories.md
-│   ├── ch05-conditions.md
-│   ├── ch06-modeling-mechanisms.md
-│   ├── ch07-bulk-deconvolution.md
-│   ├── ch08-chromatin-accessibility.md
-│   ├── ch09-spatial-omics.md
-│   ├── ch10-surface-protein.md
-│   ├── ch11-airr.md
-│   ├── ch12-multimodal-integration.md
-│   ├── ch13-scrna-seq-tools.md          # 工具生态：scRNA-seq
-│   ├── ch14-scatac-seq-tools.md         # 工具生态：scATAC-seq
-│   ├── ch15-schic-tools.md              # 工具生态：scHi-C
-│   ├── ch16-spatial-omics-tools.md      # 工具生态：空间组学
-│   ├── ch17-cross-modality-resources.md # 工具生态：跨模态资源
-│   ├── ch18-anndata-core.md             # anndata：核心结构与 API
-│   ├── ch19-anndata-io-format.md        # anndata：文件格式与 IO
-│   ├── ch20-anndata-advanced.md         # anndata：高级容器（dask/concat/AnnCollection）
-│   ├── ch21-scanpy-core.md              # Scanpy：核心工作流（pp/tl/pl）
-│   ├── ch22-scanpy-api-plotting.md      # Scanpy：API 参考与绘图
-│   ├── ch23-scanpy-clustering-integration.md # Scanpy：聚类与整合
-│   └── ch24-scanpy-advanced.md          # Scanpy：高级方法（pearson/PAGA/dask）
-├── manuals/                     # 工具目录源材料（awesome-lists + anndata/Scanpy 官方文档）
+Single-cell-Omics-Skill/          # v2：根目录即 skill（v1 已发布 release）
+├── SKILL.md                     # 入口：流水线图、10 条防错规则、模块索引
+├── modules/m01–m15.md           # 决策 → Python 模板 → R 模板 → 坑 → 验收 → API（含源码级参数表）
+├── templates/py/ (8)            # 可运行 Python 脚本（scanpy/anndata）
+├── templates/r/ (5)             # 可运行 R 脚本（Seurat v6）
+├── reference/                   # scanpy / seurat / anndata API 速查
+├── appendix/                    # a01 ATAC · a02 bulk 反卷积 · a03 资源/排障 · a04 工具目录
+├── cheatsheet.md · patterns.md · glossary.md
+├── manuals/                     # 官方文档镜像（856 篇）+ 6 个社区工具目录
+│   ├── seurat/ (300) · scanpy/ (310) · anndata/ (193) · sc-best-practices/ (53)
 │   ├── seandavi_awesome-single-cell_README.md
-│   ├── scATAC-seq/mdozmorov_scATAC-seq_notes_README.md
-│   ├── scHiC/mdozmorov_scHiC_notes_README.md
-│   ├── scRNA-seq/mdozmorov_scRNA-seq_notes_README.md
-│   ├── scRNA-seq/crazyhottommy_scRNAseq-analysis-notes_README.md
-│   ├── spatial_omics/crazyhottommy_awesome_spatial_omics_README.md
-│   ├── anndata/                         # anndata 官方文档（20 文件）
-│   └── Scanpy/                          # Scanpy 官方文档（32 文件）
-└── sc-best-practices/           # 原书源材料（16 章 .ipynb / .md）
-    ├── 1-Introduction/
-    ├── 2-Preprocessing_and_visualization/
-    ├── ...
-    └── 16-Changelog/
+│   ├── scRNA-seq/ (2 catalogs) · scATAC-seq/ · scHiC/ · spatial_omics/
+│   └── README.md
+├── tools/                       # 文档抓取/体检脚本
+├── sc-best-practices/           # 原书源材料（16 章 .ipynb / .md）
+├── CLAUDE.md · README.md
 ```
 
 ---

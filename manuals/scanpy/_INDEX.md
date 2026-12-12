@@ -1,0 +1,316 @@
+# scanpy — Local Mirror
+
+Source: <https://scanpy.scverse.org/en/stable> — 310 pages.
+
+Numbering follows the source site's document order.
+
+- [001](001_index.md) — Scanpy – Single-Cell Analysis in Python
+- [002](002_basic_usage.md) — <no title>
+- [003](003_citation.md) — Citation
+- [004](004_community.md) — Community
+- [005](005_contributors.md) — Contributors
+- [006](006_installation.md) — Installation
+- [007](007_quickstart.md) — Quickstart
+- [008](008_references.md) — Bibliography
+- [009](009_usage-principles.md) — Usage Principles
+- [010](010_how-to_cell-cycle.md) — Cell-Cycle Scoring and Regression
+- [011](011_how-to_index.md) — How to
+- [012](012_how-to_knn-transformers.md) — Using other kNN libraries in Scanpy
+- [013](013_how-to_plotting-with-marsilea.md) — Plotting with Marsilea
+- [014](014_tutorials_basics_clustering.md) — Preprocessing and clustering
+- [015](015_tutorials_basics_clustering-2017.md) — Preprocessing and clustering 3k PBMCs (legacy workflow)
+- [016](016_tutorials_basics_integrating-data-using-ingest.md) — Integrating data using ingest and BBKNN
+- [017](017_tutorials_experimental_dask.md) — Usingdaskwith Scanpy
+- [018](018_tutorials_experimental_pearson_residuals.md) — How to preprocess UMI count data with analytic Pearson residuals
+- [019](019_tutorials_index.md) — Tutorials
+- [020](020_tutorials_plotting_advanced.md) — Customizing Scanpy plots
+- [021](021_tutorials_plotting_core.md) — Core plotting functions
+- [022](022_tutorials_trajectories_paga-paul15.md) — Trajectory inference for hematopoiesis in mouse
+- [023](023_dev_ci.md) — CI
+- [024](024_dev_code.md) — Contributing code
+- [025](025_dev_documentation.md) — Documentation
+- [026](026_dev_getting-set-up.md) — Getting set up
+- [027](027_dev_index.md) — Contributing
+- [028](028_dev_release.md) — Making a release
+- [029](029_dev_testing.md) — Tests
+- [030](030_dev_versioning.md) — Versioning
+- [031](031_external_exporting.md) — Exporting
+- [032](032_external_generated_scanpy.external.exporting.cellbrowser.md) — scanpy.external.exporting.cellbrowser
+- [033](033_external_generated_scanpy.external.exporting.spring_project.md) — scanpy.external.exporting.spring_project
+- [034](034_external_generated_scanpy.external.pl.phate.md) — scanpy.external.pl.phate
+- [035](035_external_generated_scanpy.external.pl.sam.md) — scanpy.external.pl.sam
+- [036](036_external_generated_scanpy.external.pl.trimap.md) — scanpy.external.pl.trimap
+- [037](037_external_generated_scanpy.external.pl.wishbone_marker_trajectory.md) — scanpy.external.pl.wishbone_marker_trajectory
+- [038](038_external_generated_scanpy.external.pp.bbknn.md) — scanpy.external.pp.bbknn
+- [039](039_external_generated_scanpy.external.pp.hashsolo.md) — scanpy.external.pp.hashsolo
+- [040](040_external_generated_scanpy.external.pp.magic.md) — scanpy.external.pp.magic
+- [041](041_external_generated_scanpy.external.pp.mnn_correct.md) — scanpy.external.pp.mnn_correct
+- [042](042_external_generated_scanpy.external.pp.scanorama_integrate.md) — scanpy.external.pp.scanorama_integrate
+- [043](043_external_generated_scanpy.external.tl.cyclone.md) — scanpy.external.tl.cyclone
+- [044](044_external_generated_scanpy.external.tl.harmony_timeseries.md) — scanpy.external.tl.harmony_timeseries
+- [045](045_external_generated_scanpy.external.tl.palantir.md) — scanpy.external.tl.palantir
+- [046](046_external_generated_scanpy.external.tl.palantir_results.md) — scanpy.external.tl.palantir_results
+- [047](047_external_generated_scanpy.external.tl.phate.md) — scanpy.external.tl.phate
+- [048](048_external_generated_scanpy.external.tl.phenograph.md) — scanpy.external.tl.phenograph
+- [049](049_external_generated_scanpy.external.tl.sam.md) — scanpy.external.tl.sam
+- [050](050_external_generated_scanpy.external.tl.sandbag.md) — scanpy.external.tl.sandbag
+- [051](051_external_generated_scanpy.external.tl.trimap.md) — scanpy.external.tl.trimap
+- [052](052_external_generated_scanpy.external.tl.wishbone.md) — scanpy.external.tl.wishbone
+- [053](053_external_index.md) — External API
+- [054](054_external_plotting.md) — Plotting: PL
+- [055](055_external_preprocessing.md) — Preprocessing: PP
+- [056](056_external_tools.md) — Tools: TL
+- [057](057_release-notes_index.md) — Release notes
+- [058](058_api_classes.md) — Classes
+- [059](059_api_datasets.md) — Datasets
+- [060](060_api_deprecated.md) — Deprecated functions
+- [061](061_api_experimental.md) — Experimental
+- [062](062_api_generated_classes_scanpy.pl.DotPlot.md) — scanpy.pl.DotPlot
+- [063](063_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_COLORMAP.md) — scanpy.pl.DotPlot.DEFAULT_COLORMAP
+- [064](064_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_COLOR_LEGEND_TITLE.md) — scanpy.pl.DotPlot.DEFAULT_COLOR_LEGEND_TITLE
+- [065](065_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_COLOR_ON.md) — scanpy.pl.DotPlot.DEFAULT_COLOR_ON
+- [066](066_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_EDGECOLOR.md) — scanpy.pl.DotPlot.DEFAULT_DOT_EDGECOLOR
+- [067](067_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_EDGELW.md) — scanpy.pl.DotPlot.DEFAULT_DOT_EDGELW
+- [068](068_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_MAX.md) — scanpy.pl.DotPlot.DEFAULT_DOT_MAX
+- [069](069_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_MIN.md) — scanpy.pl.DotPlot.DEFAULT_DOT_MIN
+- [070](070_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_LARGEST_DOT.md) — scanpy.pl.DotPlot.DEFAULT_LARGEST_DOT
+- [071](071_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_LEGENDS_WIDTH.md) — scanpy.pl.DotPlot.DEFAULT_LEGENDS_WIDTH
+- [072](072_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_PLOT_X_PADDING.md) — scanpy.pl.DotPlot.DEFAULT_PLOT_X_PADDING
+- [073](073_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_PLOT_Y_PADDING.md) — scanpy.pl.DotPlot.DEFAULT_PLOT_Y_PADDING
+- [074](074_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SAVE_PREFIX.md) — scanpy.pl.DotPlot.DEFAULT_SAVE_PREFIX
+- [075](075_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SIZE_EXPONENT.md) — scanpy.pl.DotPlot.DEFAULT_SIZE_EXPONENT
+- [076](076_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SIZE_LEGEND_TITLE.md) — scanpy.pl.DotPlot.DEFAULT_SIZE_LEGEND_TITLE
+- [077](077_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SMALLEST_DOT.md) — scanpy.pl.DotPlot.DEFAULT_SMALLEST_DOT
+- [078](078_api_generated_classes_scanpy.pl.DotPlot.legend.md) — scanpy.pl.DotPlot.legend
+- [079](079_api_generated_classes_scanpy.pl.DotPlot.style.md) — scanpy.pl.DotPlot.style
+- [080](080_api_generated_classes_scanpy.pl.MatrixPlot.md) — scanpy.pl.MatrixPlot
+- [081](081_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_COLORMAP.md) — scanpy.pl.MatrixPlot.DEFAULT_COLORMAP
+- [082](082_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_COLOR_LEGEND_TITLE.md) — scanpy.pl.MatrixPlot.DEFAULT_COLOR_LEGEND_TITLE
+- [083](083_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_EDGE_COLOR.md) — scanpy.pl.MatrixPlot.DEFAULT_EDGE_COLOR
+- [084](084_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_EDGE_LW.md) — scanpy.pl.MatrixPlot.DEFAULT_EDGE_LW
+- [085](085_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_SAVE_PREFIX.md) — scanpy.pl.MatrixPlot.DEFAULT_SAVE_PREFIX
+- [086](086_api_generated_classes_scanpy.pl.MatrixPlot.style.md) — scanpy.pl.MatrixPlot.style
+- [087](087_api_generated_classes_scanpy.pl.StackedViolin.md) — scanpy.pl.StackedViolin
+- [088](088_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_COLORMAP.md) — scanpy.pl.StackedViolin.DEFAULT_COLORMAP
+- [089](089_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_COLOR_LEGEND_TITLE.md) — scanpy.pl.StackedViolin.DEFAULT_COLOR_LEGEND_TITLE
+- [090](090_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_CUT.md) — scanpy.pl.StackedViolin.DEFAULT_CUT
+- [091](091_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_DENSITY_NORM.md) — scanpy.pl.StackedViolin.DEFAULT_DENSITY_NORM
+- [092](092_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_INNER.md) — scanpy.pl.StackedViolin.DEFAULT_INNER
+- [093](093_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_JITTER.md) — scanpy.pl.StackedViolin.DEFAULT_JITTER
+- [094](094_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_JITTER_SIZE.md) — scanpy.pl.StackedViolin.DEFAULT_JITTER_SIZE
+- [095](095_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_LINE_WIDTH.md) — scanpy.pl.StackedViolin.DEFAULT_LINE_WIDTH
+- [096](096_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_PLOT_X_PADDING.md) — scanpy.pl.StackedViolin.DEFAULT_PLOT_X_PADDING
+- [097](097_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_PLOT_YTICKLABELS.md) — scanpy.pl.StackedViolin.DEFAULT_PLOT_YTICKLABELS
+- [098](098_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_PLOT_Y_PADDING.md) — scanpy.pl.StackedViolin.DEFAULT_PLOT_Y_PADDING
+- [099](099_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_ROW_PALETTE.md) — scanpy.pl.StackedViolin.DEFAULT_ROW_PALETTE
+- [100](100_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_SAVE_PREFIX.md) — scanpy.pl.StackedViolin.DEFAULT_SAVE_PREFIX
+- [101](101_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_STRIPPLOT.md) — scanpy.pl.StackedViolin.DEFAULT_STRIPPLOT
+- [102](102_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_YLIM.md) — scanpy.pl.StackedViolin.DEFAULT_YLIM
+- [103](103_api_generated_classes_scanpy.pl.StackedViolin.style.md) — scanpy.pl.StackedViolin.style
+- [104](104_api_generated_scanpy.Neighbors.md) — scanpy.Neighbors
+- [105](105_api_generated_scanpy.Neighbors.compute_eigen.md) — scanpy.Neighbors.compute_eigen
+- [106](106_api_generated_scanpy.Neighbors.compute_neighbors.md) — scanpy.Neighbors.compute_neighbors
+- [107](107_api_generated_scanpy.Neighbors.compute_transitions.md) — scanpy.Neighbors.compute_transitions
+- [108](108_api_generated_scanpy.Neighbors.connectivities.md) — scanpy.Neighbors.connectivities
+- [109](109_api_generated_scanpy.Neighbors.distances.md) — scanpy.Neighbors.distances
+- [110](110_api_generated_scanpy.Neighbors.distances_dpt.md) — scanpy.Neighbors.distances_dpt
+- [111](111_api_generated_scanpy.Neighbors.eigen_basis.md) — scanpy.Neighbors.eigen_basis
+- [112](112_api_generated_scanpy.Neighbors.eigen_values.md) — scanpy.Neighbors.eigen_values
+- [113](113_api_generated_scanpy.Neighbors.rp_forest.md) — scanpy.Neighbors.rp_forest
+- [114](114_api_generated_scanpy.Neighbors.to_igraph.md) — scanpy.Neighbors.to_igraph
+- [115](115_api_generated_scanpy.Neighbors.transitions.md) — scanpy.Neighbors.transitions
+- [116](116_api_generated_scanpy.Neighbors.transitions_sym.md) — scanpy.Neighbors.transitions_sym
+- [117](117_api_generated_scanpy.Preset.md) — scanpy.Preset
+- [118](118_api_generated_scanpy.Preset.calculate_qc_metrics.md) — scanpy.Preset.calculate_qc_metrics
+- [119](119_api_generated_scanpy.Preset.check.md) — scanpy.Preset.check
+- [120](120_api_generated_scanpy.Preset.diffmap.md) — scanpy.Preset.diffmap
+- [121](121_api_generated_scanpy.Preset.draw_graph.md) — scanpy.Preset.draw_graph
+- [122](122_api_generated_scanpy.Preset.highly_variable_genes.md) — scanpy.Preset.highly_variable_genes
+- [123](123_api_generated_scanpy.Preset.leiden.md) — scanpy.Preset.leiden
+- [124](124_api_generated_scanpy.Preset.override.md) — scanpy.Preset.override
+- [125](125_api_generated_scanpy.Preset.pca.md) — scanpy.Preset.pca
+- [126](126_api_generated_scanpy.Preset.rank_genes_groups.md) — scanpy.Preset.rank_genes_groups
+- [127](127_api_generated_scanpy.Preset.scale.md) — scanpy.Preset.scale
+- [128](128_api_generated_scanpy.Preset.score_genes.md) — scanpy.Preset.score_genes
+- [129](129_api_generated_scanpy.Preset.tsne.md) — scanpy.Preset.tsne
+- [130](130_api_generated_scanpy.Preset.umap.md) — scanpy.Preset.umap
+- [131](131_api_generated_scanpy.Verbosity.md) — scanpy.Verbosity
+- [132](132_api_generated_scanpy.Verbosity.debug.md) — scanpy.Verbosity.debug
+- [133](133_api_generated_scanpy.Verbosity.error.md) — scanpy.Verbosity.error
+- [134](134_api_generated_scanpy.Verbosity.hint.md) — scanpy.Verbosity.hint
+- [135](135_api_generated_scanpy.Verbosity.info.md) — scanpy.Verbosity.info
+- [136](136_api_generated_scanpy.Verbosity.level.md) — scanpy.Verbosity.level
+- [137](137_api_generated_scanpy.Verbosity.warning.md) — scanpy.Verbosity.warning
+- [138](138_api_generated_scanpy.datasets.blobs.md) — scanpy.datasets.blobs
+- [139](139_api_generated_scanpy.datasets.ebi_expression_atlas.md) — scanpy.datasets.ebi_expression_atlas
+- [140](140_api_generated_scanpy.datasets.krumsiek11.md) — scanpy.datasets.krumsiek11
+- [141](141_api_generated_scanpy.datasets.moignard15.md) — scanpy.datasets.moignard15
+- [142](142_api_generated_scanpy.datasets.paul15.md) — scanpy.datasets.paul15
+- [143](143_api_generated_scanpy.datasets.pbmc3k.md) — scanpy.datasets.pbmc3k
+- [144](144_api_generated_scanpy.datasets.pbmc3k_processed.md) — scanpy.datasets.pbmc3k_processed
+- [145](145_api_generated_scanpy.datasets.pbmc68k_reduced.md) — scanpy.datasets.pbmc68k_reduced
+- [146](146_api_generated_scanpy.datasets.toggleswitch.md) — scanpy.datasets.toggleswitch
+- [147](147_api_generated_scanpy.datasets.visium_sge.md) — scanpy.datasets.visium_sge
+- [148](148_api_generated_scanpy.experimental.pp.highly_variable_genes.md) — scanpy.experimental.pp.highly_variable_genes
+- [149](149_api_generated_scanpy.experimental.pp.normalize_pearson_residuals.md) — scanpy.experimental.pp.normalize_pearson_residuals
+- [150](150_api_generated_scanpy.experimental.pp.normalize_pearson_residuals_pca.md) — scanpy.experimental.pp.normalize_pearson_residuals_pca
+- [151](151_api_generated_scanpy.experimental.pp.recipe_pearson_residuals.md) — scanpy.experimental.pp.recipe_pearson_residuals
+- [152](152_api_generated_scanpy.get.aggregate.md) — scanpy.get.aggregate
+- [153](153_api_generated_scanpy.get.obs_df.md) — scanpy.get.obs_df
+- [154](154_api_generated_scanpy.get.pca.md) — scanpy.get.pca
+- [155](155_api_generated_scanpy.get.rank_genes_groups_df.md) — scanpy.get.rank_genes_groups_df
+- [156](156_api_generated_scanpy.get.var_df.md) — scanpy.get.var_df
+- [157](157_api_generated_scanpy.io.read.md) — scanpy.io.read
+- [158](158_api_generated_scanpy.io.read_10x_h5.md) — scanpy.io.read_10x_h5
+- [159](159_api_generated_scanpy.io.read_10x_mtx.md) — scanpy.io.read_10x_mtx
+- [160](160_api_generated_scanpy.io.read_csv.md) — scanpy.io.read_csv
+- [161](161_api_generated_scanpy.io.read_excel.md) — scanpy.io.read_excel
+- [162](162_api_generated_scanpy.io.read_h5ad.md) — scanpy.io.read_h5ad
+- [163](163_api_generated_scanpy.io.read_hdf.md) — scanpy.io.read_hdf
+- [164](164_api_generated_scanpy.io.read_mtx.md) — scanpy.io.read_mtx
+- [165](165_api_generated_scanpy.io.read_text.md) — scanpy.io.read_text
+- [166](166_api_generated_scanpy.io.read_umi_tools.md) — scanpy.io.read_umi_tools
+- [167](167_api_generated_scanpy.io.write.md) — scanpy.io.write
+- [168](168_api_generated_scanpy.logging.print_header.md) — scanpy.logging.print_header
+- [169](169_api_generated_scanpy.logging.print_versions.md) — scanpy.logging.print_versions
+- [170](170_api_generated_scanpy.metrics.confusion_matrix.md) — scanpy.metrics.confusion_matrix
+- [171](171_api_generated_scanpy.metrics.gearys_c.md) — scanpy.metrics.gearys_c
+- [172](172_api_generated_scanpy.metrics.modularity.md) — scanpy.metrics.modularity
+- [173](173_api_generated_scanpy.metrics.morans_i.md) — scanpy.metrics.morans_i
+- [174](174_api_generated_scanpy.pl.clustermap.md) — scanpy.pl.clustermap
+- [175](175_api_generated_scanpy.pl.correlation_matrix.md) — scanpy.pl.correlation_matrix
+- [176](176_api_generated_scanpy.pl.dendrogram.md) — scanpy.pl.dendrogram
+- [177](177_api_generated_scanpy.pl.diffmap.md) — scanpy.pl.diffmap
+- [178](178_api_generated_scanpy.pl.dot_area.md) — scanpy.pl.dot_area
+- [179](179_api_generated_scanpy.pl.dotplot.md) — scanpy.pl.dotplot
+- [180](180_api_generated_scanpy.pl.dpt_groups_pseudotime.md) — scanpy.pl.dpt_groups_pseudotime
+- [181](181_api_generated_scanpy.pl.dpt_timeseries.md) — scanpy.pl.dpt_timeseries
+- [182](182_api_generated_scanpy.pl.draw_graph.md) — scanpy.pl.draw_graph
+- [183](183_api_generated_scanpy.pl.embedding.md) — scanpy.pl.embedding
+- [184](184_api_generated_scanpy.pl.embedding_density.md) — scanpy.pl.embedding_density
+- [185](185_api_generated_scanpy.pl.heatmap.md) — scanpy.pl.heatmap
+- [186](186_api_generated_scanpy.pl.highest_expr_genes.md) — scanpy.pl.highest_expr_genes
+- [187](187_api_generated_scanpy.pl.highly_variable_genes.md) — scanpy.pl.highly_variable_genes
+- [188](188_api_generated_scanpy.pl.matrixplot.md) — scanpy.pl.matrixplot
+- [189](189_api_generated_scanpy.pl.paga.md) — scanpy.pl.paga
+- [190](190_api_generated_scanpy.pl.paga_compare.md) — scanpy.pl.paga_compare
+- [191](191_api_generated_scanpy.pl.paga_path.md) — scanpy.pl.paga_path
+- [192](192_api_generated_scanpy.pl.pca.md) — scanpy.pl.pca
+- [193](193_api_generated_scanpy.pl.pca_loadings.md) — scanpy.pl.pca_loadings
+- [194](194_api_generated_scanpy.pl.pca_overview.md) — scanpy.pl.pca_overview
+- [195](195_api_generated_scanpy.pl.pca_variance_ratio.md) — scanpy.pl.pca_variance_ratio
+- [196](196_api_generated_scanpy.pl.rank_genes_groups.md) — scanpy.pl.rank_genes_groups
+- [197](197_api_generated_scanpy.pl.rank_genes_groups_dotplot.md) — scanpy.pl.rank_genes_groups_dotplot
+- [198](198_api_generated_scanpy.pl.rank_genes_groups_heatmap.md) — scanpy.pl.rank_genes_groups_heatmap
+- [199](199_api_generated_scanpy.pl.rank_genes_groups_matrixplot.md) — scanpy.pl.rank_genes_groups_matrixplot
+- [200](200_api_generated_scanpy.pl.rank_genes_groups_stacked_violin.md) — scanpy.pl.rank_genes_groups_stacked_violin
+- [201](201_api_generated_scanpy.pl.rank_genes_groups_tracksplot.md) — scanpy.pl.rank_genes_groups_tracksplot
+- [202](202_api_generated_scanpy.pl.rank_genes_groups_violin.md) — scanpy.pl.rank_genes_groups_violin
+- [203](203_api_generated_scanpy.pl.ranking.md) — scanpy.pl.ranking
+- [204](204_api_generated_scanpy.pl.scatter.md) — scanpy.pl.scatter
+- [205](205_api_generated_scanpy.pl.scrublet_score_distribution.md) — scanpy.pl.scrublet_score_distribution
+- [206](206_api_generated_scanpy.pl.sim.md) — scanpy.pl.sim
+- [207](207_api_generated_scanpy.pl.spatial.md) — scanpy.pl.spatial
+- [208](208_api_generated_scanpy.pl.stacked_violin.md) — scanpy.pl.stacked_violin
+- [209](209_api_generated_scanpy.pl.tracksplot.md) — scanpy.pl.tracksplot
+- [210](210_api_generated_scanpy.pl.tsne.md) — scanpy.pl.tsne
+- [211](211_api_generated_scanpy.pl.umap.md) — scanpy.pl.umap
+- [212](212_api_generated_scanpy.pl.violin.md) — scanpy.pl.violin
+- [213](213_api_generated_scanpy.pp.HashsoloOut.md) — scanpy.pp.HashsoloOut
+- [214](214_api_generated_scanpy.pp.HashsoloResult.md) — scanpy.pp.HashsoloResult
+- [215](215_api_generated_scanpy.pp.HashsoloResult.classification.md) — scanpy.pp.HashsoloResult.classification
+- [216](216_api_generated_scanpy.pp.HashsoloResult.probabilities.md) — scanpy.pp.HashsoloResult.probabilities
+- [217](217_api_generated_scanpy.pp.NeighborsOut.md) — scanpy.pp.NeighborsOut
+- [218](218_api_generated_scanpy.pp.NeighborsResult.md) — scanpy.pp.NeighborsResult
+- [219](219_api_generated_scanpy.pp.NeighborsResult.connectivities.md) — scanpy.pp.NeighborsResult.connectivities
+- [220](220_api_generated_scanpy.pp.NeighborsResult.distances.md) — scanpy.pp.NeighborsResult.distances
+- [221](221_api_generated_scanpy.pp.NormalizeTotalOut.md) — scanpy.pp.NormalizeTotalOut
+- [222](222_api_generated_scanpy.pp.NormalizeTotalResult.md) — scanpy.pp.NormalizeTotalResult
+- [223](223_api_generated_scanpy.pp.NormalizeTotalResult.norm_factor.md) — scanpy.pp.NormalizeTotalResult.norm_factor
+- [224](224_api_generated_scanpy.pp.NormalizeTotalResult.normalized.md) — scanpy.pp.NormalizeTotalResult.normalized
+- [225](225_api_generated_scanpy.pp.PcaOut.md) — scanpy.pp.PcaOut
+- [226](226_api_generated_scanpy.pp.PcaResult.md) — scanpy.pp.PcaResult
+- [227](227_api_generated_scanpy.pp.PcaResult.embedding.md) — scanpy.pp.PcaResult.embedding
+- [228](228_api_generated_scanpy.pp.PcaResult.loadings.md) — scanpy.pp.PcaResult.loadings
+- [229](229_api_generated_scanpy.pp.QcMetricsOut.md) — scanpy.pp.QcMetricsOut
+- [230](230_api_generated_scanpy.pp.QcMetricsResult.md) — scanpy.pp.QcMetricsResult
+- [231](231_api_generated_scanpy.pp.QcMetricsResult.obs.md) — scanpy.pp.QcMetricsResult.obs
+- [232](232_api_generated_scanpy.pp.QcMetricsResult.var.md) — scanpy.pp.QcMetricsResult.var
+- [233](233_api_generated_scanpy.pp.ScaleOut.md) — scanpy.pp.ScaleOut
+- [234](234_api_generated_scanpy.pp.ScaleResult.md) — scanpy.pp.ScaleResult
+- [235](235_api_generated_scanpy.pp.ScaleResult.mean.md) — scanpy.pp.ScaleResult.mean
+- [236](236_api_generated_scanpy.pp.ScaleResult.scaled.md) — scanpy.pp.ScaleResult.scaled
+- [237](237_api_generated_scanpy.pp.ScaleResult.std.md) — scanpy.pp.ScaleResult.std
+- [238](238_api_generated_scanpy.pp.ScrubletOut.md) — scanpy.pp.ScrubletOut
+- [239](239_api_generated_scanpy.pp.ScrubletResult.md) — scanpy.pp.ScrubletResult
+- [240](240_api_generated_scanpy.pp.ScrubletResult.doublet_score.md) — scanpy.pp.ScrubletResult.doublet_score
+- [241](241_api_generated_scanpy.pp.ScrubletResult.predicted_doublet.md) — scanpy.pp.ScrubletResult.predicted_doublet
+- [242](242_api_generated_scanpy.pp.bbknn.md) — scanpy.pp.bbknn
+- [243](243_api_generated_scanpy.pp.calculate_qc_metrics.md) — scanpy.pp.calculate_qc_metrics
+- [244](244_api_generated_scanpy.pp.combat.md) — scanpy.pp.combat
+- [245](245_api_generated_scanpy.pp.downsample_counts.md) — scanpy.pp.downsample_counts
+- [246](246_api_generated_scanpy.pp.filter_cells.md) — scanpy.pp.filter_cells
+- [247](247_api_generated_scanpy.pp.filter_genes.md) — scanpy.pp.filter_genes
+- [248](248_api_generated_scanpy.pp.harmony_integrate.md) — scanpy.pp.harmony_integrate
+- [249](249_api_generated_scanpy.pp.hashsolo.md) — scanpy.pp.hashsolo
+- [250](250_api_generated_scanpy.pp.highly_variable_genes.md) — scanpy.pp.highly_variable_genes
+- [251](251_api_generated_scanpy.pp.log1p.md) — scanpy.pp.log1p
+- [252](252_api_generated_scanpy.pp.neighbors.md) — scanpy.pp.neighbors
+- [253](253_api_generated_scanpy.pp.normalize_shifted_clr.md) — scanpy.pp.normalize_shifted_clr
+- [254](254_api_generated_scanpy.pp.normalize_total.md) — scanpy.pp.normalize_total
+- [255](255_api_generated_scanpy.pp.pca.md) — scanpy.pp.pca
+- [256](256_api_generated_scanpy.pp.recipe_seurat.md) — scanpy.pp.recipe_seurat
+- [257](257_api_generated_scanpy.pp.recipe_weinreb17.md) — scanpy.pp.recipe_weinreb17
+- [258](258_api_generated_scanpy.pp.recipe_zheng17.md) — scanpy.pp.recipe_zheng17
+- [259](259_api_generated_scanpy.pp.regress_out.md) — scanpy.pp.regress_out
+- [260](260_api_generated_scanpy.pp.sample.md) — scanpy.pp.sample
+- [261](261_api_generated_scanpy.pp.scale.md) — scanpy.pp.scale
+- [262](262_api_generated_scanpy.pp.scrublet.md) — scanpy.pp.scrublet
+- [263](263_api_generated_scanpy.pp.scrublet_simulate_doublets.md) — scanpy.pp.scrublet_simulate_doublets
+- [264](264_api_generated_scanpy.pp.subsample.md) — scanpy.pp.subsample
+- [265](265_api_generated_scanpy.queries.biomart_annotations.md) — scanpy.queries.biomart_annotations
+- [266](266_api_generated_scanpy.queries.enrich.md) — scanpy.queries.enrich
+- [267](267_api_generated_scanpy.queries.gene_coordinates.md) — scanpy.queries.gene_coordinates
+- [268](268_api_generated_scanpy.queries.mitochondrial_genes.md) — scanpy.queries.mitochondrial_genes
+- [269](269_api_generated_scanpy.read_loom.md) — scanpy.read_loom
+- [270](270_api_generated_scanpy.read_visium.md) — scanpy.read_visium
+- [271](271_api_generated_scanpy.set_figure_params.md) — scanpy.set_figure_params
+- [272](272_api_generated_scanpy.settings.md) — scanpy.settings
+- [273](273_api_generated_scanpy.settings.override.md) — scanpy.settings.override
+- [274](274_api_generated_scanpy.tl.CellCycleOut.md) — scanpy.tl.CellCycleOut
+- [275](275_api_generated_scanpy.tl.CellCycleResult.md) — scanpy.tl.CellCycleResult
+- [276](276_api_generated_scanpy.tl.CellCycleResult.g2m_score.md) — scanpy.tl.CellCycleResult.g2m_score
+- [277](277_api_generated_scanpy.tl.CellCycleResult.phase.md) — scanpy.tl.CellCycleResult.phase
+- [278](278_api_generated_scanpy.tl.CellCycleResult.s_score.md) — scanpy.tl.CellCycleResult.s_score
+- [279](279_api_generated_scanpy.tl.DptOut.md) — scanpy.tl.DptOut
+- [280](280_api_generated_scanpy.tl.DptResult.md) — scanpy.tl.DptResult
+- [281](281_api_generated_scanpy.tl.DptResult.groups.md) — scanpy.tl.DptResult.groups
+- [282](282_api_generated_scanpy.tl.DptResult.order.md) — scanpy.tl.DptResult.order
+- [283](283_api_generated_scanpy.tl.DptResult.order_indices.md) — scanpy.tl.DptResult.order_indices
+- [284](284_api_generated_scanpy.tl.DptResult.pseudotime.md) — scanpy.tl.DptResult.pseudotime
+- [285](285_api_generated_scanpy.tl.dendrogram.md) — scanpy.tl.dendrogram
+- [286](286_api_generated_scanpy.tl.diffmap.md) — scanpy.tl.diffmap
+- [287](287_api_generated_scanpy.tl.dpt.md) — scanpy.tl.dpt
+- [288](288_api_generated_scanpy.tl.draw_graph.md) — scanpy.tl.draw_graph
+- [289](289_api_generated_scanpy.tl.embedding_density.md) — scanpy.tl.embedding_density
+- [290](290_api_generated_scanpy.tl.filter_rank_genes_groups.md) — scanpy.tl.filter_rank_genes_groups
+- [291](291_api_generated_scanpy.tl.ingest.md) — scanpy.tl.ingest
+- [292](292_api_generated_scanpy.tl.leiden.md) — scanpy.tl.leiden
+- [293](293_api_generated_scanpy.tl.louvain.md) — scanpy.tl.louvain
+- [294](294_api_generated_scanpy.tl.marker_gene_overlap.md) — scanpy.tl.marker_gene_overlap
+- [295](295_api_generated_scanpy.tl.paga.md) — scanpy.tl.paga
+- [296](296_api_generated_scanpy.tl.rank_genes_groups.md) — scanpy.tl.rank_genes_groups
+- [297](297_api_generated_scanpy.tl.score_genes.md) — scanpy.tl.score_genes
+- [298](298_api_generated_scanpy.tl.score_genes_cell_cycle.md) — scanpy.tl.score_genes_cell_cycle
+- [299](299_api_generated_scanpy.tl.sim.md) — scanpy.tl.sim
+- [300](300_api_generated_scanpy.tl.tsne.md) — scanpy.tl.tsne
+- [301](301_api_generated_scanpy.tl.umap.md) — scanpy.tl.umap
+- [302](302_api_get.md) — Get object fromAnnData:get
+- [303](303_api_index.md) — API
+- [304](304_api_io.md) — Reading and Writing
+- [305](305_api_metrics.md) — Metrics
+- [306](306_api_plotting.md) — Plotting:pl
+- [307](307_api_preprocessing.md) — Preprocessing:pp
+- [308](308_api_queries.md) — Queries
+- [309](309_api_settings.md) — Settings
+- [310](310_api_tools.md) — Tools:tl

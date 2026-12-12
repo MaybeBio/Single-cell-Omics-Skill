@@ -1,0 +1,10 @@
+# Plotting: PL
+
+> Source: https://scanpy.scverse.org/en/stable/external/plotting.html
+
+|                                                                                                                                                                                                                                                                 |                                                                      |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| [`pl.phate`](https://scanpy.scverse.org/en/stable/external/generated/scanpy.external.pl.phate.html#scanpy.external.pl.phate "scanpy.external.pl.phate")(adata, \*\[, color, mask_obs, ...\])                                                                    | Scatter plot in PHATE basis.                                         |
+| [`pl.trimap`](https://scanpy.scverse.org/en/stable/external/generated/scanpy.external.pl.trimap.html#scanpy.external.pl.trimap "scanpy.external.pl.trimap")(adata, \*\[, color, mask_obs, ...\])                                                                | Scatter plot in TriMap basis.                                        |
+| [`pl.sam`](https://scanpy.scverse.org/en/stable/external/generated/scanpy.external.pl.sam.html#scanpy.external.pl.sam "scanpy.external.pl.sam")(adata\[, projection, c, cmap, ...\])                                                                            | Scatter plot using the SAM projection or another input projection.   |
+| [`pl.wishbone_marker_trajectory`](https://scanpy.scverse.org/en/stable/external/generated/scanpy.external.pl.wishbone_marker_trajectory.html#scanpy.external.pl.wishbone_marker_trajectory "scanpy.external.pl.wishbone_marker_trajectory")(adata, markers, \*) | Plot marker trends along trajectory, and return trajectory branches. |

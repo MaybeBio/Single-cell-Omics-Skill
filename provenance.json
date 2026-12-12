@@ -1,0 +1,5172 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-12",
+  "extraction_mode": "technical",
+  "total_sources": 860,
+  "sources": [
+    {
+      "filename": "001_index.md",
+      "sha256": "4580bc843cb0b55c5ccc882a21e2e4823221e112bdcc17df10cf54e453c87e64",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "002_introduction_prior-art.md",
+      "sha256": "0e576a2da32c2714ffc873c71f099201467cfb2c4d4093ef9dccdfb0232a508b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "003_introduction_fundamental-data-structures-and-frameworks.md",
+      "sha256": "49e71fbd2fad910f55fb7b85280c2141ff4eb5dcd36f86c0fbf085ed5a9385fa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "004_introduction_advanced-data-structures-and-frameworks.md",
+      "sha256": "9e5242548fb65c43e5eb19ad95a424b5981349c93c0d2dfb5a1b193bd7dc823d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "005_introduction_scrna-seq.md",
+      "sha256": "9e6825f52fa797a977e6db1d6fc8cff3262acf6177cfe5fa655652cee0474b75",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "006_introduction_raw-data-processing.md",
+      "sha256": "6d87c2ed6f931583e438f6a4738135d5b1c4d0dddec575816f028eb2e15dc813",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "007_preprocessing-visualization_quality-control.md",
+      "sha256": "642cda234b86d2f61893c3adc2d0bf912db5bf0abfb5d1ce9d2c41b975088e68",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "008_preprocessing-visualization_normalization.md",
+      "sha256": "20a9480ea56ff992d0f33d10e8c8a1c0aff5cfb55ac88a281d83bbdecdb26de9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "009_preprocessing-visualization_feature-selection.md",
+      "sha256": "9d1208fe6945029524ce9881c06360aa9d3efaa58515a1fe44aacbf2015a1fcb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "010_preprocessing-visualization_dimensionality-reduction.md",
+      "sha256": "9662e7b0af523e8a4b84fa8bce77f4da70efb9ab08bd85175b5c90fe02b5aafe",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "011_cellular-structure_clustering.md",
+      "sha256": "b698016f3c3543c83ca4377c0cbd18681d072dfa754ab9ce4f6889c0b10eb248",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "012_cellular-structure_annotation.md",
+      "sha256": "331cd06b5efd40aa4815bc2be2bd041ea6648f7e0240562fb42b98b1a2febc0a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "013_cellular-structure_integration.md",
+      "sha256": "243c736b7e89f6df14283c4440eae1b07c2f44637e6f3e88801f9c9e715dd0cf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "014_trajectories_pseudotemporal.md",
+      "sha256": "005fca92fa46ec5b02d37d0a3b6775247e41549fe7bcfa2c5a4d254a6c493606",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "015_trajectories_rna-velocity.md",
+      "sha256": "91f1bed7ad36f88b2a153936939b0124ebce32318f2ec5689c9e8e53a797bdb0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "016_trajectories_lineage-tracing.md",
+      "sha256": "de6bc2d9e80b816e3f07dfbcc2fc63018ec6012797be1cfdf880205c9268be36",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "017_conditions_differential-gene-expression.md",
+      "sha256": "dc708c1b70ed1404059af135f4bb6314eb3b5df3b757ed839d8ebea3d4978b55",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "018_conditions_compositional.md",
+      "sha256": "dc1e17ba79bbf0ea8b1eb4d0417ab719689468e1e43a7f3c94bb6dfb20827c71",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "019_conditions_gsea-pathway.md",
+      "sha256": "c23d9a48662322cfdca300147ed7a453e750962f6f0eafbd225f0f5319b0828e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "020_conditions_perturbation-modeling.md",
+      "sha256": "16980bb7dbaa143cf605cd90bbf3e5110f69417a6d1218e392803a49993a292a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "021_mechanisms_gene-regulatory-networks.md",
+      "sha256": "cf421524b07c161be0d82a6145b1516d22d68ad9b18ea6fc8452c4f59b9a3b70",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "022_mechanisms_cell-cell-communication.md",
+      "sha256": "a2b4fe33051b1e660cfb6eaf13745e9a1b2736a7502addb20d3eecfa59801ff5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "023_deconvolution_bulk-deconvolution.md",
+      "sha256": "41ee0a93828898de08ddb6dc67e16af81427b0f649d91e37156baacac9ed640c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "024_chromatin-accessibility_introduction.md",
+      "sha256": "da755bbb091f49ce555026e87c722dbe8e266f78c48f3db72cc3b47c67fe8b87",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "025_chromatin-accessibility_quality-control.md",
+      "sha256": "60e7b8cc6a7bf7e508973a0026e5945e61dfe75532538df35d9950b871aaa722",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "026_chromatin-accessibility_dimensionality-reduction-clustering.md",
+      "sha256": "b86ea8763fac972d832ec728e6fc37068c64a744a83559b5c760622e8f4949b9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "027_chromatin-accessibility_peaks-motifs.md",
+      "sha256": "fccefa97446e26a1b51f54a36adcb6aa661cc0c94b3a7c8b568137216adec497",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "028_chromatin-accessibility_gene-regulatory-networks-atac.md",
+      "sha256": "38cff1dd8459ebe68e2fee1c17019aa0fe6df29b354496766538037926c4e1fb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "029_spatial_introduction.md",
+      "sha256": "322063950a80814b5dc34801ea1ca85853a2e220c4240862a952e998c51a60e7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "030_spatial_data-structures.md",
+      "sha256": "6ec548b70869f7089ddd1b4dd54a1b0455809717c526e00277af05674c5000bb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "031_spatial_neighborhood.md",
+      "sha256": "d335e8651bbaaee735c9c65c480224485c97d8773f0f60421e68a97144123451",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "032_spatial_domains.md",
+      "sha256": "1a7f3b1ac80672d6df94496b7693fd56154abe5d41ef812dd63d56b7803bbb7b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "033_spatial_spatially-variable-genes.md",
+      "sha256": "2feaf9930b7633d23017979bed1e21b0dff9a58585711c6627cd9a2c59a56dbe",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "034_spatial_deconvolution.md",
+      "sha256": "a463f08f66cd90dc35fc517895152f143ce2cb6e9b958846d29f2888e1bcbd53",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "035_spatial_imputation.md",
+      "sha256": "ee060c50769f9f3b850e12b8014b7255b45bc46e4d9b514d7efc3016585fed5d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "036_surface-protein_quality-control.md",
+      "sha256": "e416901b9937a3e77d93cbf12082808a33049d081b83d002e03ccf1e4bbb2c19",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "037_surface-protein_normalization.md",
+      "sha256": "81eba6d667a75d59ed7355a6026fdb356e59cf9c9f267b22ddc44c61786958b4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "038_surface-protein_doublet-detection.md",
+      "sha256": "cd539c60342d069f604e3597910b57baea8bc9b47203ccd4ceb9e49dcf7f9616",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "039_surface-protein_dimensionality-reduction.md",
+      "sha256": "f75bcb50b924db404baaa5179f58dc1741f59e203b80b55653424b01991ddf6d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "040_surface-protein_batch-correction.md",
+      "sha256": "dbae2ab621bbe1fe2d97670c01a3dd815c3b69e3d64d64ffc6ac091968543482",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "041_surface-protein_annotation.md",
+      "sha256": "a0f0d6b65bce7b5fb64198d4a46e7692daa5f30251f0822e898560da9bf593fc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "042_air-repertoire_ir-profiling.md",
+      "sha256": "8b5eb23714399cb684527132072025b1b37de6442153fcf1ceed61699eb769eb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "043_air-repertoire_clonotype.md",
+      "sha256": "5574be2eee359eb75b6d460407d9ab03b251cb953fac9249af862aa48091cc71",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "044_air-repertoire_specificity.md",
+      "sha256": "fa996d6f28ede7892799404ed810f3f160254f13779f3d6fc91f7b1693fb8ecc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "045_air-repertoire_multimodal-integration.md",
+      "sha256": "f0bdfcfdcb91b51358b9454907388a09e90644ed237f5f2c52b4432e4cb36432",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "046_multimodal-integration_paired-integration.md",
+      "sha256": "eccf25f96d3fbe27dee219c493cc3760b6ee274c9268919db70009a3abe7907d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "047_multimodal-integration_advanced-integration.md",
+      "sha256": "0ac59858ef6846e9b6182a92311a06d002335862d0ef4d26c7afcd352341bf74",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "048_introduction_interoperability.md",
+      "sha256": "1ed2a4f9d680562bbfc8adb36609052eb6faeea9202c150de2f0c0f91824ba65",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "049_introduction_rapids-singlecell.md",
+      "sha256": "6ef785d1bb919ea49fe4b525fdda3e099ec42bcdb0b09d88380a6091de9bb0d4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "050_outlook.md",
+      "sha256": "beba954bae0fd7f4c94ab9d215dadc17d2b1d297c234610615e94e2eefa55e4c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "051_acknowledgements.md",
+      "sha256": "d64c26ae31e1823682f58b6bee1acdef52db475ecfa3944ec53293f7014abdff",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "052_glossary.md",
+      "sha256": "ad840cb1d441aacca5eecb97fc4004012518ed6d822e37273673d4cf7f6aca6f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "053_changelog.md",
+      "sha256": "131c1b6b5f4df3a01cafae3a1e7887267283716fa19d0db93f4c651e96ab30b5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "_INDEX.md",
+      "sha256": "b55652f65c5230c069556e6da1b478c87e86634a52d7143554a4b2fcebb78c14",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "001_index.md",
+      "sha256": "9c2faa8f8b98131d3202024b45f57c9ff83af22cff89d505b6c4c95abe666c07",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "002_basic_usage.md",
+      "sha256": "03e8775525a61bd5e5efe78538c2041f74413e80d4ba2ec46e4da643a05762fc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "003_citation.md",
+      "sha256": "00a60b45eb8550f96abcce776fbceee235e91af1e6370cee3ad68e037b252a23",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "004_community.md",
+      "sha256": "c404a3dd44d5dd51622c0d518b95e0166851e6eab3fa0c7f114a7c19ddd6114e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "005_contributors.md",
+      "sha256": "b46939481f769de5752b7daa4b52a72753a86d58a3736f4f4c11fd3817d89092",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "006_installation.md",
+      "sha256": "e91eaab9f3d75c6caec79b8105881a9b2a9f05d6e79db1ea95231308d09ebac5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "007_quickstart.md",
+      "sha256": "b418130654ae2ba53b980cef0c81d0f3fd4b970b94716acd04674cb14ca03688",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "008_references.md",
+      "sha256": "06be5102bfe838c1c7be2254f51d86f739a721941f5787e917bc10ee343d2889",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "009_usage-principles.md",
+      "sha256": "3ab4cdfd5c30567f166d345d3f04f57ec13bbc96a881c706a62a794c9cffde5e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "010_how-to_cell-cycle.md",
+      "sha256": "0ca45b3bc5218313355e4975120e6c4406914c329cfabbf2dedc26ffd8f9e67b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "011_how-to_index.md",
+      "sha256": "16ea78d3a84c23f72a48cf4be7dcb89001bb6e1724e719a50bd8d0b9990bb427",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "012_how-to_knn-transformers.md",
+      "sha256": "df01d4e7eab02156c75062c4720207a33e3ac07cc24425c79628feb52965b364",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "013_how-to_plotting-with-marsilea.md",
+      "sha256": "0db201b68d6a3bf0a0b35c81934784ae070be98104df27d8be8f8d6c7a36e84a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "014_tutorials_basics_clustering.md",
+      "sha256": "39084d922df24608951069c3e65ad2542e2ee46ad8240a256ced08c1ff5ba827",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "015_tutorials_basics_clustering-2017.md",
+      "sha256": "24b2abab12595e0638176672a4812a26afe15148f0ab4084a68a5d5ebe743020",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "016_tutorials_basics_integrating-data-using-ingest.md",
+      "sha256": "60c2559c57652309c91b3f4a69a82a3761a2c906c389f7abd6f22f5c0873f9b0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "017_tutorials_experimental_dask.md",
+      "sha256": "ff5bdf58b9e50e4a27af665d69cc2e2534582ace3354f7c06228c91068c809ee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "018_tutorials_experimental_pearson_residuals.md",
+      "sha256": "720b9e221a2b34f65a728f3b0562f7025cfca94de38a205868a46afaee9c0b55",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "019_tutorials_index.md",
+      "sha256": "938e826622460f9779c92d2dced9ae7f3a8253d95d18e6a7c2077c27a2bae9a0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "020_tutorials_plotting_advanced.md",
+      "sha256": "8c4aba81d485af05c98bdfbf223463f9a5a29efd6a77e30cb6765009a45c6d6e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "021_tutorials_plotting_core.md",
+      "sha256": "198e796e5cac2ebd8a08b9e1e65917cb4898ab208ce4c22e57beff25079d09cc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "022_tutorials_trajectories_paga-paul15.md",
+      "sha256": "47579360d7c36a5dafac3043d6a2af9d9fe8ed34bc50097edef626a3d77cefc5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "023_dev_ci.md",
+      "sha256": "b627a62a9feafc485d8df9c1ae756325da22fcb96f6b10d630545a3de6bd1b95",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "024_dev_code.md",
+      "sha256": "ec1d2ec010a076e5b2a6f810708fb901f81e1fc4d1460608f2653095bc74eb81",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "025_dev_documentation.md",
+      "sha256": "ef9298a46c15d518dfd5ae0c370a06c248c0dfbddd4f37cc4c8de269a052256c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "026_dev_getting-set-up.md",
+      "sha256": "9908a659b967c9480084a2cb9477bcc5af8b13f7ad940960b6cebc1d076e5b25",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "027_dev_index.md",
+      "sha256": "16f3b35f0419071c8b7eb4a6888c1622d41b0c7fee70c74db044d01656f7a11f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "028_dev_release.md",
+      "sha256": "9f768c79d49ff7b3d9fcde7ac43dde05de71e794974ed139e0fde8393a52a040",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "029_dev_testing.md",
+      "sha256": "ff90d9993739495d6c83f5597e4843498e14f66e7ed5d1469a79285028422c8f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "030_dev_versioning.md",
+      "sha256": "f2e544b8dc9f38b42763cedf9599831d3d0fe67e355d41100c4a6a19087dcef7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "031_external_exporting.md",
+      "sha256": "3eda9b315689f63bd0bbf5863982d5c1da5468917f8608af2034caf91db980fc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "032_external_generated_scanpy.external.exporting.cellbrowser.md",
+      "sha256": "2a471db5c5d2768065be2489a60b720300f1e8705f388d2cb4a2fc4cf6715353",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "033_external_generated_scanpy.external.exporting.spring_project.md",
+      "sha256": "2a6098c0b725bba671b41bd6d56ff3d079330cc725b182209b40e9d6749c5b41",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "034_external_generated_scanpy.external.pl.phate.md",
+      "sha256": "21661528eda3274a3b8f6eac51c984ff6de0c0035021af9d7251079e4217490d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "035_external_generated_scanpy.external.pl.sam.md",
+      "sha256": "58803639327fda375fe77e9832ced113a25c12f6b0dcdc411313062cffa297c3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "036_external_generated_scanpy.external.pl.trimap.md",
+      "sha256": "e1f62f27f9f6c89541c95f62a43c0109625c3f89e7ebf8e38ceeb36efaef9f4b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "037_external_generated_scanpy.external.pl.wishbone_marker_trajectory.md",
+      "sha256": "c0296c367c97b0403e5bd74c4b142b30a5fbf598964ea46d5d8a194c7acf8109",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "038_external_generated_scanpy.external.pp.bbknn.md",
+      "sha256": "3ca8fb841f834be201516cc8579d0bc423620852d0053c488f6de94fd3db23b1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "039_external_generated_scanpy.external.pp.hashsolo.md",
+      "sha256": "fee0a0b75d9bc567ee235d622d238e5dda494cffb6a3df1c3db65c30d309f0e9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "040_external_generated_scanpy.external.pp.magic.md",
+      "sha256": "aa1a2537240be325e187bd075181d8c9b495d5c66783168fd7a054c49d34182f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "041_external_generated_scanpy.external.pp.mnn_correct.md",
+      "sha256": "95cd19d3a2143cc0996e073919781273cb68a0f58cd6ad27d4251ae834102fb6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "042_external_generated_scanpy.external.pp.scanorama_integrate.md",
+      "sha256": "1720e515231a1b0f3190fb9e4f5e32d5fa9f384acddf0a931c9a9841598fe130",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "043_external_generated_scanpy.external.tl.cyclone.md",
+      "sha256": "034a3bc836641858a01d0ee7e1acb8b99e7fce628f94e45f068ae8612bc9fbf6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "044_external_generated_scanpy.external.tl.harmony_timeseries.md",
+      "sha256": "107260514a864b6ccb0fd1e5b2105327db576b85dd730199cd71aecdeb877eff",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "045_external_generated_scanpy.external.tl.palantir.md",
+      "sha256": "e9155b8b44e7a41cbdc3ae043cb3b431c51c810739cfc65ff627fe16517e3bbd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "046_external_generated_scanpy.external.tl.palantir_results.md",
+      "sha256": "881e69fd5c30f95d2332a603408d14131cf0b75721157d3c93cb7edb27396086",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "047_external_generated_scanpy.external.tl.phate.md",
+      "sha256": "54f858befa0b1a242c3f24f950c9968c330fd61fa492dea3fa5461107a1ed724",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "048_external_generated_scanpy.external.tl.phenograph.md",
+      "sha256": "6e76a0117673c5662f3a13a553cb147acf3ac359b677c309a8b7a8067b053139",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "049_external_generated_scanpy.external.tl.sam.md",
+      "sha256": "6aa83115b421f3b6dc928bf43d54b799876b2c0fd6892c34f5441741fb004901",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "050_external_generated_scanpy.external.tl.sandbag.md",
+      "sha256": "58487a09a45be4e3ccbcb7dc8ded228f21d9fb4fd45df2dc1d9e58fa6b4fe978",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "051_external_generated_scanpy.external.tl.trimap.md",
+      "sha256": "4f8561d56f33b33f1d9fee26c0d559f3dbd9e9366efab6451e6722fc0a196ad7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "052_external_generated_scanpy.external.tl.wishbone.md",
+      "sha256": "0ffa7057a40d76841cf0ebd4009d4902eec53af669f4e465735fa646460bd3a7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "053_external_index.md",
+      "sha256": "3686cc091012b01e8fbacab22b9570d6ae794618c255b6606d057a22e91085ef",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "054_external_plotting.md",
+      "sha256": "0403dfc5bef4d40b0ee08b6d586c508d38fb578cf72a5a519ad2c0f3afa76609",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "055_external_preprocessing.md",
+      "sha256": "835f4623785d7cee39956a80f0ebbd3002422c654884bf6fcefc11b03c2092f5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "056_external_tools.md",
+      "sha256": "09f02eebb5a85caf60b615ffa518f5b05859bb2bdda44e521334ecd3f8c2a7c0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "057_release-notes_index.md",
+      "sha256": "bb404ddbbc43ed42a0b9d43d59c4169f888f9cbc16d1947820e9b132a9311dee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "058_api_classes.md",
+      "sha256": "bfbfa774c52d3d97b957337824a160295caced3ee860b787716aa24a93c65291",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "059_api_datasets.md",
+      "sha256": "5a502767af6f7364f0a86d77099cb1b5311841405f374273b6811b76d4928271",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "060_api_deprecated.md",
+      "sha256": "e5edb63bc2d6729c718cc7b9b0e6a3179bc5e5ccc9ac28a4d1afa3ae6bdb7dfc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "061_api_experimental.md",
+      "sha256": "ad218cee60d7462a7d1793c12a98266edb76f4fcce0da6cbb028deab71028501",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "062_api_generated_classes_scanpy.pl.DotPlot.md",
+      "sha256": "31e08f93ff3cba73a66653963f409b3e9dc9a784ee98f78316189e9c2571dcc7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "063_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_COLORMAP.md",
+      "sha256": "d0b8aae84e42f71effef1898e4222da6d2ef38277b9f353e98d1e2a2b74f8449",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "064_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_COLOR_LEGEND_TITLE.md",
+      "sha256": "c11ce67bfb1ff4b902ae8085593ce5f3f49794c5c072ef60df603e93539322a4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "065_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_COLOR_ON.md",
+      "sha256": "0000269be4007f2d3df8a1b8693444bc4344bf425e26aad5d3d2f90ae2308e7b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "066_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_EDGECOLOR.md",
+      "sha256": "48ecfb69e5b469f75faa0b4b5244c98bce5b874dc0d929fe2b8b13ab13387dc7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "067_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_EDGELW.md",
+      "sha256": "5928a6f5f38ae2d86906518122cbf439d29eb932aa0c0cda2fc03771c6a47fc8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "068_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_MAX.md",
+      "sha256": "f40c9ff0376ea4032e348f65ab8925e8d7da9c5a834c0751e155016690ceb4d8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "069_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_DOT_MIN.md",
+      "sha256": "e93cac946338e5320ab17aded87dc2efe64fe9f5aad391311118641628525e46",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "070_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_LARGEST_DOT.md",
+      "sha256": "2c81455f2a6bb61232704ec460dfbcafde7660cb27e7f9971e3e2e7c445a41b5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "071_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_LEGENDS_WIDTH.md",
+      "sha256": "badf546bd40854478526b6a8f29a664326d867fe9497bfd68294d80a947d13c3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "072_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_PLOT_X_PADDING.md",
+      "sha256": "d5fbdb354b7e5206da8d365e3e3fc18758fa579357996363554b084c1359c4ec",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "073_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_PLOT_Y_PADDING.md",
+      "sha256": "5d482dd882be04697801e516e72b7f163681537e7ead6aade82da6b22d6f14eb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "074_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SAVE_PREFIX.md",
+      "sha256": "bb6783ad096ab7b705c578c3bdf4440032d42d2fbe797e6a03959da0b5954b16",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "075_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SIZE_EXPONENT.md",
+      "sha256": "00cb87da0b47ca2b03033b837147ecc376eda43324c57ec5da600d3a695c775e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "076_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SIZE_LEGEND_TITLE.md",
+      "sha256": "82402f6e623e3d3173b13e72ecfa186121ec01ba136c4e4573438274645fb20a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "077_api_generated_classes_scanpy.pl.DotPlot.DEFAULT_SMALLEST_DOT.md",
+      "sha256": "2cfc1022ea11822c62af54a133fb6b5f58dfc9e387d981783b4830b07ff82afd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "078_api_generated_classes_scanpy.pl.DotPlot.legend.md",
+      "sha256": "9baf58a8e63c309ea543293765b17e0c0a738f6dcc079e1c43ebd1ec7ad3a3bb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "079_api_generated_classes_scanpy.pl.DotPlot.style.md",
+      "sha256": "3111d5e44b875d01895429e246d13f4860e51fc939f80d2cac90cfb6c7828692",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "080_api_generated_classes_scanpy.pl.MatrixPlot.md",
+      "sha256": "6603f593b56bc5d457e0f65c35c76ca72c648255a56bc9a1a0481977eb69aba9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "081_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_COLORMAP.md",
+      "sha256": "f9b765c681406f83a4621b082ac5e27caf52d082677573adbce10b326329445c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "082_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_COLOR_LEGEND_TITLE.md",
+      "sha256": "5d4307fbfe097e24208cf3c1b379374143629ad0103633382b760f3973bd0689",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "083_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_EDGE_COLOR.md",
+      "sha256": "7e933ed6485deadd6804517c5e11884a166e88dc88603322580466483e14bea8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "084_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_EDGE_LW.md",
+      "sha256": "ab4ff4eae08561ec41bfd2de01b0d9f6fa16634b34701cacdaad0a6f4d2a2195",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "085_api_generated_classes_scanpy.pl.MatrixPlot.DEFAULT_SAVE_PREFIX.md",
+      "sha256": "ca68f8a25cacc110d1fec30070ef2d1c47a0c5eb145677cc986324a90bb7de1c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "086_api_generated_classes_scanpy.pl.MatrixPlot.style.md",
+      "sha256": "521de394a3f9f36d32b6335b575667c9e1edf0b2fecebdf5ceda3249ac6e4eb7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "087_api_generated_classes_scanpy.pl.StackedViolin.md",
+      "sha256": "3a3331f424f20baaaeb95054f70d3d2a00ed695893c2c2b2d3919dc45091fb84",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "088_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_COLORMAP.md",
+      "sha256": "f612916395f60136007f24a19d41222a77a7bb43c846b888187ad162b67c5055",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "089_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_COLOR_LEGEND_TITLE.md",
+      "sha256": "4dd232f81faaeecb476ff076a5cecc21788d7ab0a7d9ac78911b5aaa9edf40d8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "090_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_CUT.md",
+      "sha256": "994aea36f6019cca17cefed59cfc61782fb9903fd356731d39b7dcffe4c044fa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "091_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_DENSITY_NORM.md",
+      "sha256": "5fa02e4e0f2a3eace8805b151b90da09f84cc982412e3917fb2e9a9309f60d05",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "092_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_INNER.md",
+      "sha256": "06336192481cdfcc46855102a6358147b20152b59a20068a3801a9d8ea66aff2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "093_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_JITTER.md",
+      "sha256": "42a35fe9509e99fc1f2504be21a608855ed7654a06f2d9f0d025daf7fd679242",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "094_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_JITTER_SIZE.md",
+      "sha256": "43a23411921cf6fa3f5727c0a071077b70444be7ee7392d82aa54723da37ba82",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "095_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_LINE_WIDTH.md",
+      "sha256": "98b7c31c2c846cb3fc855584658abbda4593f5f6c0b5e229eac8b92331bba07c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "096_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_PLOT_X_PADDING.md",
+      "sha256": "a7cf0d6358765599b9a7fd2775aa452bfee2625a53a8728b04592d2a9b9a3010",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "097_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_PLOT_YTICKLABELS.md",
+      "sha256": "dd022874047891cf7733fca39dd285a75f14cd1de084b7452292e6fa3606b8b0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "098_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_PLOT_Y_PADDING.md",
+      "sha256": "360fb05bbe5e4b6a9b477b2791aa53baedcb38a4ffa9be1c3f939a768d51e0a3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "099_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_ROW_PALETTE.md",
+      "sha256": "86bf886ad54bc4f942294f877c1c0229e5b9caa17765fc30803149ef07f04135",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "100_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_SAVE_PREFIX.md",
+      "sha256": "e9cc22599b8c597c9fa5c96a8f790afcfb1e1216fc7b384d0d0e05f94d10fafd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "101_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_STRIPPLOT.md",
+      "sha256": "0e1d3ba700575cac6aefcf4ea9f1770483d93f1c04a99e82b872b1f6019d1e87",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "102_api_generated_classes_scanpy.pl.StackedViolin.DEFAULT_YLIM.md",
+      "sha256": "e5b05d64d9f51f3774c585ff8cd6629bbbd3399a3bee6a86cdade78008103de6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "103_api_generated_classes_scanpy.pl.StackedViolin.style.md",
+      "sha256": "13b8eeae9568ffa813c2cd7c23b49a84260015684398d88fc0b81d0b0bb33c96",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "104_api_generated_scanpy.Neighbors.md",
+      "sha256": "c31e5e58055bce4016d0f4df9a1777171ec203c2859d1fb535f6b38b209d9fc4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "105_api_generated_scanpy.Neighbors.compute_eigen.md",
+      "sha256": "305f4a1325e340b9692c4880fa7bc8a906f5aad08d283fcbd0179f2d0f24c622",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "106_api_generated_scanpy.Neighbors.compute_neighbors.md",
+      "sha256": "eb5b2e2fc149ad79522c4729b4df80158f416a3e5ced25acee60e86c599cb191",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "107_api_generated_scanpy.Neighbors.compute_transitions.md",
+      "sha256": "0bd2d7755ccfe17daccb9e309a0f76757d222d2f1002a0b83f5a0add60b09f2f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "108_api_generated_scanpy.Neighbors.connectivities.md",
+      "sha256": "9e06efafa3b7ee6fb2ff913c122bc3f7d1d6b446faf62e370d79c3ecf1d5aa7a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "109_api_generated_scanpy.Neighbors.distances.md",
+      "sha256": "4618eab9f1b3d5c7437725fa6481a726c9e3f75870f41c93069c875d8a323774",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "110_api_generated_scanpy.Neighbors.distances_dpt.md",
+      "sha256": "f915c3a183c545affb39bb6234dccb70f3215bfba38a3784c1dde8b6a91e27c1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "111_api_generated_scanpy.Neighbors.eigen_basis.md",
+      "sha256": "64a45c6ebd482bf9f1689b77c52f72600967a5192ac2204b51005aeddf30a472",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "112_api_generated_scanpy.Neighbors.eigen_values.md",
+      "sha256": "62fa5b808cd59e5b90a1c5138084810c6df2ca73b173d5a01ca7dfc8282d9d35",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "113_api_generated_scanpy.Neighbors.rp_forest.md",
+      "sha256": "afc328ddae62660e0f3a943f64ba67ccf606d984d1676e8352ab43007d70f87b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "114_api_generated_scanpy.Neighbors.to_igraph.md",
+      "sha256": "ceec98433356dcbc280847ed4b0a59d070bd0680fbc1925f836e86e194621e4b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "115_api_generated_scanpy.Neighbors.transitions.md",
+      "sha256": "15c138cab3fff8500067de801d2d54d28de9d67253cdb400032c8183d29d3b04",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "116_api_generated_scanpy.Neighbors.transitions_sym.md",
+      "sha256": "a5ec06e52eb1a8272c853fb924d9cb6676ac61eead4cf12b45e12135582bce29",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "117_api_generated_scanpy.Preset.md",
+      "sha256": "266b9d5bdeadec38d33f09b8740d8baae0ce3dd506a4bba5d20d0d67124ab115",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "118_api_generated_scanpy.Preset.calculate_qc_metrics.md",
+      "sha256": "632ec75da9a2aa6d38a10143703f6ab7a35f02621518dba3952d514ea00d5a1d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "119_api_generated_scanpy.Preset.check.md",
+      "sha256": "e55220385724a566f96f3ca0630ad2cf331e29e7a0e6996c3c0c22edc2e296a3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "120_api_generated_scanpy.Preset.diffmap.md",
+      "sha256": "136823378bae719e68ece5096308e517785825c368640ef37406167c9208770e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "121_api_generated_scanpy.Preset.draw_graph.md",
+      "sha256": "8cfbeabb22e81e54b6f0dfd0d58ac5d8ab2a2f999e599db1e9a30bc06fbe06f0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "122_api_generated_scanpy.Preset.highly_variable_genes.md",
+      "sha256": "dd660c17ad1ee09f5d8f3a7210d1b2dff7ebcc40522f748302b14f9ef84fc0fb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "123_api_generated_scanpy.Preset.leiden.md",
+      "sha256": "9740198de005e0e10f45c60b2af5b14d50638fdb15f2ea558ef0f36515b1b8af",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "124_api_generated_scanpy.Preset.override.md",
+      "sha256": "4e7cc40065402f23c0991a517b8aa866fac3c32d9beec9b251f7d94fa65f6b29",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "125_api_generated_scanpy.Preset.pca.md",
+      "sha256": "8eea3cf4127ac0a720d031bbf2cb66ca812329d7c5a7ba021107d549a82c08cf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "126_api_generated_scanpy.Preset.rank_genes_groups.md",
+      "sha256": "9e79c8f6b838bfa354fe90925421473cac5e40228c47221602ee53d884a77829",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "127_api_generated_scanpy.Preset.scale.md",
+      "sha256": "58f2fb791303228858aec28483eed82adb2afede57a73069a425bccb6d03c94d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "128_api_generated_scanpy.Preset.score_genes.md",
+      "sha256": "83cc65cc3d0c345cc49008d56f6f660afa426d4b92eab6bf304d33771a2526b7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "129_api_generated_scanpy.Preset.tsne.md",
+      "sha256": "b1f8e8c40dff96c0dc9ac5144976b474d397bccadaab118b168bd337095cd736",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "130_api_generated_scanpy.Preset.umap.md",
+      "sha256": "bab4636dfde35b9dd4d37527102c70f254ee2a5cefa6eff82e9aa22f21292402",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "131_api_generated_scanpy.Verbosity.md",
+      "sha256": "6a2a069912d2bc048f8b3c713fce0afda1fcb0bdae37aa4276c996740dd0d201",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "132_api_generated_scanpy.Verbosity.debug.md",
+      "sha256": "285c6a8717ce2ef80174f1bb2a21fa382d5e22df5742566a8c1942a6f3557b65",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "133_api_generated_scanpy.Verbosity.error.md",
+      "sha256": "552ece9a88ec058c85fb37f25f52a263f6fdc10857ee12d5013d553026ca74bf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "134_api_generated_scanpy.Verbosity.hint.md",
+      "sha256": "962c2bd6ef5cf54628d64024000babb6f72c95d96e3f93a02526a84a72f7be85",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "135_api_generated_scanpy.Verbosity.info.md",
+      "sha256": "1b3410d8b22e1b2656d6417bd9e65245e96217dd72e52d966e91356ed160ad33",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "136_api_generated_scanpy.Verbosity.level.md",
+      "sha256": "d8c5d5a3e5f4829fe6fd8fbe9598b2161bc8b80d351fd0298f504cea35a0486a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "137_api_generated_scanpy.Verbosity.warning.md",
+      "sha256": "fc418583c4a5cada4a17c8a42f64f1c970b8959f254a332dc53e294415c4be84",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "138_api_generated_scanpy.datasets.blobs.md",
+      "sha256": "fb5ac81904190f3f005945d35a8e1328b15a20b52e0ec425d8267c1e5513be08",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "139_api_generated_scanpy.datasets.ebi_expression_atlas.md",
+      "sha256": "ea57f9bca494b441c195eb56c40efef53577fc8932b9cf4683b2829485c344e5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "140_api_generated_scanpy.datasets.krumsiek11.md",
+      "sha256": "1fee0493ddf5e98c9f9a3e5e0d157d32183e6925a8e7d86f03610712608e2a84",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "141_api_generated_scanpy.datasets.moignard15.md",
+      "sha256": "caf96a9f122d26c57f26ffb18726ebc6990182b57e41017ff97c729eb34e0c48",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "142_api_generated_scanpy.datasets.paul15.md",
+      "sha256": "42ec80e220f62665ea9d0d769c4531b20e64cb5e5f8c4ce4cb358d837fdf37b5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "143_api_generated_scanpy.datasets.pbmc3k.md",
+      "sha256": "37d2dddf84079b5ee9f5ff48a023ee4fcc21591e92ec9594a0f3a273790ad05e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "144_api_generated_scanpy.datasets.pbmc3k_processed.md",
+      "sha256": "4e051786e3be5511da515186befa137b3c6c3ff9b5319da16f718ce778dae10b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "145_api_generated_scanpy.datasets.pbmc68k_reduced.md",
+      "sha256": "81fff7bda626f03a1b4f159d58322362391ea9e018868418fae0b823f2657c63",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "146_api_generated_scanpy.datasets.toggleswitch.md",
+      "sha256": "fb9684584afee61cf21d28b837d8c78dd40ba29398f819f56cc0bb8084792fb6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "147_api_generated_scanpy.datasets.visium_sge.md",
+      "sha256": "8269b584092fb73449bdd5f89b9403a59c4b5237cdb2f6b9a09e1dbfd1c88831",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "148_api_generated_scanpy.experimental.pp.highly_variable_genes.md",
+      "sha256": "f80c2f23ec3ab08ef04a89f78dc112d875b497fbdbb4e690b478e91a4752dd47",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "149_api_generated_scanpy.experimental.pp.normalize_pearson_residuals.md",
+      "sha256": "0439d918904423f78d2cad9075dcca2c73c72ba0331ebfb512425b8df13b7e99",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "150_api_generated_scanpy.experimental.pp.normalize_pearson_residuals_pca.md",
+      "sha256": "6ca0ae414ca3065985a0aab24dcca9cb0921d326511e81056e09720c4627d1f2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "151_api_generated_scanpy.experimental.pp.recipe_pearson_residuals.md",
+      "sha256": "829aed93a45f925b34b6b27dd8078037da021a358548684da56154735d1d20d4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "152_api_generated_scanpy.get.aggregate.md",
+      "sha256": "06e8f50d1cc8d60a77860123a2f581b66fc69e23bf9dba46783ab795e9ebdaa5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "153_api_generated_scanpy.get.obs_df.md",
+      "sha256": "91c6dbd9364777531c09d95da9631a5da39728d1b7ae6efe550c21e574ffafcc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "154_api_generated_scanpy.get.pca.md",
+      "sha256": "af5dedbc687c1104f2092995a03a99f955c8ebc1c98ca8db316d3dfe5a8ee235",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "155_api_generated_scanpy.get.rank_genes_groups_df.md",
+      "sha256": "7e94bc47513508ab7d5f69a29237e5396be0ceb4fadb3950fe81ed8301d40ff4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "156_api_generated_scanpy.get.var_df.md",
+      "sha256": "623a8954df19babe4e11ea0147dfbdf8f2fd5cbd0f7eca0f076c8cf5c9a78d24",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "157_api_generated_scanpy.io.read.md",
+      "sha256": "df034ce0c41274bb321dc942b8638437cca94279dea25527ec112c2839bfc9b5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "158_api_generated_scanpy.io.read_10x_h5.md",
+      "sha256": "f37615775a73d062b5ef81cae6a70b640d313f0f90de8c215f7a71f82ee2ab39",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "159_api_generated_scanpy.io.read_10x_mtx.md",
+      "sha256": "374fa9d084ead683b043caa674d8308807d977dec06cb15bdfa00e32d1a2be10",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "160_api_generated_scanpy.io.read_csv.md",
+      "sha256": "43d3b8fc4faa3fcc56777c2c6a9131839f2b2987aa7e4b9f030255a80f9727c9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "161_api_generated_scanpy.io.read_excel.md",
+      "sha256": "38232cf59cefbf5ef464fe83dd5d5c699ed1916394744c7735b946dcd4505cc0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "162_api_generated_scanpy.io.read_h5ad.md",
+      "sha256": "3f145f8b3a5c94af720a1e4767eece55c6d231ce166c682f94bf283ca883eefd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "163_api_generated_scanpy.io.read_hdf.md",
+      "sha256": "59d1925c7a4851ea8a4596b367b46b4912cda28a7fbe8971ff8cc4266f183234",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "164_api_generated_scanpy.io.read_mtx.md",
+      "sha256": "4715bdd178c906483f94fec329b4f396843613636b6acba3441ad0880173b908",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "165_api_generated_scanpy.io.read_text.md",
+      "sha256": "4d73ab57c68a610d20e26dbe3da2282b521cb9471d3b91aac6f98d1018beb72c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "166_api_generated_scanpy.io.read_umi_tools.md",
+      "sha256": "a40658bd9415158295ae773738a9ef0fb32e1e4acd5b2555a5b1f590727719b9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "167_api_generated_scanpy.io.write.md",
+      "sha256": "d696d44a23ecfe6b4f5ad43d82d80b2a7ec4dfe41bf38187a50e29ad307699d0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "168_api_generated_scanpy.logging.print_header.md",
+      "sha256": "a1886d33929386adf4c698322402514471f50b51561fd4c6262762aaca3d4eb7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "169_api_generated_scanpy.logging.print_versions.md",
+      "sha256": "fc6733acd34085b25ef2f5e099f6342a150b828625cec4fa46c28ba8b7498b25",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "170_api_generated_scanpy.metrics.confusion_matrix.md",
+      "sha256": "1a4a8ce4cb8f9d8d3e664f80148928d6e6aed59616e10fa0722ffea0ed813c9c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "171_api_generated_scanpy.metrics.gearys_c.md",
+      "sha256": "d7b6e70ba86d291a32bcd9672df4b35d3c53f72eba923fea91c652393f3e9ad2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "172_api_generated_scanpy.metrics.modularity.md",
+      "sha256": "1f07ea6fc8b00f9e17c109604264ba07631ba94bf6e3f0c4b3a52b0d2345bc7b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "173_api_generated_scanpy.metrics.morans_i.md",
+      "sha256": "a2a06091b4344bf609a61e6e626370d259990cb49a06900958cd65cfdf2d704e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "174_api_generated_scanpy.pl.clustermap.md",
+      "sha256": "1544544c74f94d0032fdc3aac2fce0c2712514fd60598f1a7a2699289737e830",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "175_api_generated_scanpy.pl.correlation_matrix.md",
+      "sha256": "8589ffc05780dda3442b2f965df0e4fa35d7889544809651f3fe7fb840e24125",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "176_api_generated_scanpy.pl.dendrogram.md",
+      "sha256": "ce6bce3263b4b8f06b36e2a5f98bb3a4ed3c5abe8526a0175c41f46fe5212857",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "177_api_generated_scanpy.pl.diffmap.md",
+      "sha256": "b0737f2921b363f430b739a8027c6bc8bcd678053fc05aeba1adf9bb60d82886",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "178_api_generated_scanpy.pl.dot_area.md",
+      "sha256": "52c5ef137e73a2650cf8510b4f2958ac3d9ba72b66b851f201457f0d9026664d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "179_api_generated_scanpy.pl.dotplot.md",
+      "sha256": "18ee31a7704b251827328776177dbb44b92f24882f3bd0f1856772daa54a02eb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "180_api_generated_scanpy.pl.dpt_groups_pseudotime.md",
+      "sha256": "dd54b79d91917161d568c9d61e503416d032dcac824c5fe072cba18b42ad9e66",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "181_api_generated_scanpy.pl.dpt_timeseries.md",
+      "sha256": "5b49a47346eff92f70d849c99f5751fc274f00fd25deb6d59e67141512a7f5fa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "182_api_generated_scanpy.pl.draw_graph.md",
+      "sha256": "1a81e005cbe4b9a741b0588a72e50c8aa3b83c8b89102f4ec6b6eed459d8e4b6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "183_api_generated_scanpy.pl.embedding.md",
+      "sha256": "7704e23d4577ed203d84ad873f6aec004f7fb277b0cd63f8eff5a644cc2ce5dd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "184_api_generated_scanpy.pl.embedding_density.md",
+      "sha256": "718ef76cffbc4a02af414c136ce2e483c37269178a45dea5ba782c93b35e08ef",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "185_api_generated_scanpy.pl.heatmap.md",
+      "sha256": "905b4e182af4936a9e1f39a3a54a8d4486a717beedc7e7d3f6a0131734e64c1d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "186_api_generated_scanpy.pl.highest_expr_genes.md",
+      "sha256": "c4e5a02529abf89da348f877c42597bb9a5f435a46118594b6465d0814d9ee80",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "187_api_generated_scanpy.pl.highly_variable_genes.md",
+      "sha256": "2a6caf04d85b30549e6df0270b908fb02b626645004a52d3977358f85fdeff53",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "188_api_generated_scanpy.pl.matrixplot.md",
+      "sha256": "8e2f143c79d2e5c8e44015210498bfb5a129df3ce5cb1de047c659c779bb1ac4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "189_api_generated_scanpy.pl.paga.md",
+      "sha256": "e90bae4ab7e1ef4bde87847e2a9b68a624f07735336701a71c413d258dc4acff",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "190_api_generated_scanpy.pl.paga_compare.md",
+      "sha256": "73c4a19c22c8fbca6d42435ff47bb8df0d3b3e8cbd9f443a85fbf4b934e25e4d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "191_api_generated_scanpy.pl.paga_path.md",
+      "sha256": "056fdeb52ef4794e2794185f92718eb15ea43d36edc9f65b64f759e1b43f332d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "192_api_generated_scanpy.pl.pca.md",
+      "sha256": "894dab89bb338606a7e3b968e30da112d3a70aef9343501a8ae4c7b2dd725ca8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "193_api_generated_scanpy.pl.pca_loadings.md",
+      "sha256": "ad39c34160de78ed04f140bbdf0560b177759ccc395ae94353580adac937d086",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "194_api_generated_scanpy.pl.pca_overview.md",
+      "sha256": "509e6533613d58d783221d93d72b24a98154e93d1d94f5695cb219d61c96593c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "195_api_generated_scanpy.pl.pca_variance_ratio.md",
+      "sha256": "702efc8a85a59bc223bf3b37213cfe5f6af8839d61b85152fa246ee16b58b3fc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "196_api_generated_scanpy.pl.rank_genes_groups.md",
+      "sha256": "07ba09fc4ec6b3fb0e498782ad66e329913e02504ef6894fa40d6b760cc2dd8d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "197_api_generated_scanpy.pl.rank_genes_groups_dotplot.md",
+      "sha256": "3f81fecae89405ca6eee3ca55580513bab4486c910cabb899ef4f48554091195",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "198_api_generated_scanpy.pl.rank_genes_groups_heatmap.md",
+      "sha256": "9d1bd9fd5840f2bf3fe13ec1b52406f649c616f4aa75ec8ebe712838955a2e53",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "199_api_generated_scanpy.pl.rank_genes_groups_matrixplot.md",
+      "sha256": "0bd8ea5c714f1454ca1bd3fa88b6f4afee7885b7e2a10f9e7a6fe54680b544d2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "200_api_generated_scanpy.pl.rank_genes_groups_stacked_violin.md",
+      "sha256": "0032cca768252e45e246aabd993889c71eb964b6e92fdfa30a549e0d8c4c43d7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "201_api_generated_scanpy.pl.rank_genes_groups_tracksplot.md",
+      "sha256": "9ad4d5e37a51012c5b643278057a6a54918e5b2ef8187ea5abcfccbe8905daef",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "202_api_generated_scanpy.pl.rank_genes_groups_violin.md",
+      "sha256": "10f3a6c445bb40649d6b5bfd7b4bd462ad51d3fb832c35a31abb6c271be542f4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "203_api_generated_scanpy.pl.ranking.md",
+      "sha256": "8bc624e3b37e01b26d6321c5239716943fe9db04180270d3193937f4cb47bb20",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "204_api_generated_scanpy.pl.scatter.md",
+      "sha256": "42f0d6a9d03379987569e240ebf4c289872be58a2a1caf89f87650b4d2d85c8b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "205_api_generated_scanpy.pl.scrublet_score_distribution.md",
+      "sha256": "825b31dc8c9e57d9adc7016ae28aefca7e3e323db38c5e9517970d6b032ac648",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "206_api_generated_scanpy.pl.sim.md",
+      "sha256": "525fba3b5e77a8480b23c41a7313d0dc32bb0139d176706464e97210073e9a1e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "207_api_generated_scanpy.pl.spatial.md",
+      "sha256": "98a9294bac80598b99224d0fecd16456ea9f6bc8d8bb80b83d4f932634038d88",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "208_api_generated_scanpy.pl.stacked_violin.md",
+      "sha256": "6bde3d859e084413466673215a684b4f06a0634f900fc783deba9b68fd4fe76c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "209_api_generated_scanpy.pl.tracksplot.md",
+      "sha256": "394b7e037e7b2d74210d06d8bb34e01d76c1f9a7a9dd8484b61c30527a403345",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "210_api_generated_scanpy.pl.tsne.md",
+      "sha256": "9cd97b2eb7dabf651ba8c7221efd1232b204bd8d1ef0c12ff8cc35a48d424fca",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "211_api_generated_scanpy.pl.umap.md",
+      "sha256": "13b2853c30be1b5e7c320f5e2eed399a3257643d08aea82c4a39f1e69247f62a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "212_api_generated_scanpy.pl.violin.md",
+      "sha256": "7661040872a48aa5eb69b304311194471944e6a68859f912918bea8ed418f3b8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "213_api_generated_scanpy.pp.HashsoloOut.md",
+      "sha256": "2ec25f5c2eb12c52ef095dc1c3ceb0c385e2d3b6df20ffcb9dccff3e3db7f61c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "214_api_generated_scanpy.pp.HashsoloResult.md",
+      "sha256": "3b401c7cd5e691cb41a20464d8a885aaa2fa85df2bbd87777c8bc8373cbddb53",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "215_api_generated_scanpy.pp.HashsoloResult.classification.md",
+      "sha256": "607b333949fc686d91a4362d0aea12ae42c076ddfe0efa5f1bda1d5e2ddf0727",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "216_api_generated_scanpy.pp.HashsoloResult.probabilities.md",
+      "sha256": "45bfbf8d39bb58d27306b1165ad91f0638089a2c0bdee3b05b6ef855448d956e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "217_api_generated_scanpy.pp.NeighborsOut.md",
+      "sha256": "1bd013260e90bd2c5baa02ecc1d9a51d666619c3ccb29448c4c72d2e39f262b7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "218_api_generated_scanpy.pp.NeighborsResult.md",
+      "sha256": "29d072d04bcd9909faeb45db11e76c414c4bcb3026036fa3bd587e1dbc62f016",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "219_api_generated_scanpy.pp.NeighborsResult.connectivities.md",
+      "sha256": "2d6018cd5b6e328ba31474e90b19ebf347a1027baf3d7c95fc7a00de41d91dd8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "220_api_generated_scanpy.pp.NeighborsResult.distances.md",
+      "sha256": "2536e3d45149ac1c40eeff1a920feb1efadbb1b8974766545992d98c18c2a381",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "221_api_generated_scanpy.pp.NormalizeTotalOut.md",
+      "sha256": "ab9cb333d7ba920523fa5a234a5fb18bfbc2741d3158beaec6278903ec88f116",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "222_api_generated_scanpy.pp.NormalizeTotalResult.md",
+      "sha256": "64ec6e25ba9c4a4096df98b73f5026596b64c2691ac60845d3bb220d660e2517",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "223_api_generated_scanpy.pp.NormalizeTotalResult.norm_factor.md",
+      "sha256": "28ab9bcccde64fcc3ec86f403d568579def0c7c31b1344e2ce53a591461e1e66",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "224_api_generated_scanpy.pp.NormalizeTotalResult.normalized.md",
+      "sha256": "36f2adb26ee23fa5a5148e9978d6a9f32326cd26036afd7cbd2d2a0b053f66ac",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "225_api_generated_scanpy.pp.PcaOut.md",
+      "sha256": "5ec6cb5f797da7f6bd4ff77bffa33a77145f4c0310464d99c0eb4773dfc82f5c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "226_api_generated_scanpy.pp.PcaResult.md",
+      "sha256": "84534670f4ead415c2ec300d2b32408fac112009c6b4b4d8bfc033a91dee3cec",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "227_api_generated_scanpy.pp.PcaResult.embedding.md",
+      "sha256": "9daf6f4dd7bd30c9467f765634d7009fab02abc492ed8092a9c6afe683f515e3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "228_api_generated_scanpy.pp.PcaResult.loadings.md",
+      "sha256": "b9feaa441ac0d9132a99d667655e201c79fc1f6ee259169c523a803ae6266a0e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "229_api_generated_scanpy.pp.QcMetricsOut.md",
+      "sha256": "b5934d9e2f728551df239c0c6f6188966fdfc5828af1fd084605d04412a3f61c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "230_api_generated_scanpy.pp.QcMetricsResult.md",
+      "sha256": "2b99e32b636fe97543e316b0d24d9ed9d208bdf2e215e453a92daf58e58fd3b5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "231_api_generated_scanpy.pp.QcMetricsResult.obs.md",
+      "sha256": "430061295e22ec4c1b4d18ca2914e4512497903626f9098e62ee0ee1bc9d5ef0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "232_api_generated_scanpy.pp.QcMetricsResult.var.md",
+      "sha256": "76a872b7f4ea0d2455a2e45967694d4ed37bde846e7f856ba2b4e34926152f7b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "233_api_generated_scanpy.pp.ScaleOut.md",
+      "sha256": "ac4935f317678eb400258ddf3ca0e88633cf3fa5cab3997a941066aa968eeacb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "234_api_generated_scanpy.pp.ScaleResult.md",
+      "sha256": "8fef8a9ac5319c28fe34c287eed776514a1a9a1941569080887bf98555ec32dc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "235_api_generated_scanpy.pp.ScaleResult.mean.md",
+      "sha256": "c066a16f1e13858d1f532e55083336d7e1ac8c5e3493b3c13a1ce64865e448d0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "236_api_generated_scanpy.pp.ScaleResult.scaled.md",
+      "sha256": "5ccb7707e4d5d8ed4caa3cd46b2a0c4a4da3bd5222de0b7e4e172f4d9553af76",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "237_api_generated_scanpy.pp.ScaleResult.std.md",
+      "sha256": "8917f39761e8bc2a3bece7902c23c59dcc09c23fe505dddeb78ee39ddba9df79",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "238_api_generated_scanpy.pp.ScrubletOut.md",
+      "sha256": "4505190e14cf1cdeccd1b28ea4c23a15ac97b6bc1021d8757704513fcb846771",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "239_api_generated_scanpy.pp.ScrubletResult.md",
+      "sha256": "69375e3de4ac9fdf74c65d8d533e1387106dd8b1f12854735ed022bcaaf3d2b4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "240_api_generated_scanpy.pp.ScrubletResult.doublet_score.md",
+      "sha256": "c408951f3c89a902c6650bf92f9720cc1fe648007a300c289b02f14a4d00724f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "241_api_generated_scanpy.pp.ScrubletResult.predicted_doublet.md",
+      "sha256": "f80cd7102bbfbbad6769e609bebae32b2abe222258576fc43f49090aa3cdc5e7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "242_api_generated_scanpy.pp.bbknn.md",
+      "sha256": "020163191b9f0a3d75006a7e555de61a03d501452e22bd26f94e74ca329f9515",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "243_api_generated_scanpy.pp.calculate_qc_metrics.md",
+      "sha256": "d98feb22ae5a7c47f55481464d692700715208c5a51372c821bfcb82dd0218f8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "244_api_generated_scanpy.pp.combat.md",
+      "sha256": "03d6f71cee86d4e14ee6b06a7e69574bf9b5ce3cbc9e500d3802f2f6e5cf7cb0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "245_api_generated_scanpy.pp.downsample_counts.md",
+      "sha256": "f5dbd4833ca2d970b2af6d07ae51cece566b29d0775ed306eb0874de76246504",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "246_api_generated_scanpy.pp.filter_cells.md",
+      "sha256": "39a055dced5790c631f4030937f3e5f9e2b16914b6d06583e72136190bba3419",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "247_api_generated_scanpy.pp.filter_genes.md",
+      "sha256": "1fae0f2eb4d0fdbdf1176b7b30846b224efbd78749f11b5fdfbc7c3a509a2c70",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "248_api_generated_scanpy.pp.harmony_integrate.md",
+      "sha256": "681ddee7cce23b24e05f6d3acf0a112b1fd969ac11b8cdb3aac80f2466d26c9d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "249_api_generated_scanpy.pp.hashsolo.md",
+      "sha256": "de79ec10b5d9c1ee68a9ee364058303557fc850984966f3ff0f838034082c598",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "250_api_generated_scanpy.pp.highly_variable_genes.md",
+      "sha256": "49fcda50f582065c2ef96550acf45f4eb25d598d4b7c2aeb5a7854942c908fb9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "251_api_generated_scanpy.pp.log1p.md",
+      "sha256": "ae11ad4f9c44344d060ff8b2b2246f6c341273a9050ede6efcc6953bea35c986",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "252_api_generated_scanpy.pp.neighbors.md",
+      "sha256": "f44788bab94426956ae32797a0dd59c334ef17bb3665bf86afa0c901fd61a4cb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "253_api_generated_scanpy.pp.normalize_shifted_clr.md",
+      "sha256": "4cd370e35cb5823b8b0ecbd51e317df254060be3a46ccbf2dc0e1f7983ceaa35",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "254_api_generated_scanpy.pp.normalize_total.md",
+      "sha256": "ce851aa9aecfec6c65e7884dc540d120cf564013c2d1c56990126054857a6b47",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "255_api_generated_scanpy.pp.pca.md",
+      "sha256": "159a47b96f257d62ecdf0bf7867e1f9714464905844b4ea6f8605e16562f6559",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "256_api_generated_scanpy.pp.recipe_seurat.md",
+      "sha256": "ccbaf0fe9b1bc09672b2720c74203608e5f7b0e605b209ab9af57f9e75d0cef3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "257_api_generated_scanpy.pp.recipe_weinreb17.md",
+      "sha256": "dca907f86a5ee3d725b7f3fab41ee512f8d79ed2dbbc967b2e7d87837f9f89f7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "258_api_generated_scanpy.pp.recipe_zheng17.md",
+      "sha256": "ee02741e37d9a50a7010101ceebeea5ab45c8fd0bac264d2cca8cb87848b9ea6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "259_api_generated_scanpy.pp.regress_out.md",
+      "sha256": "9d2cbac3bf54a51e38441822b94a9001bb4e068b46f9064e470606f7668eac22",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "260_api_generated_scanpy.pp.sample.md",
+      "sha256": "f0ec918ba54adff1886a1cf9d9e150520dcb415649b63a12052cc181a2263c91",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "261_api_generated_scanpy.pp.scale.md",
+      "sha256": "30cb2b233fda219718d9713f4133cc2f946ff615ee6748b2f26ba4da354ee0fa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "262_api_generated_scanpy.pp.scrublet.md",
+      "sha256": "1701b1a584628901e81fd3bcd3e88e320b497d0d262e53b984e5648f0f0aafee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "263_api_generated_scanpy.pp.scrublet_simulate_doublets.md",
+      "sha256": "b6659fff5651b14670608843a492247e3e26586b972341446bf87c9a8183f18a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "264_api_generated_scanpy.pp.subsample.md",
+      "sha256": "db994932e2725a79ab55537814024534d305b5b7f912eecd618a6987c372d2c9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "265_api_generated_scanpy.queries.biomart_annotations.md",
+      "sha256": "c5b20c0a21be95448d6ffe8abb358e5eb8ebc93c278adaf95c888096bc274b20",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "266_api_generated_scanpy.queries.enrich.md",
+      "sha256": "19336c6cecf7a68c5d7ed663c49b899f70f17363a3ac5510f4d352416f5d69b4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "267_api_generated_scanpy.queries.gene_coordinates.md",
+      "sha256": "ac285b7a636ce2493266b8e33dd751658a24ffb12c6039ba831f233daa879598",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "268_api_generated_scanpy.queries.mitochondrial_genes.md",
+      "sha256": "0bfa62941f73c37afc1564e577aeb037994ee9dfe10e4606e58f3ff1dddfe42d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "269_api_generated_scanpy.read_loom.md",
+      "sha256": "09e79fd80abeaa15902b3b7736d98b9ebdfe09799c42d2b4901309f027a101a8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "270_api_generated_scanpy.read_visium.md",
+      "sha256": "1de38c2a4889ec515a2facd54948237b5a43781fc1ec9d7d95360a9b51fbd935",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "271_api_generated_scanpy.set_figure_params.md",
+      "sha256": "0a119dc85d12cf9fafb5b00a68d95f6e40002b34ae9c95fddf16ecb638696302",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "272_api_generated_scanpy.settings.md",
+      "sha256": "d42096a6e82374766abfccd363308593ed9b865159389890718b699520975d99",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "273_api_generated_scanpy.settings.override.md",
+      "sha256": "fba60496a65c4cf2fff05f14687fb621e10d4b089e5461ea61215f9e701bbde5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "274_api_generated_scanpy.tl.CellCycleOut.md",
+      "sha256": "718b6e51aeaa390d37a51204a2e22ab90375491b96e7451ed01985eff2172b2f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "275_api_generated_scanpy.tl.CellCycleResult.md",
+      "sha256": "8542c2d0d4220c64c3d5b5e69b77b0a1a8a1ec9e25d2e5f4385d3f8aff41afe2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "276_api_generated_scanpy.tl.CellCycleResult.g2m_score.md",
+      "sha256": "0ca8f7e79ee9890fe32e8dc3ba975fed36c4ef18bcf1c437b957951eae6e5992",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "277_api_generated_scanpy.tl.CellCycleResult.phase.md",
+      "sha256": "191bd85badbb7f1c86315102d8a4373005b4d76955b0077c4e18e507897b0ffc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "278_api_generated_scanpy.tl.CellCycleResult.s_score.md",
+      "sha256": "585ef9d31fc3a5525ef8ada0b9b3663febdf04b1f57ecbad8032315c7cd13e4b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "279_api_generated_scanpy.tl.DptOut.md",
+      "sha256": "92f0b036e7bdbbddd018352d1eff63a28b452cafcbf4dcbaba3fb782668ed860",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "280_api_generated_scanpy.tl.DptResult.md",
+      "sha256": "dcecefad0cb6d53e32815ed55d9dcb8c2b5d6a0d1d1fe2f604520cc281b9e862",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "281_api_generated_scanpy.tl.DptResult.groups.md",
+      "sha256": "d7248f9d81a95276990f2a144f2815c60b8f9c52f45773e79a5bcd8e5d452358",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "282_api_generated_scanpy.tl.DptResult.order.md",
+      "sha256": "4f4921712d4edd4c65158e0a2a08d5222470f0cbac44a0d00ea1de4e4245eddf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "283_api_generated_scanpy.tl.DptResult.order_indices.md",
+      "sha256": "4f9044dc2c8c0972f63d78cab4fb784416a2607e3324d0f0eb92905f310b56cd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "284_api_generated_scanpy.tl.DptResult.pseudotime.md",
+      "sha256": "58342b78534f5248761ba07e6fe8fcd77648ca857d4c0c84081d467e63e8f9f2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "285_api_generated_scanpy.tl.dendrogram.md",
+      "sha256": "46b869c13218a0b30695ea98497e5f9b59cb05e19195e1fbb80997dbb1a70ec1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "286_api_generated_scanpy.tl.diffmap.md",
+      "sha256": "4b0622ccc056046dae11def2fad2ed32347fa0e4e070c8e58860108a692205f0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "287_api_generated_scanpy.tl.dpt.md",
+      "sha256": "ea5f1e08a6d36c4a9bbc816024bdc6b7bc84d3474fd48d65a73473dc8b94bb60",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "288_api_generated_scanpy.tl.draw_graph.md",
+      "sha256": "dc96ca21f7bb8ebd664cbabde635fed4a5207f1d410a4e62b000b75d9a290cac",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "289_api_generated_scanpy.tl.embedding_density.md",
+      "sha256": "3d8da81723d62d5e6138574308e2ebf5235c5aae8f318fc633bdc4651b485b87",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "290_api_generated_scanpy.tl.filter_rank_genes_groups.md",
+      "sha256": "4a63d070b86f877e9c9b3c8b37651da74e0b6ed5577d429463232f449ad917ba",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "291_api_generated_scanpy.tl.ingest.md",
+      "sha256": "41d645dd2003341a907216ee9c0901bb89e31cd840fd42ca70dfd2e8583eef7c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "292_api_generated_scanpy.tl.leiden.md",
+      "sha256": "73c0721fcefb0b1bd054f67a0546c951f5deb71d2d9bfcb07b74e087ed7f8d59",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "293_api_generated_scanpy.tl.louvain.md",
+      "sha256": "ecd53b688391684cfb281f39fb101c6dcfef7c798ea37cdc2aa70908b8a95aaa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "294_api_generated_scanpy.tl.marker_gene_overlap.md",
+      "sha256": "113045d226868027d6732920fd1c4bb047a4bd0f3ffb3cce8570421b1cf3df17",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "295_api_generated_scanpy.tl.paga.md",
+      "sha256": "f0ed5d317797755b0378c7a6219d4891fe4222a8045e3690c77817cd2646be75",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "296_api_generated_scanpy.tl.rank_genes_groups.md",
+      "sha256": "3d21b80c9bb20e4ca406fc542ad6fc6ca62b798e5f7144b494775cd35b5a1bcf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "297_api_generated_scanpy.tl.score_genes.md",
+      "sha256": "9f193f6e5e966ccefee07f11005fa8a7f76e12ac9b6e45b826d3effefb324833",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "298_api_generated_scanpy.tl.score_genes_cell_cycle.md",
+      "sha256": "ea5c79a98d1de3feca012a88e893252ab81a1233281a088bb400343dda6cf066",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "299_api_generated_scanpy.tl.sim.md",
+      "sha256": "d9dc98ac7d407ec3dc1199a1175abe31abfb6e1668c5cb5f359429a98883570e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "300_api_generated_scanpy.tl.tsne.md",
+      "sha256": "ee3a62fde2b9e1292384f265396ae05c55e3c63087297bab9bd523e0231e816c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "301_api_generated_scanpy.tl.umap.md",
+      "sha256": "e63738fa20b51926f307aaf24a7ea9e4520fbd8472b6918a238beb88f924fa71",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "302_api_get.md",
+      "sha256": "25b1a8c0f50917f38497c3ee933dc35dfcee05ae99519b5a3383b8c92843e467",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "303_api_index.md",
+      "sha256": "3df0b7a3eac223ee8b11af3793f92f75a935c8897d513f588077f9aa8417486e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "304_api_io.md",
+      "sha256": "fabdff31cec3ed1b853a99c2581c2f929fb9c2a9b316ce20e5a0a37cf30a7343",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "305_api_metrics.md",
+      "sha256": "16f2ac425c0a5202605b6d7fbf5ad6933221434d35ca9128f9ab5604e8cfed0c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "306_api_plotting.md",
+      "sha256": "3a559878955622b125548070c012bbdfa37e694984fc6911006bf61415a3de75",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "307_api_preprocessing.md",
+      "sha256": "b0bb88410fa21e9ef613c9717b052020e9de825dfbbbaf897871845b0882a9e8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "308_api_queries.md",
+      "sha256": "1c04ce37dff3a98e53f3b02649aa258cfeabf1f675e996ff0df0dbe1085ba199",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "309_api_settings.md",
+      "sha256": "9a330565dd42f842c801df6e1f96484561e44525733a3097f82cb670a4bbfdd2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "310_api_tools.md",
+      "sha256": "4230e2b2a5186715a51fe1926fa63e102e80418a3a977c2cd316bbd5aa17312c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "_INDEX.md",
+      "sha256": "315ba0737466019aa911c4ba0e9e77126c56520104e89e9d21d0135c6f099138",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "001_index.md",
+      "sha256": "79b1068bc2a054aa7265e00cbe5ca4758cc1cd415a8c017e39c07586e8f59db4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "002__key_contributors.md",
+      "sha256": "6095990778bb7e1f4fc505e86ee7a400e3c70dddb3cf75d0f911d4d4562e408d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "003_accessors.md",
+      "sha256": "d9e4be95548cb581d2213d7f08053ddf3f2017717e3a1d18a645bd196e6ba3ee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "004_api.md",
+      "sha256": "df492c60c5779f7c0a1afe16d6c1ac0b54a5cde3f6a22fd4a193e18f2f84788c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "005_citation.md",
+      "sha256": "7bfc77daf7ea10209d516ec319ed2788eb532cc36fb8a61b040bff6493973590",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "006_contributing.md",
+      "sha256": "529a0a6997d907e2335eaa9a70299835e6b8fdc2dac07648735ff6c549aedd83",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "007_fileformat-prose.md",
+      "sha256": "7b10a0b1ac2263e04f0166511c68e73343e0e31fab09dd2a11e6803f01a71955",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "008_generated_anndata.AnnData.md",
+      "sha256": "433efe854f4d81692f59b4e9943d78b372671b3cdc783b8d29c875ae7d99eb44",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "009_generated_anndata.AnnData.T.md",
+      "sha256": "0091729cc47574ac5c91b28c5fabf0e70cc89dbf6dbda143bb065636de6a4e66",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "010_generated_anndata.AnnData.X.md",
+      "sha256": "0481465c8875111d3fa08f5edefa2a2ed52ebcaee6c9ec347626f6483a9ebb56",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "011_generated_anndata.AnnData.__contains__.md",
+      "sha256": "2dc3709efb9bf818876c0ccaa57f4a694ef8b372e82cfe30fc02071d9b94db2f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "012_generated_anndata.AnnData.__getitem__.md",
+      "sha256": "e5ffe0e56a4cec79f2d5ee053847ac1ca99215bdef95a04742b012497d1ddc26",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "013_generated_anndata.AnnData.__setitem__.md",
+      "sha256": "3c0da559fb1c1c1f9955276b45dca5a7b719c26c20b7eee243b4bdbacc608be2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "014_generated_anndata.AnnData.__sizeof__.md",
+      "sha256": "0c7f3e4beb1918bae3621fa02bdb0f5aed200ff9697bbb5ebf3282329d7b9a74",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "015_generated_anndata.AnnData.chunk_X.md",
+      "sha256": "e3497351ccca09cf87fc7aa78d18b227b27e64b6b87bfb6928f550c6c2b1017b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "016_generated_anndata.AnnData.chunked_X.md",
+      "sha256": "95a0a04b2cc3e6640b4f528498353f476852e4195eaf0081988e926592f0dea7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "017_generated_anndata.AnnData.copy.md",
+      "sha256": "1c6980abc34503241676e08dddf4aec5f4ebd9e9b01948ba77cc59fdfc57ae92",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "018_generated_anndata.AnnData.filename.md",
+      "sha256": "8ad0d1fe1f5c4ed3ae497b78b24f1c9b6053b05923563a052a29f3e9af99c189",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "019_generated_anndata.AnnData.is_view.md",
+      "sha256": "591624a5d91f2f3ac204aed013f63b6ef6af15c9f8be54e13eca656089a9b85d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "020_generated_anndata.AnnData.isbacked.md",
+      "sha256": "9bad0d8ea1b355e15d031226884802c89cb8bc07656eded04220c23086985188",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "021_generated_anndata.AnnData.layers.md",
+      "sha256": "62786f123e3f286ac3d607952230a945d3ab7edca3d1f3c5085d57d0471ceeec",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "022_generated_anndata.AnnData.n_obs.md",
+      "sha256": "b5f68741b9da116979b5280efab9b86575b977f176af66733567b60183051b73",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "023_generated_anndata.AnnData.n_vars.md",
+      "sha256": "73e289f1db30bfe526a7622d511cb4f7a32414261d2ad88156ca79d9f7b61d7b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "024_generated_anndata.AnnData.obs.md",
+      "sha256": "736323f667095aa6d219494d003daccf5614d105f210ac7cc2ca155e62092b50",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "025_generated_anndata.AnnData.obs_keys.md",
+      "sha256": "d18cb7348daa323a9dcc26a779e4462472d8dcc8127c8c49e9bb0e8b9520668e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "026_generated_anndata.AnnData.obs_names.md",
+      "sha256": "e264a1dc77bc1c1a136b526ef53144688abf6036294e8181eb4fd58226e72a79",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "027_generated_anndata.AnnData.obs_names_make_unique.md",
+      "sha256": "c46732c1e36f79e5cb923cddef9e73fd2eac9f0726267fb74be9382cf468d521",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "028_generated_anndata.AnnData.obs_vector.md",
+      "sha256": "f7c37416bbd5eef1809fcf82d2a08642df4379b4d02d8d5f89436d2d1caf8a5b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "029_generated_anndata.AnnData.obsm.md",
+      "sha256": "0ce71d43a816f3892977667008fa04ea4997c33dccc11ff868c539365742f2c2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "030_generated_anndata.AnnData.obsm_keys.md",
+      "sha256": "610d22189b6ab94f46cfd4ad1dce19e7e86b6d29044186bda2df55c2c60a7f24",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "031_generated_anndata.AnnData.obsp.md",
+      "sha256": "c3390c859c22cf0a6df76f842a6aa463b25d3e74d65df1683c77dffab83976bf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "032_generated_anndata.AnnData.raw.md",
+      "sha256": "badddf420a7a78ede4e55853ad1848c888456577773e81693533fd5ce9c0d1d9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "033_generated_anndata.AnnData.rename_categories.md",
+      "sha256": "9652e18ec4ecbddd540bf7ff41fabf7779f3808c64d78365df06c67141f35f0c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "034_generated_anndata.AnnData.shape.md",
+      "sha256": "7f146a3174b3ffd7981bd7c1dd0590e455a3c382bc2fd7286ddfe927b9e4d2a5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "035_generated_anndata.AnnData.strings_to_categoricals.md",
+      "sha256": "117c5e79ceaa14e4d1d8f422699730f0c616d6f3906b7122bcdb67d02e51f196",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "036_generated_anndata.AnnData.to_df.md",
+      "sha256": "b2866dc60cd4a7d6de20c777f4c245ddfe74c80bd7097ddc8667eea64f132cba",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "037_generated_anndata.AnnData.to_memory.md",
+      "sha256": "351b69299bff96d882c870bc8d15a304aa5edb9fa0e367dd8de43c3faa3c7e52",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "038_generated_anndata.AnnData.transpose.md",
+      "sha256": "014fc1c2e10cfc2b5c34a360e3888cc91dbaf556cfcc569f8477e3f5d1720877",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "039_generated_anndata.AnnData.uns.md",
+      "sha256": "8210b1aa120d713ebb4a24e9cacc123fcc1f39220585d4904e44c9148b173b6d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "040_generated_anndata.AnnData.uns_keys.md",
+      "sha256": "5568e13f038261b09681a47f4a7c5cfe5d7fc74fab89337c90af866e6543f635",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "041_generated_anndata.AnnData.unwriteable.md",
+      "sha256": "5c2fe56997150aa3ccf39203353b612bc2cf1b06a0623f548a79ccf4d7d5310b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "042_generated_anndata.AnnData.var.md",
+      "sha256": "3160a4bfddfe8595380e8635c2e61542ea6d4b65873d62878f8f7f51bdfdd3a0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "043_generated_anndata.AnnData.var_keys.md",
+      "sha256": "ad01ec2e64bdc5c33493173243b9e4b4ec711f96ff037b651e221e95e60695d4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "044_generated_anndata.AnnData.var_names.md",
+      "sha256": "e42567c264ad16e964b55233f4aaba966079a7b7471e7ee39bae0ff3f8bac83d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "045_generated_anndata.AnnData.var_names_make_unique.md",
+      "sha256": "aa3b086a685d07675d8c6b15b899b3f80019515913aa298ced41a258de3f79c9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "046_generated_anndata.AnnData.var_vector.md",
+      "sha256": "c88862035e85144f74b1378b62491a2d6d0b99f2c43b0470dfc9e31546a7c686",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "047_generated_anndata.AnnData.varm.md",
+      "sha256": "78307ef321bd51ffd6973dee3e0cd9fdd57600af7e4b1a01dbe3064907d2d01f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "048_generated_anndata.AnnData.varm_keys.md",
+      "sha256": "8dfb26c48ad6ea7436830058d2f06b0399b2cab22b0d21415789c8ed00d88ff8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "049_generated_anndata.AnnData.varp.md",
+      "sha256": "50d69aa06f410a54414f629fcc8f9ce6b7b48de9f7dc37cee391a74893adf4b5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "050_generated_anndata.AnnData.write.md",
+      "sha256": "fda57327034222fc2a8db9915b53ae83d99e21f6dbcdf9054ebfbc9c35503d0c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "051_generated_anndata.AnnData.write_csvs.md",
+      "sha256": "1ee2177446cd0f2b72617139f18270382a1ed1d2b68f6e0f3ec3e6abdec377cf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "052_generated_anndata.AnnData.write_h5ad.md",
+      "sha256": "00fe000f8db0d44d8b4081f5c892b26b2238bf4547a175e4026ea2221eaad369",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "053_generated_anndata.AnnData.write_loom.md",
+      "sha256": "4e2980375ac5ddeaa7e37a429405d0ae1df817fe3276ac13bf5770e9d13e5b01",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "054_generated_anndata.AnnData.write_zarr.md",
+      "sha256": "31224ecbf5d57d5e23252ad309c78e513031a20eed4e1dbdb71a13e70dd61060",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "055_generated_anndata.ImplicitModificationWarning.md",
+      "sha256": "f54012de8a25179c2b136bff2eb2da392ac70d83c7912e10e5841a7e23cf183b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "056_generated_anndata.WriteCompat.md",
+      "sha256": "a6f83ee61fb495eba11af1825dced0bd263e4bdf6707a388674323db19f74c74",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "057_generated_anndata.WriteFeatures.md",
+      "sha256": "ae512e5b5f2baf144b216ab8392837c66efa4d781ef18898d91de91108097970",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "058_generated_anndata.abc.CSCDataset.md",
+      "sha256": "7ca0a70747560aa0ecff27e2a3f5727b5d6246a643bad02bf281d17e9a71ebf3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "059_generated_anndata.abc.CSRDataset.md",
+      "sha256": "ec5ebe336956b696848d849358c02522c3b83b5b672713049cb484a07fa9df41",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "060_generated_anndata.acc.AccJson.md",
+      "sha256": "40513e8843bdd81e99cbc1331aeec956766259a06a52e47d9b219d45aa2a0136",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "061_generated_anndata.acc.AdAcc.md",
+      "sha256": "8e3225d142b6049a87d3967b07c3405e8dbe6e8b4bd8a0ba5c03c765c75ed523",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "062_generated_anndata.acc.AdRef.md",
+      "sha256": "eb7983fe3dcc736c8e62e31e5d63544cbd2869733b6b6fa75b5671d118b51e52",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "063_generated_anndata.acc.DFAcc.md",
+      "sha256": "ee0b29ac73a5a090cda0e4a66c771ca16dd28e1f70477ec9955882ea10ca3bbe",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "064_generated_anndata.acc.GraphAcc.md",
+      "sha256": "6db9aacd06e2ff6f9bed437d424456687b433a07132c5c8b194fd0d62e3ee771",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "065_generated_anndata.acc.GraphMapAcc.md",
+      "sha256": "641f3d7bc5fff6aee4cefc90c82bc74310baec66e54a23bd99670a4034c23c97",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "066_generated_anndata.acc.Idx2D.md",
+      "sha256": "a0fef561c7ab1dfdadf09589452b29d8130364b61e04d96588b879b6f51d9600",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "067_generated_anndata.acc.ItemAcc.md",
+      "sha256": "eb1c8c3a69c730925cf5858b86dc43500d38684adf96d4e1515922eb86b8a440",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "068_generated_anndata.acc.LayerAcc.md",
+      "sha256": "ed87c09e16e1a2e66bf0d8f12ca05a4edade617c2aefa04a8f61ece2508e0d0d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "069_generated_anndata.acc.LayerMapAcc.md",
+      "sha256": "db7b0db8a1818fd27df9853f87c4654907ae5b2c9b8ceab2e26282abac8c3fd4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "070_generated_anndata.acc.MapAcc.md",
+      "sha256": "819711be965657ed3c947455e17e849ffe65ad8f431a5828eea07eee4c2a96dd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "071_generated_anndata.acc.MetaAcc.md",
+      "sha256": "91dfd2059a036ccc9be3c32270d2c72a3d803a36d9cf82460cf26f9715e2299b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "072_generated_anndata.acc.MultiAcc.md",
+      "sha256": "abe267c028be213df8137ed1bd2045d8f7094c7c87ceef39614c1274f8c2326d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "073_generated_anndata.acc.MultiMapAcc.md",
+      "sha256": "ba19e38914667a45fe4b8dd12d6a241c448b93277aafb72207b5da45e136defc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "074_generated_anndata.acc.NO_IDX.md",
+      "sha256": "fe5d66d74f85d1cb5218ba8306a8e0b821a4467aa2c44fccfcbab3279a9f54bf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "075_generated_anndata.acc.RefAcc.md",
+      "sha256": "00b436c34625b9ae534cef6a89f0cebed810b2a0be849e135a40bbd4b2a5efd6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "076_generated_anndata.acc.ScopeAcc.md",
+      "sha256": "9f252a88af65e94922f27f42b68dd40ceddad8fe4c05514c7dbeb5bf586f76a3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "077_generated_anndata.acc.UnsMapAcc.md",
+      "sha256": "37783b6e588580c71b79c9fc22a12d1081fd707227f46e49ff9ab6b9852a0971",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "078_generated_anndata.concat.md",
+      "sha256": "fbe6d63fc476597340622e640bb2c6d1341c33b99d54aafaffe1fceb5d78a4c8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "079_generated_anndata.experimental.AnnCollection.md",
+      "sha256": "cb49f94c08fa7ce1253948983c8cf5657f5ddb525bf3e14b667bf2305ed4d174",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "080_generated_anndata.experimental.AnnCollection.__getitem__.md",
+      "sha256": "56bb320a6f500e264db8227b39d7659d0e4d20ca8533654cfd5555dd34cd24c9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "081_generated_anndata.experimental.AnnCollection.attrs_keys.md",
+      "sha256": "2a9f787ec898e9332f5d4da924b51f8b20ebb21df8767cfd77e35e9090edf697",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "082_generated_anndata.experimental.AnnCollection.convert.md",
+      "sha256": "b006d6204c681fe29a10d766e3cfa67bd54ed7073ac03f8571c6015666e99317",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "083_generated_anndata.experimental.AnnCollection.has_backed.md",
+      "sha256": "276093c6568b66b0f006852ca1f94ac201fffd25d5ece76dea92ff7ec0d2d351",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "084_generated_anndata.experimental.AnnCollection.lazy_attr.md",
+      "sha256": "1ec7cce4e9ddc248e57cd3ab1f34d53e70adeda90272a878b6b44c53fc9b82a0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "085_generated_anndata.experimental.AnnCollection.n_obs.md",
+      "sha256": "d3e46ae73ba43f5e36d8671d7a69ffb3fcc8663ba0c107e7541c90bf56d02114",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "086_generated_anndata.experimental.AnnCollection.n_vars.md",
+      "sha256": "b2c76b2d4c271724c8c946b57dba47b516ca0f7bd4c5d96ed4e3dcec7260dde1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "087_generated_anndata.experimental.AnnCollection.obs.md",
+      "sha256": "72b680101220c7849655aff0688523e53fbcd1129b2964533278d26cb532246d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "088_generated_anndata.experimental.AnnCollection.obsm.md",
+      "sha256": "511c5edfad830d5f1776506d45262ecbfe0066ba4de1f7a2a34f90e58ce80e9f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "089_generated_anndata.experimental.AnnCollection.shape.md",
+      "sha256": "edbc35a7495e9d7d7a74bd1cca61a2f7ff4118675823d52a6c2f5d5b4099479d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "090_generated_anndata.experimental.AnnCollection.to_adata.md",
+      "sha256": "918db057f364d8e82f54c18bda9e232d9e4b7f4093df8cc3ac636573f050b1ee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "091_generated_anndata.experimental.AnnLoader.md",
+      "sha256": "bbc9b0db9d55635a16351841af350c1a2a87e93254b099136005f84b85c77ad2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "092_generated_anndata.experimental.Dataset2DIlocIndexer.md",
+      "sha256": "2c5a71f465198d90b2d39ccda5152840fc122ef936c333b45201adcbbf07ed6e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "093_generated_anndata.experimental.IOSpec.md",
+      "sha256": "045c4c4cbda18ddb0aa19b64f3dcbb09bcd5a6a546c236439c43a825d0ce95d0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "094_generated_anndata.experimental.Read.md",
+      "sha256": "807aa352e2fa0ac9f823be1fb5ab99e82d12953201bedbd966191eacb92ee0e7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "095_generated_anndata.experimental.ReadCallback.md",
+      "sha256": "016385bdbd1656e49515cf7102a33ee678e8f52971f94480817946cbd201f907",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "096_generated_anndata.experimental.StorageType.md",
+      "sha256": "a79a6e0f1fb8116abab4f7a0b362542ec2de1d896e9b1ee312f14fe651f84ab9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "097_generated_anndata.experimental.Write.md",
+      "sha256": "22f47ed3f2a2bdc67df4739c69e124664b3c6aa998ae886f4365875bbdc19a6e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "098_generated_anndata.experimental.WriteCallback.md",
+      "sha256": "34ebcbd2f4cb21c4324ccfcf7973848b45dad99ead494441eb1f3962dae3ed15",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "099_generated_anndata.experimental.backed.CategoricalArray.md",
+      "sha256": "2efe7ebe3b1cb3b0e40e11cbe62f043518acdf5c546427edc82a14e903044461",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "100_generated_anndata.experimental.backed.Dataset2D.md",
+      "sha256": "17a5ffc26bfe567c717ad78e85400adc0805cfe1b12f31ac82d67f45f53d5636",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "101_generated_anndata.experimental.backed.MaskedArray.md",
+      "sha256": "e3d4c7023baa92ecec459d8d07dccb95415d16734238732109412eec893a4ffd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "102_generated_anndata.experimental.concat_on_disk.md",
+      "sha256": "41ee0573f6a0bb5456ebb4b349cc69baafe4baed8793d6f9e141020c54793142",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "103_generated_anndata.experimental.read_dispatched.md",
+      "sha256": "f90d2a7259c470f8a82809481138439d7e3dc413905290d4998bad657e178e8b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "104_generated_anndata.experimental.read_elem_lazy.md",
+      "sha256": "6d668705560b526a70407fda1a99ffd859ba3aa7b03c6f8d452c8512ff0ae8aa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "105_generated_anndata.experimental.read_lazy.md",
+      "sha256": "de13d9eb6c50f82b349dc9369c4a80691ac0bff9ad01fa172633ecf2a178c90e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "106_generated_anndata.experimental.write_dispatched.md",
+      "sha256": "a280234e70606b60d6d61c5ab548917c40bade7bfd1436af8f03a3f7e36a6373",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "107_generated_anndata.io.read_csv.md",
+      "sha256": "676cbe31e1f6fed558dbb7c80d444193f87cc8f359aea58d3e321299792f8d9e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "108_generated_anndata.io.read_elem.md",
+      "sha256": "ae884b3585079c4daf0d2be296eb49c78fbb7b6f9923c5d86015a28f27cfcf00",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "109_generated_anndata.io.read_excel.md",
+      "sha256": "192f387e41e9fcfdc42aeca0e79af183f1f940f65a3f0f07b2ad1e2f7736dfda",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "110_generated_anndata.io.read_h5ad.md",
+      "sha256": "2241f649acfbefbdad49abc8a320ec6cbcc0b2ddcdee38b9bd68c93956b1e9a7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "111_generated_anndata.io.read_hdf.md",
+      "sha256": "9bd6fb7a2f326161f79cd510b5789b88ebb6804ecda5c22aff3bc0ba5d3ae459",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "112_generated_anndata.io.read_mtx.md",
+      "sha256": "c479dc88242c4d89816e9f9486183e15806a7296949603c353d8f044247226d2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "113_generated_anndata.io.read_text.md",
+      "sha256": "8f32a2a41faef51d319305a393d1856144cd446eb5eda85cde062b02a4fa31e8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "114_generated_anndata.io.read_umi_tools.md",
+      "sha256": "a06b76431cd6e124a7adad505ffb30e84393380bc97469a52ccbcf63e62aa500",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "115_generated_anndata.io.read_zarr.md",
+      "sha256": "0388bcd2e2d1758d17b29cb93c891f13da1ced65ca0529b21952f1831a1b00e5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "116_generated_anndata.io.sparse_dataset.md",
+      "sha256": "fbf052af973c15efc4f065862f2ccda508076df0a3dfdc5e365a520d92cc60b9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "117_generated_anndata.io.update.md",
+      "sha256": "4f257c4a50873aff85e9145505a16ca005fd850bc4ba3ebd904ed4908f70c982",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "118_generated_anndata.io.write_elem.md",
+      "sha256": "b870f77b8f29790eb766bc009a82a881cd2446250906b2182f7e851c7931fe42",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "119_generated_anndata.io.write_h5ad.md",
+      "sha256": "d370cd1c3d3534a962e0fd9a04ca5111a70df5fe8a3d6f19b965bdba43dcceb9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "120_generated_anndata.io.write_zarr.md",
+      "sha256": "8823297e6603b0e5d206d7e8d8631c986d2e61203acf0a2ed4fb4d24b80ddc3f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "121_generated_anndata.register_anndata_namespace.md",
+      "sha256": "01d8f60c77150083af04ab9a851b0eeaa67ead93bbadc92b0975c44c4c7ef0b6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "122_generated_anndata.settings.md",
+      "sha256": "92e0f3ca268fa1a807a31dbc6ed9447558286c062bb2116a279214612bb7dc77",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "123_generated_anndata.settings.override.md",
+      "sha256": "5ba4c4bc6bff9d1278bc98cfb0d125420e1fe0cd6fba76697abbec89855d29d1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "124_generated_anndata.settings.reset.md",
+      "sha256": "a86fa5fa9cd6d6403242700d5b976878b860cafdb215b87f82dafcb6c2741f81",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "125_generated_anndata.types.AnnDataLike.md",
+      "sha256": "ab22dd3ea06ce4c9af31c5e03508c87e25f26f7c4733e91e8b0cc029065bfe93",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "126_generated_anndata.types.AnnDataLike.X.md",
+      "sha256": "55fe0e8b74f61fd86651b19b4080a26445ad629456ecde35fe86c2d7ca8565c3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "127_generated_anndata.types.AnnDataLike.__getitem__.md",
+      "sha256": "c142efa8038e2755ad1c88c95d55bdc599c9d87e5a8e1c3d0c9004a128e50821",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "128_generated_anndata.types.AnnDataLike.layers.md",
+      "sha256": "aaf436ee23278aebb38b36e99d8276a39f3e80ba537c8687fba27970a75201c9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "129_generated_anndata.types.AnnDataLike.n_obs.md",
+      "sha256": "5734e4ab19f5718c4bfa2c9a3b23d0f6c55bb88dafdfa7b6194a42e6b31db885",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "130_generated_anndata.types.AnnDataLike.n_vars.md",
+      "sha256": "f58d75d9136d6ca89afcf12a8d807c973ee146d91b333ec43ac3e4e7221451ba",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "131_generated_anndata.types.AnnDataLike.obs.md",
+      "sha256": "d8ba2f12d1c48ea0f57059bbcaa9edd5615b280fe9fbac777798608918bc6432",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "132_generated_anndata.types.AnnDataLike.obs_names.md",
+      "sha256": "66be93abff6840589e5d07a5b83ba5ed56159a8fe6134b7d198ac7c4e87382ec",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "133_generated_anndata.types.AnnDataLike.obsm.md",
+      "sha256": "c839f202e3ac6644b10ee951d2d5be445abfd454f63c8e56139ee640ab8a01d8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "134_generated_anndata.types.AnnDataLike.obsp.md",
+      "sha256": "c14c1ec7ccf0ad72a6ae314a882bdca13cd95b1687174055285a263d8d80e8ef",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "135_generated_anndata.types.AnnDataLike.shape.md",
+      "sha256": "8ffc7362f490191c20c1c351d49cacd3365de58c77a153774678c18194e6f24e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "136_generated_anndata.types.AnnDataLike.uns.md",
+      "sha256": "296ccf4b7aad1fbebb13454e7084ab25da0fb9e91010b364e0fce2781f1bc49b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "137_generated_anndata.types.AnnDataLike.var.md",
+      "sha256": "62da7f98a1ea7bbbbbd7bf92b6c72edd1b2a3fb927cbd2f208dd4b6c1fae89a5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "138_generated_anndata.types.AnnDataLike.var_names.md",
+      "sha256": "8e799f277d343c1c44295054138a4373a54f71d1afe8542e0dc8a920bf7307c9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "139_generated_anndata.types.AnnDataLike.varm.md",
+      "sha256": "c97846271ac1792532c00f9eb11aa0283894403772d8ce1ee59e4a66d2a425fb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "140_generated_anndata.types.AnnDataLike.varp.md",
+      "sha256": "bc2af0e020dee9a9b469d51be2b0fcbf5ad6ea7508f865a0dc2f7a78e6b44a5b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "141_generated_anndata.types.AnnDataLikeMetadataOnly.md",
+      "sha256": "a5dd563b8de6bbb3362498d2badaabe4873e027447e13861c3a91855d4d34bce",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "142_generated_anndata.types.AnnDataLikeMetadataOnly.__getitem__.md",
+      "sha256": "6cae8d75a08b042fc046b77af88105b05a048bfb6aac2dd86385bd5f9893e71b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "143_generated_anndata.types.AnnDataLikeMetadataOnly.__len__.md",
+      "sha256": "dafab91aace39f247b7b12d16a7242a514fcc514844334751e92d41f17fea800",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "144_generated_anndata.types.AnnDataLikeMetadataOnly.__setitem__.md",
+      "sha256": "2101aa5fe45bb82f300842c60ec393fe5cc2f7d83aad0f63d2670adf4e518105",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "145_generated_anndata.types.AnnDataLikeMetadataOnly.n_obs.md",
+      "sha256": "2b57409dc970e71d42ad4c55d19958e934e90279403ed1bf8160c7f872581ad0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "146_generated_anndata.types.AnnDataLikeMetadataOnly.n_vars.md",
+      "sha256": "0d7b7d680fb13a3fd9ac9a5952b0c97c8e4bf5e288e368e955b7b9cd0ec2c1ce",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "147_generated_anndata.types.AnnDataLikeMetadataOnly.obs.md",
+      "sha256": "69f7571772fa3ab653a19877f36855523e371666e23e99febda4e20349c295e7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "148_generated_anndata.types.AnnDataLikeMetadataOnly.obs_names.md",
+      "sha256": "b5f524454fec34e15d4abc8def70bd07a5a1e05d59b68f82f04591c5c963f155",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "149_generated_anndata.types.AnnDataLikeMetadataOnly.obsm.md",
+      "sha256": "025d113f0c281d94c996afdeca05f1dffaaaed6bdcdacaea9495ba000550afe1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "150_generated_anndata.types.AnnDataLikeMetadataOnly.obsp.md",
+      "sha256": "2f736b65563efaed6867edecaf21b518fd54b3138d61e8bd46cb2c140ecd6356",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "151_generated_anndata.types.AnnDataLikeMetadataOnly.shape.md",
+      "sha256": "ad0f9f56b1caa6bf3e4dd30879ef2ed17c6b855a8ae665349f9cbc03b261bd1b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "152_generated_anndata.types.AnnDataLikeMetadataOnly.uns.md",
+      "sha256": "5fd400f55301c2890a62d32f48f1db52036e96cd5a5483f0429067fac4c99dbf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "153_generated_anndata.types.AnnDataLikeMetadataOnly.var.md",
+      "sha256": "e69016c515123c0fb0faed09bc4c9b15324a2003b29a1c60302edc187a6a768c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "154_generated_anndata.types.AnnDataLikeMetadataOnly.var_names.md",
+      "sha256": "670dce205a28292c4bcf260eb530d9192709211ffba9c1201b28015f24e94bf4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "155_generated_anndata.types.AnnDataLikeMetadataOnly.varm.md",
+      "sha256": "6fae6fa4425178c5b481846c8ec4e3e719abb5bcb0cc2521954ce14eebda06d7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "156_generated_anndata.types.AnnDataLikeMetadataOnly.varp.md",
+      "sha256": "a91124b57ab22470900106a0211d522c0fb757b5d8b611a67c68099f220b6114",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "157_generated_anndata.types.ExtensionNamespace.md",
+      "sha256": "c1f1ccc980fc88db8c1b462373112910d685def6f4f79d97a26aa45656f182fa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "158_generated_anndata.types.SupportsArrayApi.md",
+      "sha256": "6f7b6c6bc4a04a750fd4ec35e766e917ccd75d494ac81c2edc8241329bc4ee64",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "159_generated_anndata.types.SupportsArrayApi.T.md",
+      "sha256": "c03fa35e792db4f7443894bcd272da2e0ed2f8266abfb4a2e8c89d6ff015fbac",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "160_generated_anndata.types.SupportsArrayApi.__dlpack__.md",
+      "sha256": "a806b95607dcd56c9ed51ff8189a2bcc84ef0b48c180188e4034f9ff215b76cf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "161_generated_anndata.types.SupportsArrayApi.__dlpack_device__.md",
+      "sha256": "c04f6b69a96b18650ef5dffb682f3b11d81566aabe25d8f2401f9f44f8892c07",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "162_generated_anndata.types.SupportsArrayApi.device.md",
+      "sha256": "0662ac21cd0dcce593bcacfee362b3a468f413710a469b62967ae7ffd139e0c0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "163_generated_anndata.types.SupportsArrayApi.dtype.md",
+      "sha256": "7bec63a8fa09ab096ab611b829d115f7d9e2a729feb72bd1aa85fe561e867530",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "164_generated_anndata.types.SupportsArrayApi.ndim.md",
+      "sha256": "a6e2c3ea38f78e58ac35801aa973936eb7749f8611c29b9516d1e40737e0674a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "165_generated_anndata.types.SupportsArrayApi.shape.md",
+      "sha256": "df52c06e4c2b2fe44002a6c774fbb833e0a3d1047a8822882b99737e327b7081",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "166_generated_anndata.types.SupportsArrayApi.size.md",
+      "sha256": "673f9de13cbdc53f925431a62b25ad62d1c7cc8f35d53874c482ab6d099b7078",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "167_generated_anndata.types.SupportsArrayApiBase.md",
+      "sha256": "31aae0b5e18b413b0e7215fb05a01a0e7d09bad4ea8d26e3bd384f9e26200a8a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "168_generated_anndata.types.SupportsArrayApiBase.T.md",
+      "sha256": "ec070052c78b3df9d870feb628bace5aa6906efac10df9096a921e848587ba93",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "169_generated_anndata.types.SupportsArrayApiBase.__array_namespace__.md",
+      "sha256": "bae46e2c3ea84932a1e17d33adc08fda24ad98945d962b1a8cc36cef3b1a253d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "170_generated_anndata.types.SupportsArrayApiBase.__getitem__.md",
+      "sha256": "be4f62600997c5e3b59aa96391e36cc346c677014595e3874ce59b85d873d1d0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "171_generated_anndata.types.SupportsArrayApiBase.device.md",
+      "sha256": "cd318a89a7ac6fac0df2c7110f2ffe379385ca4e537c002cb23007ae6744de61",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "172_generated_anndata.types.SupportsArrayApiBase.dtype.md",
+      "sha256": "e1fb9b6115783c96b93384bcefd9cfdd43bc7bb8f0d1727417240468bbdf3736",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "173_generated_anndata.types.SupportsArrayApiBase.ndim.md",
+      "sha256": "2512e7fc9afb051c2a56a8596dab62d3024649d788ba94583e8d6be0003e3a6c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "174_generated_anndata.types.SupportsArrayApiBase.shape.md",
+      "sha256": "66477fe9b2d317f68929ed557cb7af1c98687122d2ee44a6e837ebe65ee6215a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "175_generated_anndata.types.SupportsArrayApiBase.size.md",
+      "sha256": "220e0d5f13060653f4945d45cef5783a2bfb7703c7e8f16159abc9fd162465cc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "176_generated_anndata.types.SupportsArrayApiBase.to_device.md",
+      "sha256": "4657d285d55a112843ac6eee303a44c05cc1b9e5ca103bd91376831938ce3683",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "177_generated_anndata.types.WriteCompatStr.md",
+      "sha256": "838bf3ebf90aad9b8d5ce7ffc64ac10f0617d9c8b462e83992b23b7e3eac3d63",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "178_installation.md",
+      "sha256": "ed4ef1ca3703aa9af7c1c5c17bf8288605fa5f2c8be90f884d5a9777b92cb1cd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "179_interoperability.md",
+      "sha256": "f15ed321302007760bc40ec622687f0c6f07b9343dde6eccdcaa8033503df639",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "180_references.md",
+      "sha256": "09513ae563ce5aa706104ea967f1cf701c4487b8f0867aeb05dbbc3cbc515a4a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "181_release-notes_index.md",
+      "sha256": "95b15a727f034eac53515c806d9dc229152b67c5fb106c550bd3c66a13996c45",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "182_tutorials_concatenation.md",
+      "sha256": "92b5dae48df0d14e30a2922a6724a35d7895b31f4aa779a9bed2b998605fe220",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "183_tutorials_index.md",
+      "sha256": "a076d3d318dd1df6ea7b3a38a4ea2d3473626edc9bfb4d5960785ac470a40326",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "184_tutorials_notebooks_annbatch.md",
+      "sha256": "020e27f87650fca099864100a6e5689ea89c99432f0954c772a1bd4e5682ca00",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "185_tutorials_notebooks_anncollection.md",
+      "sha256": "cc8b6eda03437a2a87a112fcef6db3ffeb0c78da701517c04d315ee726f50a62",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "186_tutorials_notebooks_anndata_dask_array.md",
+      "sha256": "623aca6859018513f579b8bccb89e128d1be7c1b3e3e626fd8696fa3b528e2f6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "187_tutorials_notebooks_awkward-arrays.md",
+      "sha256": "82edef8f383f243b914dae47ace782c34d48873a7a11e20098be43737b93e87d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "188_tutorials_notebooks_getting-started.md",
+      "sha256": "cdd0e295dddf9b74676d7b54fd23188548ef1e4ecd6aef30073b74d292f2a961",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "189_tutorials_notebooks_read_lazy.md",
+      "sha256": "a725ee7e2a423a567e84a67a7fec0a0a69ce6026c64daaaa9fca350e9d42f0ea",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "190_tutorials_notebooks_-read-write-_dispatched.md",
+      "sha256": "bf9b9dd921ce04829c6594cd3e84812fc9c7f285f92e336a28c9337df0774f7a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "191_tutorials_zarr-v3.md",
+      "sha256": "56115073145c609e57b1b52e6082db377485457ffcd63c3d8ebfbafc1db98e3e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "192_typing.md",
+      "sha256": "0ca705fed05414fe4b6f93b9b4efc437a36f6713ba526c9ebb54018624140a39",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "193_write-compat.md",
+      "sha256": "46d3afeb9dd22d4fd550fa3ad3f65fe0953e1b40c00df1290661f3c988a4f761",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "_INDEX.md",
+      "sha256": "2223e50336a70d08aaff9880b82be49f27d3e96500c108fe0cd5a685cceeec6c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "001_seurat_index.md",
+      "sha256": "52fe64d675ee3cd7140581dcb103a5b9999a7d035d843b31f2457076396236e5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "002_authors.md",
+      "sha256": "099aa4f6dccc38f4e3209cde70398cee91663dffa78badfa9acac0389b57f485",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "003_install.md",
+      "sha256": "ccf273409e0cedd85bf4e2c4213523e8b7d5f90e8e3700bb722db5c8f610f1ca",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "004_get_started.md",
+      "sha256": "3e3fa9a8b4f5e4d15243163526cdc14d0791c03d5fceba7d9634c8610ed61d48",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "005_announcements.md",
+      "sha256": "4662e00561d095916121bec82e4e8e1570eeb0ab7ff02b6fc85719ba0af1284d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "006_archive.md",
+      "sha256": "74a476b6e01996b2142d47a98af5a0c5dd1d3e237de1775e79a86beb332da321",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "007_atacseq_integration_vignette.md",
+      "sha256": "a0787c4c40ad22b509039d53f7c09ead0999702f0a37c30bc9f337450ddd3984",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "008_atera_tutorial.md",
+      "sha256": "268a8b9963430b824a819c805945698c12e5355e103e9aa4d9667d9d2f971323",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "009_bpcells_interaction_vignette.md",
+      "sha256": "bba881f883494b25f7b1edec0c5a72e359ca3e921a9c5734879dc7e7d4766688",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "010_cell_cycle_vignette.md",
+      "sha256": "884b7f2224853a76a6813842f386336bc4db01e67da6414ef6bcca86fc07c6ee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "011_covid_sctmapping.md",
+      "sha256": "3b12a1ae9f99e1d7ff30256cc0b2e74405879c8044990dbe9c2f24c1680f3514",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "012_de_vignette.md",
+      "sha256": "bf63057a1ad72eda47c53f4cf9930aca6030589e37b9de1e74a6cf73d5c504cc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "013_essential_commands.md",
+      "sha256": "cd595702478a1439b0b9dacf2b1ca41e24cfeeb953c7df7cd42dc7ed137f9f14",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "014_extensions.md",
+      "sha256": "f0245133861c736beda57e4e9f6f823c055de022da0ac6b9a9dfcc0f709171bd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "015_hashing_vignette.md",
+      "sha256": "feee667ee81e92207c4e4bdaa2b7e0ebe9ffa291b53060bcb65139f0a7ddd3c2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "016_integration.md",
+      "sha256": "7df634847485284736dbce7ad717785d7ef66943641d417d70644d9353d445aa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "017_integration_bridge.md",
+      "sha256": "be89db739667715546196ab96ccda7d951a80b45b11bf49950abe002c62de30b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "018_integration_introduction.md",
+      "sha256": "8db04dc3fcf8391454e8d9fee5b9e221b7c85b31ee785c3284e8e6006ff95a50",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "019_integration_mapping.md",
+      "sha256": "160056e22dfe3b25470aa71ede379bcb7da6f60af5e109f47ca9ea4344d4f1c2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "020_intro_azimuthapi_vignette.md",
+      "sha256": "6b8ffa0c0f60e5ebee0bccc8a7c2fcdd1716bad5f05d234ca9ebfe965c0a5551",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "021_mixscape_vignette.md",
+      "sha256": "e65d048f23d5210856e9d2335860bcc682717dc9ec24bd5d7546956ea8fe55ab",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "022_multimodal_reference_mapping.md",
+      "sha256": "a12eb7121c9b3b43907791858f528975ef8fc0ba9eb02629768f341db914b208",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "023_multimodal_vignette.md",
+      "sha256": "f818ab7aec6ea197c5f41acd4a34c12edf908db399c78679d6f795a848e10328",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "024_parsebio_sketch_integration.md",
+      "sha256": "c8ada4c563f6010326601b6389c6266d858ddd6b23e52ce140393b0f39e27eea",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "025_pbmc3k_tutorial.md",
+      "sha256": "25d2e68451640b8cf1c56f0bd3f8fcd679af245327b3b452acc9eb20d9ed11ec",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "026_rna_fingerprinting.md",
+      "sha256": "0e157be15419657aee2fd9dc691b2db815d5e22963e4d4006ec09d7132efe72b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "027_scslide_vignette.md",
+      "sha256": "786de69d6dabbd93c708ec85be4ae03562f1a14d97cf8e8ef066684ba3a28250",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "028_sctransform_vignette.md",
+      "sha256": "6ca0893a0664d315a2ffde2cf87f1358deb8af706b32cfbfb0bab11665a2d625",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "029_sketch_analysis.md",
+      "sha256": "774b213a681f4988d9f6ea2feb5220865b7bfd0a765d3ffb70f0c40116e8a346",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "030_spatial_vignette.md",
+      "sha256": "dd9156a397c44080d5e0c4f522c1e517091381d5b5a0247364f9463ee7bff8ea",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "031_spatial_vignette_2.md",
+      "sha256": "206cb16ede765e284214dac8c0eb9541bf78333f6125ceedc56f3f72b5b9549b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "032_visiumhd_analysis_cell_segmentations.md",
+      "sha256": "003e3c51a5494973f31c00f09ed4d01da5fcc147931f6605807958e76b4cced2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "033_visiumhd_analysis_vignette.md",
+      "sha256": "d3f62e9067bdca7240fc516e68e5899c916cadba30498fc4f806f3a93eb2b956",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "034_visualization_vignette.md",
+      "sha256": "3e69a6ea70c039391d8003d799cb4cd722e7ab4e45b307627eaffdbd1b008ffd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "035_weighted_nearest_neighbor_analysis.md",
+      "sha256": "1a690f89037ac8fa36d129e13ee37ec2c0c89293761bd957d944d6d9d3ca6701",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "036_articles_index.md",
+      "sha256": "715441edf7b5a678f3d11cd2f126754efe6752cefb47f33e8dd08ee118bd86fb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "037_news_index.md",
+      "sha256": "9eb966526036d096727d3861306d2dfe95d6e7825ff00b51f02b63098ae43278",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "038_reference_index.md",
+      "sha256": "92899ac5fb8e52b06c84efcb777d3b0f39cbdb1551c519ea1966fb67ea86a996",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "039_ref_AddAzimuthResults.md",
+      "sha256": "35422ccc1054c1f4cd7161804e62fe1d4d27142fd9d5576ea6860811bbab502c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "040_ref_AddAzimuthScores.md",
+      "sha256": "9d59ef1a616d8435b9590fb52ac2334b3838f8deebb8897ab2da1981131ea67a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "041_ref_AddModuleScore.md",
+      "sha256": "06809a7904b88705c6265f49ccd9a6747393f01f633fbca6bcdfe27df700eb5c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "042_ref_AggregateExpression.md",
+      "sha256": "d791b4b2f81dcdffa1c3e2a14fe7ae765004eb6e7e159f95f1e3c116c9fe0265",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "043_ref_AnchorSet-class.md",
+      "sha256": "9b453ae600de545729f34860237e1c5619ba07e8f84f121cdd1e9d6814022d03",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "044_ref_AnnotateAnchors.md",
+      "sha256": "20c2ded629741a4b0d4fa90fce2ec1232871d5a0103296dcd2dadee59764b52f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "045_ref_Assay-class.md",
+      "sha256": "6ad8cc7afd1d0bba16b0fb47b3493a887750a8e5d2f260a12f3942707fe57925",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "046_ref_AugmentPlot.md",
+      "sha256": "f8c243d7a21ffe50b808a13e8fb4319aab62be54d6941f5e3145f5d8f3b2d119",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "047_ref_AutoPointSize.md",
+      "sha256": "bbe8e186df060904f3b4efbcab7e35b9cfd111b518477128536d3fc2c21dff30",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "048_ref_AverageExpression.md",
+      "sha256": "1950b514f7a9f2541d451abf6a32f77d072d7c588a9741397c03954c295578de",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "049_ref_BGTextColor.md",
+      "sha256": "06dc126b993884b7b7e37253e7e66e0348dbd1ffbf50a4386d4e6bde03a5cdbe",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "050_ref_BarcodeInflectionsPlot.md",
+      "sha256": "811fb577c068d3a1a557e7644c621ef1fa9228a0b7f92f35d24ff4a9335ef959",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "051_ref_BridgeCellsRepresentation.md",
+      "sha256": "77799a1fc2917b7ad80197a208b1cf56074971ec7053623c60ce529d58ecec3d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "052_ref_BridgeReferenceSet-class.md",
+      "sha256": "83bf3fe792081518bf5d7984754b9e1f5f09354e731a46dd5ba98cf9df19ad35",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "053_ref_BuildClusterTree.md",
+      "sha256": "f0937777af4b92e88c0491c48ee77062995fc134c1df61c35fb81d9f262b5ec4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "054_ref_BuildNicheAssay.md",
+      "sha256": "aef5b199cf79139ae652e350e4a6583f78ab1152590d1c0a98bbcdad21f58007",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "055_ref_CCAIntegration.md",
+      "sha256": "697c9269a924d3f2fe0a24681f8bc9080de7fffe5e1b51530f45b713a7a42a19",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "056_ref_CalcDispersion.md",
+      "sha256": "ec5f775cf0eb0bec84cacf0554fba93977657b4b77b4006ed9a3d8be0678124e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "057_ref_CalcPerturbSig.md",
+      "sha256": "4e8da9b3c9db3a0a2f2b24bc944813836b974901983b8a59a9e8197011c5cc84",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "058_ref_CalculateBarcodeInflections.md",
+      "sha256": "e7c6a0d964b0b3826f4289ab91a6c392c72bcfc616baaa411ce33be1751a0add",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "059_ref_CaseMatch.md",
+      "sha256": "0d51e04568543b30141d3cc8e9b0883b55cf9001919e6fc4ab50af81d3bbf422",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "060_ref_CellCycleScoring.md",
+      "sha256": "babd6eabdd02a70ad3be9343f667135752cae3d3ddf29df8d71286bb461262d6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "061_ref_CellScatter.md",
+      "sha256": "2bd8bf4cf0781f76f6d2c9f759505d9d1c4d43fcd4a058be09b5eb6132d243ee",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "062_ref_CellSelector.md",
+      "sha256": "19f31c7a4d34d6b73be657c271da25834988dfbca50f7e4686d9dea5812e8154",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "063_ref_Cells.md",
+      "sha256": "bb40f5cf45a293676252be9730ad8e21401e4088cb9401d124929bba647ec5f8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "064_ref_CellsByImage.md",
+      "sha256": "e89b877cb44df10fb840f953ff388dc7699b0df49f40dcad45bdca1ea79d70bd",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "065_ref_CollapseEmbeddingOutliers.md",
+      "sha256": "5e96b8da7fe0c2de6b248f169ee4b37a93ca9ac835063218a3348c369eae1be1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "066_ref_CollapseSpeciesExpressionMatrix.md",
+      "sha256": "6b94fa305866b1cbf82d84a536c5bac9ac6af097304b127d41f23ce161aba5d1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "067_ref_ColorDimSplit.md",
+      "sha256": "9d1d08460b5007c5d9939d826dcdc54788d9e03948fe785fabd94ecbd954bba5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "068_ref_CombinePlots.md",
+      "sha256": "08e0a94221792c83e879ed438d102e63b9fdbdc8704717e0df390da1226da50d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "069_ref_CountSketch.md",
+      "sha256": "8bbb3c3e9b206e83c3968ea0cb7b821e10eb40a52a5eff8c87fc6bf3bed79e96",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "070_ref_CreateCategoryMatrix.md",
+      "sha256": "361f163b6f10818be535828310f312654c9fa13e298a72e295a183fd3620615e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "071_ref_CreateSCTAssayObject.md",
+      "sha256": "0a054ca1689ff5fb9e56fecd452d1dfe96d5e4069ef4ee7d191b351f51fabcd6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "072_ref_CustomDistance.md",
+      "sha256": "65d59b07532896cf3212f01ae413e92b82e1bc7441c6f704c0da87675eb54196",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "073_ref_CustomPalette.md",
+      "sha256": "0b4b957cc8159fb2a6749a61d218ff14219fc76e6088fba4dba6014185cfffe3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "074_ref_DEenrichRPlot.md",
+      "sha256": "f93d4166425cf97061403caedd4005c0429f01b842393576b7263aefc5a1a7f2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "075_ref_DISP.md",
+      "sha256": "592ebe629d9e8a18b9462c3a0708ecee6b111b9a52fa5ed6d2db164df610a6a6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "076_ref_DietSeurat.md",
+      "sha256": "c1c42ebc49a21941f584da5d935980f6edb72cc4dae1042e1c4398fdf87f84a7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "077_ref_DimHeatmap.md",
+      "sha256": "078ab168952571b9d2ce81d67f0613374ab2ebdb8586a3dff64197a866802c5b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "078_ref_DimPlot.md",
+      "sha256": "a5ce291bba373abd757ec1824fc2df8562cc9e9109cbfb5ce57023303c7356b3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "079_ref_DimReduc-class.md",
+      "sha256": "74802fc2b1492a7fc7605a17e571a04d068de4ec5cd90c50668a36d42e19c602",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "080_ref_DiscretePalette.md",
+      "sha256": "80180d0fd7d425586f96c639b2c5f914dfac21d4da4ab87efc6d1802d99f283b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "081_ref_DoHeatmap.md",
+      "sha256": "8146dcb51b908c8baab8192c9263075f9d41489b1c24d6612910bf5eaca63980",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "082_ref_DotPlot.md",
+      "sha256": "7390d1862e53140e4cd5a5a1838c2ec249a16b9e5fd36fd64068dbf1d732b40a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "083_ref_ElbowPlot.md",
+      "sha256": "0fe150e5fb82faf274221aa7f52a6e9e23bcac16661c9d9f6879e675a00959d7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "084_ref_ExpMean.md",
+      "sha256": "ce6376b7572850a0c684737d09df6d8a33cbab1217ffbd4f1968a1faa9917560",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "085_ref_ExpSD.md",
+      "sha256": "fc984cd121689ed0203986db9002ee51cb6a4d231b005d40d1ca0ac1b0b4e2a9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "086_ref_ExpVar.md",
+      "sha256": "e71e22a9ef680a3ba81dfa9deb29175c4157133f4508e81f256cad88cefe1952",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "087_ref_FastRPCAIntegration.md",
+      "sha256": "5c3a9c3607c47979088311a2b3dc3dd9dcc5ed7c5045adc8b4d60f44cc564a82",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "088_ref_FastRowScale.md",
+      "sha256": "22fac2782af0f10fd90f74266cd6b6ec9ec110cfa85becf8cf428850125906e9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "089_ref_FeaturePlot.md",
+      "sha256": "28796cb9b5b33e5d34155cf5f51aad0e51933c6ec856e5d0485a9c03e13c07ba",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "090_ref_FeatureScatter.md",
+      "sha256": "0cfb3eccb16c5ed4782b5cf7b355421303026fc51561b3406857e6f371050e7e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "091_ref_FetchResidualSCTModel.md",
+      "sha256": "59d7374f21cb5f1b41c06d8422cfc0a4a102cd020aff943979d88b90cb8f1a8a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "092_ref_FetchResiduals.md",
+      "sha256": "d4ce6727db1949b38a3cbae91ab359ac99792952f6a9ef252ad988594cf0b418",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "093_ref_FetchResiduals_reference.md",
+      "sha256": "b0081ef4558212a5e3d9546fd789e56240209252234f67161ac810f88ac77a60",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "094_ref_FilterSlideSeq.md",
+      "sha256": "73dcddceadfc565c095dd9e4671c90337fc2e3c8d19792e3dcf56f645f2c532b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "095_ref_FindAllMarkers.md",
+      "sha256": "f98e1e527f6ef9efd6b4547665e806f7401b51dc8aa7f619a30dbad5c81dbf89",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "096_ref_FindBridgeAnchor.md",
+      "sha256": "8121d42c912d4fa6ec4e9d0111f4e2c18a41b21043e07b3d94b07b30b6e1a356",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "097_ref_FindBridgeIntegrationAnchors.md",
+      "sha256": "d33d4a58f9977fb5761724647bd5addae35b0b43d9f519a3715d64228021594b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "098_ref_FindBridgeTransferAnchors.md",
+      "sha256": "f97bd65f87801ced1d0f143f35a17a088fcce58076a04517beb1d968e099bb51",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "099_ref_FindClusters.md",
+      "sha256": "cc3268dcce73dd51af42c8d060fb6fbd4aff9ca6cbf02650a9b64daeb5448cd3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "100_ref_FindConservedMarkers.md",
+      "sha256": "b2f70bf43f83875b7d14a6d66ee1f9d14a47dbfa52fe548a8165730dabeaa8d5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "101_ref_FindIntegrationAnchors.md",
+      "sha256": "71cdf1d5e82533e73cc0bd265707e71c5a0efd6af0feec85b79974441a7235a8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "102_ref_FindMarkers.md",
+      "sha256": "558bb27b9e81ad99bd5bea1c7639ff24071a58b6ac1cee530bacc6bafcdaa5c1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "103_ref_FindMultiModalNeighbors.md",
+      "sha256": "4a42a2c060d4d3382ef347188f63012f4282c1273f6e66d8fbf185e85aa0c515",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "104_ref_FindNeighbors.md",
+      "sha256": "41882e49cc679bbadf4bdce64135fee405ef49414d75c52102d72357e5d9eb06",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "105_ref_FindSpatiallyVariableFeatures.md",
+      "sha256": "07405c1b9374a115dcc0f100d7a16ab2e94e0cc0c91abee14ca39d161ded5b13",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "106_ref_FindSubCluster.md",
+      "sha256": "156a82b3ed6c71285099cd338176b61d1e8b67ecaa113d6bed16ee640a08c502",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "107_ref_FindTransferAnchors.md",
+      "sha256": "91fc4cb99f1117e4ab2edf89f21f2a622383e71f468fec501ecbd36dbda29607",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "108_ref_FindVariableFeatures.md",
+      "sha256": "022538cf74848e9cf7f3bc1d77e84824fc853f32d6fb8b52dd2fd1819c9c73c7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "109_ref_FindmmNN.md",
+      "sha256": "b577600bea7b1e96e3614bbafe1d60576284a5fc1cb9211f29f8d5b52b9bcab0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "110_ref_FindsmNN.md",
+      "sha256": "b9dcbc933e10d50ae51295e8e4ea04afef9145756b3061b62ae6e8f5ccf77fc0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "111_ref_FoldChange.md",
+      "sha256": "1b74f2b09e55817205035b39a832c5a9451a7d0675d8d48b45a5dd8aa5d8aef0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "112_ref_GaussianSketch.md",
+      "sha256": "fa949f952116221cc5b3c501d662dc8d02dafe49d00c7ca2101e63bc0b70537e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "113_ref_GenerateSampleObject.md",
+      "sha256": "f0686855455dc378312ea4c3e463b863c2d746ee208a42e2d868decb8ed8f646",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "114_ref_GetAssay.md",
+      "sha256": "458cb9c28aef01679dc6d9bd547c618aeaf3b764755814c74e679bb92b6c4d5a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "115_ref_GetImage.md",
+      "sha256": "b1fb89d9b95be39db7e5565c8cfc3a286fafe199a6bf5632bc66f39d65e87acc",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "116_ref_GetIntegrationData.md",
+      "sha256": "85da507fff6a1212a60b92191c7718121b3165f1161f8fd4ed6cf3638d631794",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "117_ref_GetResidual.md",
+      "sha256": "b9faa10465c71450f97e17e5c1efbb4c860c60d5000758cfb4201a67b3f3245f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "118_ref_GetTissueCoordinates.md",
+      "sha256": "ca9b075525eb5c47fd13175a577490b8d09c229527439aff7c4ea3068269d509",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "119_ref_GetTransferPredictions.md",
+      "sha256": "e5b74de93bce91d46166365b808e301194d0b4cebf3c365237461e7c364a9ff6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "120_ref_Graph-class.md",
+      "sha256": "d7cac6160b1475599de1d7925300ea8406506ab68e6d30a453b8a4428cf11bb3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "121_ref_GroupCorrelation.md",
+      "sha256": "214d92eae963bfa9fe3f92f0e78ac5263fd4de7d371713153482afa665d63f3d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "122_ref_GroupCorrelationPlot.md",
+      "sha256": "3671a69f1e12d20b7cbbf4ee19a6fa19c0471f0334f222464dea910e8f6154d0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "123_ref_HTODemux.md",
+      "sha256": "7b892d0899c074b9c5583004420b605ff71d2df386b0ba12624a66d2910bfdf0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "124_ref_HTOHeatmap.md",
+      "sha256": "27ce013a5bd1859af05da71a6c19d9693858a4d5d612b24ee236c0809094b257",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "125_ref_HVFInfo.SCTAssay.md",
+      "sha256": "fa684d0afb9db5253f7a8e7e1059212778af711c885926e843a1f4b2c4ecddbf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "126_ref_HarmonyIntegration.md",
+      "sha256": "d76bd8c2897351a06fbd9b3dfc33c5dd75b4c79d069a98a149fa359ad6beee51",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "127_ref_HoverLocator.md",
+      "sha256": "3eb7857e915551be89a214ab9036810870d8f652b6e2220fc41f8c9ec908e8eb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "128_ref_IFeaturePlot.md",
+      "sha256": "60a6053f151e6075f49d591864caf34a2537ccb214edfb5019c05882e302a606",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "129_ref_ISpatialDimPlot.md",
+      "sha256": "f9f8963abaa32724040f29337972903823f4bcf04f637cd85e0cc30f4ba28237",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "130_ref_ISpatialFeaturePlot.md",
+      "sha256": "bc592386aba0d114b0df89f6bea3a160aa09065c0eb81345cd1c97827f187c0c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "131_ref_ImageDimPlot.md",
+      "sha256": "69c26a39abff1723334ec88bfa480ed67ecabeacea8cc8bf0518b05c60af3526",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "132_ref_ImageFeaturePlot.md",
+      "sha256": "6d6b73300ccd217d6a09382d17f6ad435ad08b84b8b62ede47cdb2845c5e75c4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "133_ref_IntegrateData.md",
+      "sha256": "15fcdb2e6e058a04e392d2f416db4852f52c530ccc612474ad495ed12c919598",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "134_ref_IntegrateEmbeddings.md",
+      "sha256": "08cd79ff68e1ee9f0204f14ab0eaec992ef39fe4e2c6a2083c53b7dec13d9b4c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "135_ref_IntegrateLayers.md",
+      "sha256": "b0c98b990529ebca9d0460dbc4d52847dbfaef0678593c3379f4363014433b43",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "136_ref_IntegrationAnchorSet-class.md",
+      "sha256": "e644cf1e2cafd23ab2e86882c1ea058ba8521dd4a88f5028e8274d6d034c5f0c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "137_ref_IntegrationData-class.md",
+      "sha256": "fd66374789c94dc743b52f71f0a02db105690c772b8a9ea5abb7afbfb89e71b0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "138_ref_InteractiveSpatialPlot.md",
+      "sha256": "0d8a0ebaad3a93cc07d97ea2533e70fc467fccba92b62d647d8051e0abde8be0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "139_ref_JackStraw.md",
+      "sha256": "3900d637be05158b0f2356881dc5a094fbacf2b6cb522472ef01cbfc2717e360",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "140_ref_JackStrawData-class.md",
+      "sha256": "5d71e881eb3b41cd2b376a3ab52e2fa4d162400c20f638fd87ca11b85cf6917e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "141_ref_JackStrawPlot.md",
+      "sha256": "3e7f38b5c32c357d674977e3691eefc1712792cc52dc8f705c66394a9fa15450",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "142_ref_JointPCAIntegration.md",
+      "sha256": "2d11abb4bd2297d16f6af2447d48c1ab91d19198481ee537e5bb70674adcf81b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "143_ref_L2CCA.md",
+      "sha256": "f8415f62f927605399755c5b36c689ea02eb4d95e948d15fbc30371760cdb841",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "144_ref_L2Dim.md",
+      "sha256": "d908e5b9b01fd50dd3754ead8540b725e9f99b795e49f197f4384c4753a90239",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "145_ref_LabelClusters.md",
+      "sha256": "5d684193f43a4721d7d0e282c89f4c1d0c4eb8aab5a7b265ab5039bde7c0cc78",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "146_ref_LabelPoints.md",
+      "sha256": "3800708285c6f924aa893b8de58dd1dfcdf103b4893197ceb19251c68c99b677",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "147_ref_LeverageScore.md",
+      "sha256": "f722389b2cb3bff7c2da2b1da1d38162ef5407290325972f0a54a30f1d18dcb1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "148_ref_LinkedPlots.md",
+      "sha256": "c7634cc7bada06025559b9127ab43ceb714eeefed24d4071e115de4927e6349d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "149_ref_Load10X_Spatial.md",
+      "sha256": "a86d28091472fc50a5b11526d6695f9f2e4d25fd521abc14a1928aa57de28e89",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "150_ref_LoadAnnoyIndex.md",
+      "sha256": "06bd3492e2c5d70488bbbe4ae68e244a34f6b6b5ddfbc95a5e326ad23877c35a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "151_ref_LoadAteraCodewords.md",
+      "sha256": "b03d31bd09529aa2c17b4846b1bc3aa4306f3322c78d799eb8345d9b2c0a58e4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "152_ref_LoadAteraMolecules.md",
+      "sha256": "33bf5bb45e8ea28c70e993734f4c8f3289cf2b56b5d539084f9d9ebc051a74a4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "153_ref_LoadAteraSegmentations.md",
+      "sha256": "b1b14d814641ed57e0f7b31ef8e55399ce6bfe45c01f2e128e5c54384bb38abf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "154_ref_LoadCurioSeeker.md",
+      "sha256": "5f85b60861344ebbd21fa08a9e746e2bc7af91423c4d78409389a41f89672bf4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "155_ref_LoadSTARmap.md",
+      "sha256": "1710e32da2557498eb027f118a07f571986342d4beb2459807a5a7c310954ac1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "156_ref_LocalStruct.md",
+      "sha256": "bf7e794a5c837a99f92e033f6d1dad12cc1657af7358e6b6cabbf4c23dcc4766",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "157_ref_LogNormalize.md",
+      "sha256": "8321387e4e0ba12c7ec62d962569ee3afb9678ac4cf92e45559ff6be8bc0dd77",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "158_ref_LogVMR.md",
+      "sha256": "77e6eb7694c8605ea44cec70b816279537d4ec7db38f18d435872d9b44495cf6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "159_ref_MULTIseqDemux.md",
+      "sha256": "df97c7fbd1a564fd83589f260e086110689e3874473d7b22a6b08042dc31816e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "160_ref_MVP.md",
+      "sha256": "28328965bd6be722007f995faeb3492790828f045002da46bb8ba651d0375211",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "161_ref_MapQuery.md",
+      "sha256": "9bf6e69e4997077d094849b03d0343b3df46610cda1e04b98b73b720ce350d0b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "162_ref_MappingScore.md",
+      "sha256": "d4e86c70e079ab410cc62aa1ef632077e8a588ee333b9e9430c7a2483388c4c8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "163_ref_MetaFeature.md",
+      "sha256": "0f15c8ab66661f09e8b6528bf51a0d05085780270d6af741fbeecb2f17e23765",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "164_ref_MinMax.md",
+      "sha256": "12ea0031efeef9a9d3953d1f8ade9df1d66368852957af9655fac6a8765c2ede",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "165_ref_MixingMetric.md",
+      "sha256": "250ce58fe7d5356a84c7ceee59b9e7be577a3d505fc5799efacf8a3e0cf5ccf8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "166_ref_MixscapeHeatmap.md",
+      "sha256": "8420a699fa4a1df78e0d3376c5d95813535b67170c54a7e4d6a8c4b16f502cd6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "167_ref_MixscapeLDA.md",
+      "sha256": "15f4f264bc73029fc6b4ff920cd3ab831d65da684f6100f5935b4b8f697bd9d3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "168_ref_ModalityWeights-class.md",
+      "sha256": "14b3b33e7e25f9e1e44c22c2ad2d0e5f5b018cab6baf0814ec840067a37e24b0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "169_ref_NNPlot.md",
+      "sha256": "3012ac1ac00558ee5d755e362dd012fd43d4fc2d57493a0c2cd37022d62217bb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "170_ref_NNtoGraph.md",
+      "sha256": "d05e714cff732e7cb300eb7f278e4956b3c29297e6c4c97ad52d8e98e1beecc9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "171_ref_Neighbor-class.md",
+      "sha256": "8b3a9fd332e96734f93c677f85c9a0cf63bb86231de66b878f1f8ed49c8816d2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "172_ref_NormalizeChiSquared.md",
+      "sha256": "c86991ebe4ef3adb3217377f74205396cedf58729372d90cf4e58cc04a541582",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "173_ref_NormalizeData.md",
+      "sha256": "235b5b17236b088d306c27e34c81b5ab4c6bb4180bf4774a89467770950fed68",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "174_ref_PCASigGenes.md",
+      "sha256": "ad33a2043fb2a3aec08bed3883289a190cdde1916d9eff483e1848c55eaadaa7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "175_ref_PercentAbove.md",
+      "sha256": "6db442fed6e52a91f5b623f43f7a0092d4a0b08a9816b4358c800c7bb72e2512",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "176_ref_PercentageFeatureSet.md",
+      "sha256": "6657045600067eac3f4139ee79030798410d9b031fdccf389ec68141b3f991e1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "177_ref_PlotAnnotatedHeatmap.md",
+      "sha256": "b865eb54e05a7e43e168076a35ff54aaa21a057fff56e7b78ea15a398f7824b9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "178_ref_PlotClusterTree.md",
+      "sha256": "886b779aef5bd3902f89327421c2b7e8697bd954750389f4bc9a429b36cdb603",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "179_ref_PlotPerturbScore.md",
+      "sha256": "ce9cd3668c3b5347288f5a44dfae89b2ba977a97f66c054c7abe546b8e34c2b9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "180_ref_PolyDimPlot.md",
+      "sha256": "9da06ea13223b45f7dd72d21ce5855cf03b8840420d227cd7c2ff18d31bd94ed",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "181_ref_PolyFeaturePlot.md",
+      "sha256": "7885a5bcd6b61cda9c9e46a883009a8488b0e902f9eb7bf3648300196c473a02",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "182_ref_PredictAssay.md",
+      "sha256": "536f5bd7be1b03baf8839636275d555eacb1543bc3b6b49f6c7a3ff29e65e406",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "183_ref_PrepLDA.md",
+      "sha256": "5974059d4cccdd88065e4e5214cea8fac08b1a52a8f62b3c596b2101724466be",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "184_ref_PrepSCTFindMarkers.md",
+      "sha256": "529fa0cbf5eaeb46263bc5847cde1106d4fb60f871ecbb7cdf223dcdce8f1d61",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "185_ref_PrepSCTIntegration.md",
+      "sha256": "55addcd3f83530f5aa3113faeb257b09b9c75f49d5651e534577d85c69967032",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "186_ref_PrepareBridgeReference.md",
+      "sha256": "ad680e79662f352a8d5548a99211c99940f3a4e7a82368556e44a4e80c3dc10e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "187_ref_PrepareSampleObject.md",
+      "sha256": "01d8eccca7959b6938121c0eef71c2afee37686c602e5978d872ad704cea05d7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "188_ref_ProjectCellEmbeddings.md",
+      "sha256": "d5d82c5a0de5520dc930e4c266e687dbea7faa6808a75d570f9c0237da51e86d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "189_ref_ProjectData.md",
+      "sha256": "cf538500fdaf0e3dabdcdec2e0a8b99efe2b201b1ad2b8c18ac316c5657763a9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "190_ref_ProjectDim.md",
+      "sha256": "842af21e1f04794f27f267529d8848e7ffb6bde941d6b14a4c54c7b37258bc78",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "191_ref_ProjectDimReduc.md",
+      "sha256": "1fff8a8bbc3606aa369ea9a311e00ead596e3f7686fae05e4eb9635d7e45c522",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "192_ref_ProjectIntegration.md",
+      "sha256": "b1fefb19ece5d6188ec6fa82dacf0945c58ad80a584196a3170a55e216e2822a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "193_ref_ProjectUMAP.md",
+      "sha256": "370fee255a30e45d30f2e19271c282e416cb9a57559038086c09c8a336e8d5fb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "194_ref_PseudobulkExpression.md",
+      "sha256": "b20b19c81134012b983df7504b35f59c30353ba9f3b53fa9f18929c1be02e0c6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "195_ref_QuickCorTest.md",
+      "sha256": "38041bae3ed21b51f3c039144d53940088913545e702fbf4cb9c4fb993fa11d4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "196_ref_RPCAIntegration.md",
+      "sha256": "ce9b4f24ad8e0b5252eb40ca04163001a26ed217568dac0565470e16755a0d3d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "197_ref_Radius.md",
+      "sha256": "f6a8439008c3d0e1a6361eca2e4d9e69836999faaac191fb4eeade02b06b8cf7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "198_ref_Read10X.md",
+      "sha256": "01e0d6853b3469f45a8a9f4dc47cb29c9bf5e7d8654d6f375a6d66c8b8095ad0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "199_ref_Read10X_Coordinates.md",
+      "sha256": "533b4f7e461cb97198fa84804fd8781eaeae94f9a6f68f6beeb5861455689b5f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "200_ref_Read10X_HD_GeoJson.md",
+      "sha256": "9fca51366ef94d32a5ff0d8fa2d242a1ed163026924cd0fe4ad33dc6126ae2b6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "201_ref_Read10X_Image.md",
+      "sha256": "9275c29aa022f29679046e4b822921ed8643d4d635e870869c58315afd633601",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "202_ref_Read10X_ScaleFactors.md",
+      "sha256": "80647562be1da41f0d9f08da8bb677b149cc1d282ac709e85188c5b4384629a2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "203_ref_Read10X_Segmentations.md",
+      "sha256": "eed3a3fabdf1110b8c9890cb8884099fb45bf3054046af77fff7b316d6fccdf7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "204_ref_Read10X_h5.md",
+      "sha256": "eb24cbde92717ba2cfbb5e3b779969a7f7fe1bea7752593c9936c9960301b1ac",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "205_ref_Read10X_probe_metadata.md",
+      "sha256": "70dd4a415d9b7be3ef7b3b2dfbdc8407b2e7713ff5330bb9b7aac705243ed9af",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "206_ref_ReadAkoya.md",
+      "sha256": "ddece7468d823e7b8553ca921697115212806483280b08612ad54bd0c1606aeb",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "207_ref_ReadAtera.md",
+      "sha256": "106bf6075c35b0660530ffc7f4acf079da7e355cc26c04ef14986cc4e62f1068",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "208_ref_ReadMtx.md",
+      "sha256": "344a0af63128bfc173625b124d04b3b617bb77461632069eeefdd94116927873",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "209_ref_ReadNanostring.md",
+      "sha256": "fd6cca3b0e656bbb41de7472ee9756b06719f6cf4946c2e034cb03e36a4d6c6d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "210_ref_ReadParseBio.md",
+      "sha256": "876d73beea4812bfaced245500489080b537a672b31123a89a4d4550cf86abb6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "211_ref_ReadSTARsolo.md",
+      "sha256": "464b511a9e978507bbfdfa52ba2f9bfbfe9f1544e9da67062d997edb665d7409",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "212_ref_ReadSlideSeq.md",
+      "sha256": "39135830f69b7c01afe48b6070d6a4f9d9a21193ce99a03f61b30db237c8702d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "213_ref_ReadVitessce.md",
+      "sha256": "2191484f64dd8a4980d98bff06d2a8ca690e364340f9e69ac14a68a06c696a94",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "214_ref_ReadVizgen.md",
+      "sha256": "14109b03b5ae43acce4901efb96a1696eb5c4e1f2ea3791074f00e98fe67f922",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "215_ref_ReadXenium.md",
+      "sha256": "d84c4882c3d8353e237a041d70ffbb3513b17d155927fbd63f4485da5999a201",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "216_ref_RegroupIdents.md",
+      "sha256": "f1411e0fb0cfdcadd48f57fdc6232fd27418403f00150f425c3c7540047a64df",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "217_ref_RelativeCounts.md",
+      "sha256": "3e4705f9cfabbe8745130bb588d6e8a151dbfe86bef4a663f66edcb0d5c9191f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "218_ref_RenameCells.md",
+      "sha256": "95e8a09f02b7bd78d658639ed8bc564029a314c72823de3e2fabecd328b4a0ba",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "219_ref_RidgePlot.md",
+      "sha256": "bd49ba49cacf200c70327492ea6633cefe7a366717b5f171eba535b6891d88f8",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "220_ref_RunCCA.md",
+      "sha256": "04fc2b087880738564b2a6ae64a9e016401eb33c744bc32df6a762fe7050068b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "221_ref_RunDiffusionMap.md",
+      "sha256": "9a2394a786d6941b5245cb36e87607e32fac99d12b3c5301391b5b3cda243328",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "222_ref_RunGraphLaplacian.md",
+      "sha256": "551fa97efa49d6b80c48a2172241a043b6f7203b3b5ff1d3b8254585b261c50a",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "223_ref_RunICA.md",
+      "sha256": "68a62cf6668a0e6c13daddd1880b28a4240b3a2117e5b3a7f206225f5e228c20",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "224_ref_RunLDA.md",
+      "sha256": "844bf6e33b1ac6ae62b1e041077e80fbe5ff82387ddf7ddf9613d656cdf0516d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "225_ref_RunLeiden.md",
+      "sha256": "0c8b56f03c2500a25b61a9f6a9dc5e8c7d0ea1267779412cb1f76034d3ec1e8f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "226_ref_RunMarkVario.md",
+      "sha256": "42bd9c85afdea18c5cedc2832a4faf82eb5ad07e05f6ebcdc1c33f5edc3bef74",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "227_ref_RunMixscape.md",
+      "sha256": "993eec04d1d5f49c5635e1369a11fd595b1f38af90d30f99aebc9fbee15a3c62",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "228_ref_RunMoransI.md",
+      "sha256": "c92ea6a9e30a71632d22aeb61d5106fe464b677bae2cfd5df532d58c60f1b469",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "229_ref_RunPCA.md",
+      "sha256": "936ade859dcc284c59c708dc3b8c99e4a96bdb92a541537e891a8adb47c7aa0e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "230_ref_RunPLS.md",
+      "sha256": "c1f9f6d2b35a92803de0a405d4af90a2cf6b8d1da0e5db583b983ce261741199",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "231_ref_RunSLSI.md",
+      "sha256": "a0124080a99c493af8293aaf022f6dde3d8624634e065d134fe7093f00531a0d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "232_ref_RunSPCA.md",
+      "sha256": "1f53b2c56cec3964ffd897ee22d3995f72592f0028edfe1e64eb8b7dbb3654e0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "233_ref_RunTSNE.md",
+      "sha256": "8271a3d1497892aea37bc16e14a95dc48c6f36b6e6be10cf3ededea454c4a6b0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "234_ref_RunUMAP.md",
+      "sha256": "4ffb906d49212cb3385036eed6483c3f95b75b15a3e8c76dabf7217e3f03185c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "235_ref_SCTAssay-class.md",
+      "sha256": "178517e58a39810ee3ff8a97da2105856c5ef1a2e3ec9b4e369af18a2776736d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "236_ref_SCTResults.md",
+      "sha256": "091ffd089ab5f38f44e20e81ec51ef2350cad5d41409e83c3724a8e81406fb2d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "237_ref_SCTransform.md",
+      "sha256": "ec628befdde710546e740c8632c2de1a3857b9f4b8060a3509e20061e643c7d3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "238_ref_STARmap-class.md",
+      "sha256": "56f5b318f72d751bb7b92d0efeb2d7002b173f47a1da2ec067e3cecd9aea2f1d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "239_ref_SampleUMI.md",
+      "sha256": "86fb8176a8abf87f8fa41677747afda42e176a35680dfaf7a7f22b38fd2d643d",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "240_ref_SaveAnnoyIndex.md",
+      "sha256": "d4268853e7352049cc6df9ce85861087e400a4e915ed6cf2592f1ca4bf104726",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "241_ref_ScaleData.md",
+      "sha256": "9ea5c2859ca8031ffcd2efb2f1bf25b3c9906bd92516e4dff12409a002e3228e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "242_ref_ScaleFactors.md",
+      "sha256": "e171621e7aef798f5125bb1bc97dda2044b967b77f8d5453df7675e219b9ccd3",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "243_ref_ScoreJackStraw.md",
+      "sha256": "d144431da854e55a261f74650b0ef6bb57067fc25d6706c4e745c1d0fbd503d2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "244_ref_SelectIntegrationFeatures.md",
+      "sha256": "b34925210287f5efe90f9c8f79ea200f633b24c71c8f718cbc02691a5a240ef7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "245_ref_SelectIntegrationFeatures5.md",
+      "sha256": "93d4bf64ea1a3d48ffa6ea5030c5f6c678340813094f99af5768197d39c9aac1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "246_ref_SelectSCTIntegrationFeatures.md",
+      "sha256": "f8f928fe1e1a5a693712c87c5cd329281bbff2d7d5e1ae7cf3e7434e8d256c01",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "247_ref_SetIntegrationData.md",
+      "sha256": "8a8ee8be6eb7e055110f61efef6052ebb7e0dfd3f08fcc03f6804f8b4e0c3859",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "248_ref_SetQuantile.md",
+      "sha256": "7b320a3dcb087c8db0906260f8cc4b805b1bfc8899d6860f659d1fa11c6d583f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "249_ref_Seurat-class.md",
+      "sha256": "b18232ccfae567b2fb82905054dafabcdbcb64d1f3d49038876c196269b618e4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "250_ref_Seurat-package.md",
+      "sha256": "6bf39325f668b3739960f409caeca2ef27a42db20d1841a9979a3389f2f23b34",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "251_ref_SeuratCommand-class.md",
+      "sha256": "ebd60750e1ba6010672eccfb29cbbe3eccc7731d47ce7a8864ed099b02243f4e",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "252_ref_SeuratTheme.md",
+      "sha256": "6d0c8dc0824b0b43d7f67bfe08ea131d3cff6ff2eb47064e05227b0717cadf8b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "253_ref_SingleCorPlot.md",
+      "sha256": "b618fa5b3b548e8520119c17f1f8d40f88ddad963a4acb4f1599ebe92b4fdc96",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "254_ref_SingleDimPlot.md",
+      "sha256": "b92d107de70448f281ac50fb2059ff74ae07d39898ff441c8bc7b904ce66c0c6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "255_ref_SingleExIPlot.md",
+      "sha256": "fc019eaf69fef9419847df0c7a8b1c6abfb06b3074ff96a311b8562a511f96bf",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "256_ref_SingleImageMap.md",
+      "sha256": "731b29ef818e62656807dca8d2429b76fc192af9a10260b7c8d0996453448d2b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "257_ref_SingleImagePlot.md",
+      "sha256": "30fabfbe322c7c9c1b16edb4d68590f7a32fbec18497dadbdcfdc84f416af9a6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "258_ref_SingleRasterMap.md",
+      "sha256": "5734d9add99b17492da33a16c624a2c64f155b805dd8d72fb78e5dc3abbcf133",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "259_ref_SingleSpatialPlot.md",
+      "sha256": "707c4caf031a89d5a91199ddbab77fe20b956c95e770099533331193f09e5cb5",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "260_ref_SketchData.md",
+      "sha256": "d46c3baf9feb522f7c3b3f9880441f4472628bec643eab4cd96b3acb07c19f7b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "261_ref_SketchDataByGroup.md",
+      "sha256": "df87345edfc177f15d2e0a286be1a8445ce0f96cb545964fcd9f853b83dbcaf2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "262_ref_SlideSeq-class.md",
+      "sha256": "173d87e094d9e338d6be65c501d0a40da13eb362e2158a8442a664391f4abb38",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "263_ref_SpatialImage-class.md",
+      "sha256": "9d9714c96c946ddf5d6242b402a618847dbcaf223f9cb738c4f514834d3155e4",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "264_ref_SpatialPlot.md",
+      "sha256": "a37616de214ab43caff29460dc5cc1a109ace13313156bae71cd58bd3d91a282",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "265_ref_SplitObject.md",
+      "sha256": "a87971ccf14d3cff72c53a0c90c9328810b605e4435628946d92b64e4bf8cb8c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "266_ref_SubsetByBarcodeInflections.md",
+      "sha256": "e553c24624bba3a5254dadee22ad07bcd5999bec4834735a4c02b613bc87fefa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "267_ref_TopCells.md",
+      "sha256": "84b29cdcff90912a524ff0d5fc8addbf35dc2b6a8ca74d698768694643ced0d2",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "268_ref_TopFeatures.md",
+      "sha256": "3510d813bf2126e4a9373b62b7b866574c410f802e712201698395d55eb52a78",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "269_ref_TopNeighbors.md",
+      "sha256": "d1268f909c878d9ec4e983939130cab4c50e45bcda01acc1d28966fc81f9618f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "270_ref_TrajDETest.md",
+      "sha256": "95c0c3a44ba2fa02c55584fbfbb765a2ecbf1a3d1103c33db1acfccdca2497a9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "271_ref_TransferAnchorSet-class.md",
+      "sha256": "04c9e4a4915ff6f21d0dd1e1b0a8bf7178edd7526c30bb4543ee862a4aa9eef6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "272_ref_TransferData.md",
+      "sha256": "eae65225a6ff976d7469a82e21ab166233c5f8997fefd0be2c5171cd872e2aa6",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "273_ref_TransferSketchLabels.md",
+      "sha256": "81a2df542b0edd71a420835db53f00936610f99f57f5362a7049ff7cce0a356b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "274_ref_UnSketchEmbeddings.md",
+      "sha256": "bcc91ca4e8691c08b7826ff74a30e98030c34b5e262f2b6be874f6f05ee05211",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "275_ref_UpdateSCTAssays.md",
+      "sha256": "4e3d2188dc89ebf92d8a3ef8351ace64c732f62514ed8a5f4608440f1540e8a0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "276_ref_UpdateSymbolList.md",
+      "sha256": "148229e62d044a098b2b734687add3e7deec0cda28a5503d2101016641ce5c20",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "277_ref_VST.md",
+      "sha256": "62ab81913ae43fcd0c0dd0376a18d3f950384295b23fbedf2f3391cdff00131b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "278_ref_VariableFeaturePlot.md",
+      "sha256": "2d08d01bad74026afdabba87a8f66eef22be80985017697a0ab5160f2483b245",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "279_ref_VisiumV1-class.md",
+      "sha256": "30b34fa4d408b8d79911a51fb8f462f1000acfb43c5253a3f17463377339e54c",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "280_ref_VisiumV2-class.md",
+      "sha256": "23be9f1eb8abe8622b95aad6099914b0a1ba91d34986e72b7890d4c53999070f",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "281_ref_VizDimLoadings.md",
+      "sha256": "c5c08eb3fa91022003a3e73e890a0fcfabe8c896a68f9d47b0e0dc824ce485e1",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "282_ref_VlnPlot.md",
+      "sha256": "2a87000194bc6505470d00f72c047ddaf596bd9b4b85f191ae74c341f433b193",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "283_ref_as.CellDataSet.md",
+      "sha256": "6127737ede2b4afe016abeae4ac3a4079545f9319b3eb2c1bfdfdaacad7d7de0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "284_ref_as.Seurat.md",
+      "sha256": "bb01b1f85ac1781f8823f2d06ee9f66026a6cedb8fb01afccff6014d332a4448",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "285_ref_as.SingleCellExperiment.md",
+      "sha256": "71a5ee2c9b81749542af0ffc51afdb00fda76dfcc763207218cad5c99e19a011",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "286_ref_as.sparse.md",
+      "sha256": "8ee542e03f25f35f49befa529c173e0153eac44dafd07c62c3d3ca75992213d9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "287_ref_cc.genes.md",
+      "sha256": "44b7f59c1b281c16b0ea70a4abc1be93807d65702cbf8039ecb2bbdfdea06aaa",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "288_ref_cc.genes.updated.2019.md",
+      "sha256": "7c69ad7cae13191c2ef1b34531917503d2a65016104e0cf7fecd973425411ece",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "289_ref_contrast-theory.md",
+      "sha256": "eea05ac2b8256d37f146740484e1a28def70d019e99bc2dadb57e439587980ad",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "290_ref_cppls_ondisk.IterableMatrix.md",
+      "sha256": "ba0f2329f38095f734b09f22ce9691f667bf2dc53abea2759a89bb4a3a666b92",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "291_ref_cppls_ondisk.md",
+      "sha256": "f7469ef6216dd8557427fcdf1bf6371586939b5b7be25e7dd16f8e4d684afab9",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "292_ref_fortify-Spatial.md",
+      "sha256": "da12c4507048bb6a23a948cd7438e80c650b0a4db3283844e9252dcd8cdd83ec",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "293_ref_getThreads.md",
+      "sha256": "49ff84cc05467c88c9f2b65915ea765c4830a92f0b91c45c7a3872e7d02fbaa7",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "294_ref_kernelpls.IterableMatrix.md",
+      "sha256": "54f7b746b475d9435bc0c380d069b348761f5dc3a962d1b6adf8d35c2fb2d89b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "295_ref_kernelpls.md",
+      "sha256": "9ba459f42072144bdbdb4303fa7b4c608eed8f123cdcc19f86a8c4a5940b734b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "296_ref_merge.SCTAssay.md",
+      "sha256": "ad4131e3325708fa1ce39ec9c4e32a9aa3185450eda3fa581583d90f7f9957f0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "297_ref_reexports.md",
+      "sha256": "8cb80d3f7e3fd538fe873d00a2efc038d4149bff09a71f2e83e021be6ef8d96b",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "298_ref_setThreads.md",
+      "sha256": "5b15d9b30e19f64e4aae54ade9068440e3b826a3d935f2f3c6142aa9a3618c09",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "299_ref_subset.AnchorSet.md",
+      "sha256": "92ff31fd8599d85260e4d447ea374bad6e24102f6c236b8aa6baac90d21e3716",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "300_ref_writing-integration.md",
+      "sha256": "0b7647d6c14ccea9f713071d4a98e922e99d1edce4d13b6933fbcc72a9879984",
+      "format": "md",
+      "extraction_method": "plain-text"
+    },
+    {
+      "filename": "_INDEX.md",
+      "sha256": "2571926cc611ecb5e50382b0613cea74081fd3a558ccf659fe90181d8ed23de0",
+      "format": "md",
+      "extraction_method": "plain-text"
+    }
+  ]
+}
