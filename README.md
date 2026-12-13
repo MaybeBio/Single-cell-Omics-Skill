@@ -1,6 +1,6 @@
 <div align="center">
 
-# 单细胞多组学分析.skill
+# 单细胞多组学分析skill
 
 > *「你想分析的下一个数据集，何必从零开始」*
 
@@ -11,22 +11,27 @@
 [![Book v0.2.0](https://img.shields.io/badge/Source%20Book-v0.2.0-lightgrey)](https://sc-best-practices.org)
 <br>
 
-**蒸馏教程 theislab/single-cell-best-practices v0.2.0 (2026-06-11) + 四站官方文档镜像（scanpy / anndata / Seurat / best-practices），**
+**搭配教程 theislab/single-cell-best-practices (2026-12-12) + 四站官方文档镜像（scanpy / anndata / seurat / scvi-tools），**
 
 **让单细胞最佳实践直接落地你的下一轮分析，适配单细胞多组学、空间转录组分析等各类场景**
 
-> **当前版本：v2（coding-first，根目录即 skill）** —— 15 个分析阶段模块（决策 → Python 模板 → R 模板 → 坑 → 验收 → API）+ 13 个可运行脚本 + 6 个社区工具目录。v1 已发布 release，可从历史版本获取。
+> **coding-first** —— 15 个分析阶段模块（决策 → Python 模板 → R 模板 → 坑 → 验收 → API）+ 13 个可运行脚本 + 6 个社区工具目录
 
 <br>
 
 <img src="image.png" alt="alt text" width="500">
 
-<br>
-原教程 16 章 50+ notebook + 四站官方文档镜像 → v1：24 个章节文件 + 4 个索引；v2：15 个阶段模块 + 13 个可运行模板
+<br> 
+
+原教程 16 章 50+ notebook + 四站官方文档镜像 → 
+
+v1：24 个章节文件 + 4 个索引；
+
+v2：15 个阶段模块 + 13 个可运行模板
 
 覆盖从 FASTQ 到多模态整合的完整工作流 + 按模态的工具生态
 
-[看效果](#效果示例) · [安装](#安装) · [它蒸馏了什么](#它蒸馏了什么) · [工作原理](#工作原理)
+[看效果](#效果示例) · [安装](#安装与使用) · [它整合了什么](#它整合了什么)
 
 <br>
 
@@ -41,8 +46,7 @@
 - [安装与使用](#安装与使用)
 - [仓库结构](#仓库结构)
 - [安装与使用](#安装与使用)
-- [它蒸馏了什么](#它蒸馏了什么)
-- [背后的故事](#背后的故事)
+- [它整合了什么](#它整合了什么)
 
 ---
 
@@ -188,11 +192,11 @@ npx skills add MaybeBio/Single-cell-Omics-Skill -a claude-code
 
 ---
 
-## 它蒸馏了什么
+## 它整合了什么
 
 > 以下为 v1（章节式学习 skill）的构建过程说明，保留作历史记录；v2 已改为根目录的 15 个阶段模块 + 可运行模板。
 
-蒸馏一本 16 章的单细胞领域圣经 + 6 个社区 awesome-lists，需要提取比章节标题更深的东西。这个 Skill 提取两层、五层结构：
+整合一本 16 章的单细胞领域圣经 + 6 个社区 awesome-lists，需要提取比章节标题更深的东西。这个 Skill 提取两层、五层结构：
 
 - **理论层（Ch 01-12）**--来自 theislab/single-cell-best-practices，每模态的 QC / normalization / 整合 / 下游分析 best practice
 - **工具生态层（Ch 13-17）**--最初来自 6 个 awesome-lists，按 pipeline stage 组装的工具目录 + 决策规则（这些 awesome-lists 已归档；当前 `manuals/` 只保留四站官方文档镜像）
@@ -209,7 +213,7 @@ npx skills add MaybeBio/Single-cell-Omics-Skill -a claude-code
 
 章节内容可以靠读原教程获取，但让分析师面对新数据集时做出正确判断的，是心智模型。这个 Skill 提取的是单细胞分析的认知操作系统。
 
-### 诚实边界
+### 适用边界
 
 每个章节文件都明确标注了不适用场景：
 
@@ -219,11 +223,9 @@ npx skills add MaybeBio/Single-cell-Omics-Skill -a claude-code
 - **TESSA / CoNGA / mvTCR / Benisse** 是实验性的多模态模型，不是标准流程
 - **多模态整合** 都是实验性的——benchmark 用 scIB，别盲信
 
-**一个不告诉你局限在哪的 Skill，不值得信任。**
-
 ---
 
-## 已蒸馏章节
+## 已整合章节
 
 24 章 + 4 个支撑文件，每个都是独立的、可按需加载的 markdown：
 
@@ -267,32 +269,6 @@ npx skills add MaybeBio/Single-cell-Omics-Skill -a claude-code
 
 ---
 
-## 工作原理
-
-
-**1. 文本提取**——两路来源：
-
-- 原教程：43 个 `.ipynb` + 7 个 `.md` 文件（含代码 cell）→ nbformat 提取 → 合并成 208K token 的 `full_text.txt`
-- 工具目录：6 个 awesome-lists README（seandavi/awesome-single-cell、mdozmorov/sc{RNA,ATAC,HiC}-notes、crazyhottommy/{scRNAseq-analysis-notes,awesome_spatial_omics}）→ 合并成 ~100K token 的补充语料（现已归档；`manuals/` 现为 scanpy / anndata / Seurat / best-practices 四站官方文档镜像）
-
-**2. 章节切片**——原教程 16 章切到 12 个 per-chapter source 文件（Outlook / Acknowledgements / Glossary / Changelog 合并为 backmatter）；工具目录按模态切到 5 个 tool-ecosystem source 文件。
-
-**3. 结构化蒸馏**——每章按固定模板生成：
-
-```
-Core Idea → Frameworks Introduced → Key Concepts → Mental Models →
-Anti-patterns → Code Examples → Reference Tables → Worked Example →
-Key Takeaways → Connects To
-```
-
-- Ch 01-12（理论层）：`DEPTH=study` + `BOOK_TYPE=technical` → 每章 2,000-3,000 token 预算，密度优先于长度
-- Ch 13-17（工具生态层）：`DEPTH=study` + `BOOK_TYPE=text` → 每章 1,000-1,800 token 预算，按 pipeline stage 组织
-
-**4. 交叉索引**——生成 `glossary.md`（术语→章节）、`patterns.md`（任务→技术）、`cheatsheet.md`（决策→阈值 / 方法）、`SKILL.md`（主索引）。索引覆盖理论层 + 工具生态层两套术语。
-
-**5. 验证**——每个理论章节包含至少一个 Worked Example（NeurIPS 2021 BMMC、Kang PBMC IFN-β、Haniffa SARS-CoV-2、Lee 2019 mouse brain scHi-C、Visium mouse brain 等），与原书一致才通过；工具生态章节包含按 pipeline stage 的工具选择 walkthrough。
-
----
 
 ## 仓库结构
 
@@ -313,19 +289,3 @@ Single-cell-Omics-Skill/          # v2：根目录即 skill（v1 已发布 relea
 ├── tools/                       # 文档抓取/体检脚本
 ├── CLAUDE.md · README.md
 ```
-
----
-
-## 背后的故事
-
-[Heumos et al. 2023 *Nat Rev Genet*](https://doi.org/10.1038/s41576-023-00586-w) 是单细胞领域的标杆综述，配套的 [single-cell-best-practices](https://www.sc-best-practices.org) 在线书籍是 scverse 生态的官方推荐读物。
-
-但 16 章 50+ notebook，读一遍要几天，记住每章的 best practice 要更久。每次分析新数据集时翻文档、查阈值、决定用哪个方法，是单细胞分析员日常的时间黑洞。
-
-把整本书蒸馏成一个 Skill，是为了让最佳实践在你需要的那一刻直接生效——不是查文档，是带着心智模型帮你做决策。
-
-这个 Skill 不替代原教程。它提取单细胞分析的认知操作系统。原教程仍然是深度理解的最佳来源；Skill 是日常决策的快速通道。
-
-工具生态层（Ch 13-17）不替代 awesome-lists。它把 6 个社区维护的工具目录按 pipeline stage 重组 + 加上决策规则，让你在选工具时不用在 6 个 README 之间跳转。原 awesome-lists 仍然是工具发现的最佳起点；Skill 是工具选择的快速通道。
-
-**两层结构 = 理论（怎么做）+ 工具（用什么）**--面对新数据集时，先查理论层确定方法学，再查工具生态层选具体工具实现。
