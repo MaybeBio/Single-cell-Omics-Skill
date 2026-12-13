@@ -154,6 +154,36 @@ Output: `obsm["X_pca_harmony"]` (or `key_added`-style name in newer versions). O
 
 Post-step: `JoinLayers(obj[["RNA"]])`; then `FindNeighbors(reduction = new.reduction)`, `FindClusters`, `RunUMAP(reduction = new.reduction)`.
 
+### scVI / scANVI (scvi-tools)
+
+```python
+scvi.model.SCVI.setup_anndata(adata, layer="counts", batch_key="sample")
+model = scvi.model.SCVI(adata, n_latent=30, n_layers=2, gene_likelihood="zinb")
+model.train(max_epochs=300, batch_size=256, early_stopping=True, validation_size=0.1)
+adata.obsm["X_scVI"] = model.get_latent_representation()
+
+# semi-supervised: inherit weights, add labels
+scvi.model.SCANVI.setup_anndata(adata, labels_key="cell_type",
+                                unlabeled_category="Unknown", batch_key="sample")
+scanvi = scvi.model.SCANVI.from_scvi_model(model, unlabeled_category="Unknown")
+scanvi.train(max_epochs=200)
+adata.obs["scvi_label"] = scanvi.predict()
+```
+
+| Step | Key args | Guidance |
+|---|---|---|
+| `setup_anndata` | `layer="counts"`, `batch_key`, `categorical_covariate_keys`, `continuous_covariate_keys` | must be the same AnnData passed to the model |
+| constructor | `n_latent=10`, `n_layers=1`, `gene_likelihood="zinb"`, `dropout_rate=0.1` | `n_latent` 20–30 for atlases; `nb` for totalVI/MultiVI |
+| `train` | `max_epochs`, `batch_size=128`, `early_stopping`, `validation_size`, `plan_kwargs={"lr":1e-3}`, `accelerator="gpu"` | 200–500 epochs; use `get_max_epochs_heuristic(n_cells)` |
+| `get_latent_representation` | `give_mean=True`, `mc_samples=5000` | feed to `sc.pp.neighbors(use_rep="X_scVI")` |
+| `differential_expression` | `groupby`, `group1`, `group2`, `mode="vanilla"`, `delta=0.25`, `fdr_target=0.05`, `batch_correction` | still needs biological replicates |
+| `save` / `load` | `model.save(dir)`, `SCVI.load(dir, adata)` | version-locked; record `scvi.__version__` |
+| scArches | `SCVI.load_query_data(query, reference_model)` | same gene set as reference |
+
+scANVI specifics: `setup_anndata(..., labels_key, unlabeled_category)`; `from_scvi_model(scvi_model, unlabeled_category)`; `predict(soft=True)` for probabilities. Use for label transfer and semi-supervised integration with partial annotations.
+
+Anti-patterns: setup on one object, model on another; normalized input; scVI DE treated as a replacement for replicate-aware pseudobulk.
+
 ### Decision thresholds
 
 - Harmony `theta` 2 → 4 when batch mixing is insufficient; stop increasing once marker expression collapses.

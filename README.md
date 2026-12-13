@@ -4,7 +4,7 @@
 
 > *「你想分析的下一个数据集，何必从零开始」*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
 [![Skills](https://img.shields.io/badge/skills.sh-Compatible-green)](https://skills.sh)
 [![scverse](https://img.shields.io/badge/scverse-Ecosystem-blue)](https://scverse.org)
@@ -302,11 +302,11 @@ Single-cell-Omics-Skill/          # v2：根目录即 skill（v1 已发布 relea
 ├── modules/m01–m15.md           # 决策 → Python 模板 → R 模板 → 坑 → 验收 → API（含源码级参数表）
 ├── templates/py/ (8)            # 可运行 Python 脚本（scanpy/anndata）
 ├── templates/r/ (5)             # 可运行 R 脚本（Seurat v6）
-├── reference/                   # scanpy / seurat / anndata API 速查
+├── reference/                   # scanpy / seurat / anndata / scvi-tools API 速查
 ├── appendix/                    # a01 ATAC · a02 bulk 反卷积 · a03 资源/排障 · a04 工具目录
 ├── cheatsheet.md · patterns.md · glossary.md
-├── manuals/                     # 官方文档镜像（856 篇）+ 6 个社区工具目录
-│   ├── seurat/ (300) · scanpy/ (310) · anndata/ (193) · sc-best-practices/ (53)
+├── manuals/                     # 官方文档镜像（1222 篇）+ 6 个社区工具目录
+│   ├── seurat/ (300) · scanpy/ (310) · anndata/ (193) · sc-best-practices/ (53) · scvi-tools/ (366)
 │   ├── seandavi_awesome-single-cell_README.md
 │   ├── scRNA-seq/ (2 catalogs) · scATAC-seq/ · scHiC/ · spatial_omics/
 │   └── README.md

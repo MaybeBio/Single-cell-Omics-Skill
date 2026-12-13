@@ -7,7 +7,7 @@ description: "Coding-first single-cell multi-omics reference. Use when writing o
 
 # sc-omics — Coding-first Single-Cell Reference (v2)
 
-Sources: Single-cell Best Practices (skeleton), Scanpy + AnnData docs (Python), Seurat docs (R), six community tool catalogs, extended by spatial/ATAC/AIRR/multimodal material. 15 pipeline modules, runnable templates, API references.
+Sources: Single-cell Best Practices (skeleton), Scanpy + AnnData + scvi-tools docs (Python), Seurat docs (R), six community tool catalogs, extended by spatial/ATAC/AIRR/multimodal material. 15 pipeline modules, runnable templates, API references.
 
 ## How to use
 
@@ -49,13 +49,13 @@ m01 data & IO → m02 QC/doublets → m03 normalize → m04 HVG/PCA
 | [m04](modules/m04_feature_selection_dimred.md) | HVG & dim reduction | HVG flavors, scaling, PCA, n_pcs |
 | [m05](modules/m05_clustering.md) | Clustering | graph, Leiden sweep, subclustering |
 | [m06](modules/m06_annotation.md) | Annotation | markers, rank_genes_groups, CellTypist/SingleR/Azimuth |
-| [m07](modules/m07_integration.md) | Integration | Harmony, scVI, Seurat IntegrateLayers, ingest/scArches |
+| [m07](modules/m07_integration.md) | Integration | Harmony, scVI/scANVI, Seurat IntegrateLayers, ingest/scArches |
 | [m08](modules/m08_differential_expression.md) | DE & composition | pseudobulk DESeq2, FindMarkers, scCODA |
 | [m09](modules/m09_gene_sets_perturbation.md) | Gene sets & perturbation | decoupler, fgsea, AUCell, Augur, scGen |
 | [m10](modules/m10_trajectory.md) | Trajectory & velocity | PAGA, DPT, Palantir, Monocle3, scVelo |
 | [m11](modules/m11_grn_cell_communication.md) | GRN & CCC | SCENIC, LIANA, NicheNet, CellChat |
 | [m12](modules/m12_spatial.md) | Spatial | Visium/Xenium, squidpy, cell2location, RCTD |
-| [m13](modules/m13_surface_protein_multimodal.md) | CITE-seq & multimodal | dsb/CLR, WNN, totalVI, MultiVI, GLUE |
+| [m13](modules/m13_surface_protein_multimodal.md) | CITE-seq & multimodal | dsb/CLR, WNN, totalVI, MultiVI, PeakVI, GLUE |
 | [m14](modules/m14_airr.md) | AIRR | scirpy, chain QC, clonotypes, Dandelion |
 | [m15](modules/m15_scale_ecosystem.md) | Large scale | zarr/dask, AnnCollection, BPCells, sketch, rapids |
 
@@ -72,6 +72,7 @@ Each script takes CLI args, prints what it wrote, and encodes the module's defau
 - `reference/scanpy_api.md` — scanpy function index with key parameters.
 - `reference/seurat_api.md` — Seurat v6 function index.
 - `reference/anndata_io.md` — AnnData slots, formats, interop.
+- `reference/scvi_api.md` — scVI/scANVI/totalVI/MultiVI/PeakVI/DestVI/CellAssign/SOLO APIs, DE, scArches.
 - `appendix/a01_atac.md` — scATAC QC/LSI/ArchR/Signac/SnapATAC2.
 - `appendix/a02_bulk_deconvolution.md` — bulk deconvolution.
 - `appendix/a03_resources_troubleshooting.md` — atlases, benchmarks, symptom→fix table.

@@ -31,6 +31,7 @@ Full texts live in `manuals/`; use them for exhaustive lists, citations, and alt
 | CCC | LIANA, CellPhoneDB, NicheNet | CellChat, NATMI | m11 |
 | GRN | pySCENIC, celloracle | SCENIC, GENIE3 | m11 |
 | CNV | infercnvpy, Numbat | inferCNV, HoneyBADGER | tumor use |
+| deep generative | scVI, scANVI, totalVI, MultiVI, PeakVI (scvi-tools) | — | m07/m13/m15; API: `reference/scvi_api.md` |
 | large data | rapids-singlecell, dask/zarr | BPCells, sketching | m15 |
 
 ## scATAC-seq: task → tool

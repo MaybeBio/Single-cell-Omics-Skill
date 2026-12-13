@@ -88,7 +88,9 @@
 
 - **scirpy** — AIRR analysis for scverse (m14).
 
-- **scVI / scANVI** — Variational models for counts integration (m07).
+- **scVI / scANVI** — Variational models for counts integration (scVI) and semi-supervised label transfer (scANVI), via scvi-tools (m07).
+
+- **scvi-tools** — Library of probabilistic single-cell models (scVI, scANVI, totalVI, MultiVI, PeakVI, DestVI, CellAssign, SOLO, scArches); workflow = `setup_anndata` → model → `train` (reference/scvi_api.md).
 
 - **Seurat** — R single-cell framework; v5+ uses layers (m01, reference/seurat_api.md).
 
@@ -106,7 +108,19 @@
 
 - **TCRdist** — Distance metric over TCR CDRs; cutoff ~120 (m14).
 
-- **TotalVI** — Joint RNA+ADT VAE (m13).
+- **TotalVI** — Joint RNA+ADT VAE; raw protein counts in `obsm` (m13).
+
+- **MultiVI** — Joint RNA+ATAC model for paired or unpaired data (m13).
+
+- **PeakVI** — ATAC-only variational model for binary accessibility (m13).
+
+- **DestVI** — Spatial deconvolution model with an scRNA reference (m12).
+
+- **CellAssign** — Marker-matrix probabilistic cell-type assignment (m06).
+
+- **SOLO** — Doublet detection using a scVI-derived model (m02).
+
+- **scArches** — Reference-mapping surgery (`load_query_data`) for scVI-family models (m07).
 
 - **UMAP** — 2-D embedding for visualization only (m05).
 

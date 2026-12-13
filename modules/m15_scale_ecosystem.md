@@ -81,6 +81,32 @@ obj <- ProjectData(object = obj, assay = "RNA",
 - [ ] Ecosystem exchange round-trip tested if mixing Python/R.
 - [ ] Integration benchmarked with scIB when method choice is contested.
 
+## Parameter reference (scVI at scale)
+
+```python
+import scvi
+scvi.settings.seed = 0
+scvi.model.SCVI.setup_anndata(adata, layer="counts", batch_key="batch")
+model = scvi.model.SCVI(adata, n_latent=30)
+model.train(max_epochs=300, batch_size=1024, early_stopping=True,
+            validation_size=0.1, accelerator="gpu", devices=1,
+            load_sparse_tensor=True, plan_kwargs={"lr": 1e-3})
+adata.obsm["X_scVI"] = model.get_latent_representation(batch_size=2048)
+model.save("models/scvi", overwrite=True)
+```
+
+| Knob | Guidance |
+|---|---|
+| `accelerator="gpu"`, `devices=1` | 5–50× faster on >100k cells |
+| `batch_size` | 512–4096 for atlases; memory-bound |
+| `load_sparse_tensor=True` | keep sparse input sparse (large, low-depth data) |
+| `early_stopping=True`, `validation_size=0.1` | saves epochs on large data |
+| `get_latent_representation(batch_size=)` | chunk inference to fit GPU memory |
+| `train_size` | subsample for prototyping before full training |
+| `scvi.settings.dl_num_workers` | dataloader parallelism |
+
+For >10M cells: sketch first (m15 Seurat path), or train scVI on a subsample then `load_query_data` (scArches) for the rest.
+
 ## API quick reference
 
 Python: `ad.experimental.read_lazy`, `read_elem_lazy`, `AnnCollection`, `annbatch.Loader`, `IncrementalPCA`, `rapids_singlecell`, `scib-metrics`.

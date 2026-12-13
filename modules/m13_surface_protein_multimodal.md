@@ -79,6 +79,36 @@ obj <- FindClusters(obj, graph.name = "wsnn", algorithm = 4, resolution = 0.5)
 - [ ] Joint embedding compared against RNA-only clusters (labels conserved).
 - [ ] Modality weights / latent space inspected for one-modality collapse.
 
+## Parameter reference (scvi-tools)
+
+```python
+# totalVI: RNA + ADT
+scvi.model.TOTALVI.setup_anndata(adata, protein_expression_obsm_key="prot_counts",
+                                 batch_key="donor")
+model = scvi.model.TOTALVI(adata, n_latent=20, gene_likelihood="nb",
+                           empirical_protein_background_prior=None)
+model.train(max_epochs=300, batch_size=256)
+adata.obsm["X_totalVI"] = model.get_latent_representation()
+rna_denoised, prot_denoised = model.get_normalized_expression(return_mean=True)
+fg = model.get_protein_foreground_probability(transform_batch="ctrl")
+```
+
+| Model | Constructor key args | Setup key args | Notes |
+|---|---|---|---|
+| `TOTALVI` | `n_latent=20`, `gene_likelihood="nb"`, `protein_dispersion="protein"`, `empirical_protein_background_prior` | `protein_expression_obsm_key`, `protein_names_uns_key`, `batch_key`, `panel_key` | protein counts must be raw, in `obsm` |
+| `MULTIVI` | `n_genes`, `n_regions`, `modality_weights="equal"`, `region_factors=True`, `n_latent` | `batch_key`, `layer` | needs paired genes/regions in one AnnData |
+| `PEAKVI` | `n_latent`, `model_depth=True`, `region_factors=True` | `batch_key` | ATAC-only; binary accessibility |
+| `DESTVI` | scRNA reference + spatial | reference labels | spatial deconvolution |
+| `CELLASSIGN` | marker gene × cell-type matrix | `size_factor_key` | marker-based typing |
+
+Key methods: `get_latent_representation()`, `get_normalized_expression(return_mean=True)` (totalVI returns `(rna, protein)`), `get_protein_foreground_probability(transform_batch=)`, `differential_expression(groupby=, group1=, group2=)`, `save()/load()`.
+
+Pitfalls: passing CLR-normalized ADT; `n_latent` is not comparable to PCA components; MultiVI with non-overlapping modalities needs `modality_weights` inspection.
+
+### Ambient / isotype handling before totalVI
+
+- dsb is for downstream visualization; totalVI models **raw** protein counts plus background. Keep raw ADT counts in a separate `obsm` key if dsb is also used.
+
 ## API quick reference
 
 Python: `mu.read_10x_h5`, `mu.prot.pp.dsb`, `mu.prot.pp.clr`, `scvi.model.TOTALVI`, `scvi.model.MULTIVI`, `scglue`, `mu.pp.neighbors`.

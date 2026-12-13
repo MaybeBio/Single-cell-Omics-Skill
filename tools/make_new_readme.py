@@ -11,12 +11,14 @@ SITE_DESC = {
                           "Python + R 双语最佳实践"),
     "scanpy": ("Scanpy 官方文档（scanpy.scverse.org/en/stable）", "Python / scanpy"),
     "anndata": ("AnnData 官方文档（anndata.scverse.org/en/stable）", "Python / anndata"),
+    "scvi-tools": ("scvi-tools 官方文档（docs.scvi-tools.org/en/stable）", "Python / 深度生成模型"),
 }
 SITE_SRC = {
     "seurat": "https://satijalab.org/seurat/",
     "sc-best-practices": "https://www.sc-best-practices.org/sitemap.xml",
     "scanpy": "https://scanpy.scverse.org/en/stable/searchindex.js",
     "anndata": "https://anndata.scverse.org/en/stable/searchindex.js",
+    "scvi-tools": "https://docs.scvi-tools.org/en/stable/searchindex.js",
 }
 
 
@@ -32,7 +34,7 @@ def stats(site):
 
 
 def main():
-    sites = [s for s in ("seurat", "sc-best-practices", "scanpy", "anndata")
+    sites = [s for s in ("seurat", "sc-best-practices", "scanpy", "anndata", "scvi-tools")
              if os.path.isdir(os.path.join(ROOT, s))]
     L = ["# manuals · 单细胞文档库", "",
          "把单细胞生态的官方文档整站转成**编号 markdown**，便于检索、diff 和喂给模型。", "",

@@ -10,8 +10,9 @@
 | `sc-best-practices/` | Single-cell Best Practices（Theis 组教科书，sc-best-practices.org） | Python + R 双语最佳实践 | 53 | 1.8 MB | 无 |
 | `scanpy/` | Scanpy 官方文档（scanpy.scverse.org/en/stable） | Python / scanpy | 310 | 2.5 MB | 无 |
 | `anndata/` | AnnData 官方文档（anndata.scverse.org/en/stable） | Python / anndata | 193 | 0.8 MB | 无 |
+| `scvi-tools/` | scvi-tools 官方文档（docs.scvi-tools.org/en/stable） | Python / 深度生成模型 | 366 | 7.1 MB | 无 |
 
-合计 **856** 篇 markdown。
+合计 **1222** 篇 markdown。
 
 ## 文件规范
 
@@ -72,6 +73,7 @@ python3 make_new_readme.py                 # 重新生成本 README
 - **sc-best-practices**：https://www.sc-best-practices.org/sitemap.xml
 - **scanpy**：https://scanpy.scverse.org/en/stable/searchindex.js
 - **anndata**：https://anndata.scverse.org/en/stable/searchindex.js
+- **scvi-tools**：https://docs.scvi-tools.org/en/stable/searchindex.js
 
 ## 已知问题
 

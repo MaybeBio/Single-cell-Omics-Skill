@@ -1,0 +1,372 @@
+# scvi-tools — Local Mirror
+
+Source: <https://docs.scvi-tools.org/en/stable> — 366 pages.
+
+Numbering follows reading order: overview → user guide → tutorials → developer → API.
+
+- [001](001_index.md) — scvi-tools
+- [002](002_changelog.md) — Release notes
+- [003](003_citation.md) — Citation
+- [004](004_faq.md) — Frequently asked questions
+- [005](005_installation.md) — Installation
+- [006](006_references.md) — Bibliography
+- [007](007_user_guide_models_amortizedlda.md) — Amortized LDA
+- [008](008_user_guide_models_autozi.md) — AUTOZI
+- [009](009_user_guide_models_cellassign.md) — CellAssign
+- [010](010_user_guide_models_contrastivevi.md) — contrastiveVI
+- [011](011_user_guide_models_cytovi.md) — CytoVI
+- [012](012_user_guide_models_decipher.md) — Decipher
+- [013](013_user_guide_models_destvi.md) — DestVI
+- [014](014_user_guide_models_diagvi.md) — DiagVI
+- [015](015_user_guide_models_drvi.md) — DRVI
+- [016](016_user_guide_models_gimvi.md) — gimVI
+- [017](017_user_guide_models_index.md) — Models
+- [018](018_user_guide_models_jointembeddingscvi.md) — Joint-Embedding SCVI
+- [019](019_user_guide_models_linearscvi.md) — LDVAE
+- [020](020_user_guide_models_methylanvi.md) — MethylANVI
+- [021](021_user_guide_models_methylvi.md) — MethylVI
+- [022](022_user_guide_models_mrvi.md) — MrVI
+- [023](023_user_guide_models_multivi.md) — MultiVI
+- [024](024_user_guide_models_peakvi.md) — PeakVI
+- [025](025_user_guide_models_poissonvi.md) — PoissonVI
+- [026](026_user_guide_models_resolvi.md) — ResolVI
+- [027](027_user_guide_models_scanvi.md) — scANVI
+- [028](028_user_guide_models_scar.md) — scAR
+- [029](029_user_guide_models_scbasset.md) — scBasset
+- [030](030_user_guide_models_scvi.md) — scVI
+- [031](031_user_guide_models_scviva.md) — scVIVA
+- [032](032_user_guide_models_solo.md) — Solo
+- [033](033_user_guide_models_stereoscope.md) — Stereoscope
+- [034](034_user_guide_models_sysvi.md) — SysVI
+- [035](035_user_guide_models_tangram.md) — Tangram
+- [036](036_user_guide_models_totalanvi.md) — TotalANVI
+- [037](037_user_guide_models_totalvi.md) — totalVI
+- [038](038_user_guide_models_velovi.md) — VeloVI
+- [039](039_user_guide_models_vivs.md) — VIVS
+- [040](040_user_guide_background_codebase_overview.md) — Overview of the scvi-tools codebase
+- [041](041_user_guide_background_counterfactual_prediction.md) — Counterfactual prediction
+- [042](042_user_guide_background_differential_abundance.md) — Differential Abundance
+- [043](043_user_guide_background_differential_expression.md) — Differential Expression
+- [044](044_user_guide_background_index.md) — Background
+- [045](045_user_guide_background_transfer_learning.md) — Transfer learning
+- [046](046_user_guide_background_variational_inference.md) — Variational Inference
+- [047](047_user_guide_index.md) — User guide
+- [048](048_user_guide_use_case_custom_dataloaders.md) — Train SCVI model with custom dataloaders
+- [049](049_user_guide_use_case_downstream_analysis_tasks.md) — Perform downstream analysis tasks of SCVI models
+- [050](050_user_guide_use_case_hyper_parameters_tuning.md) — Optimize SCVI model with hyperparameter tuning
+- [051](051_user_guide_use_case_index.md) — Use Cases
+- [052](052_user_guide_use_case_llm_assisted_analysis.md) — Using LLM Engines with scvi-tools
+- [053](053_user_guide_use_case_multi_gpu_training.md) — Train SCVI model with multi-GPU support
+- [054](054_user_guide_use_case_saving_and_loading_models.md) — Saving and loading SCVI models
+- [055](055_user_guide_use_case_scvi_criticism.md) — SCVI Criticism
+- [056](056_user_guide_use_case_training_configuration.md) — Training configuration
+- [057](057_user_guide_use_case_using_callbacks.md) — Train SCVI model with callbacks
+- [058](058_tutorials_index.md) — Tutorials
+- [059](059_tutorials_index_atac.md) — ATAC-seq
+- [060](060_tutorials_index_custom_dl.md) — Custom Data Loaders
+- [061](061_tutorials_index_cytometry.md) — Cytometry
+- [062](062_tutorials_index_dev.md) — Development
+- [063](063_tutorials_index_hub.md) — Model hub
+- [064](064_tutorials_index_multimodal.md) — Multimodal
+- [065](065_tutorials_index_r.md) — R Tutorials
+- [066](066_tutorials_index_scbs.md) — scBS-seq
+- [067](067_tutorials_index_scrna.md) — scRNA-seq
+- [068](068_tutorials_index_spatial.md) — Spatial transcriptomics
+- [069](069_tutorials_index_use_cases.md) — Common Modelling Use Cases
+- [070](070_tutorials_notebooks_atac_PeakVI.md) — PeakVI: Analyzing scATACseq data
+- [071](071_tutorials_notebooks_atac_PoissonVI.md) — PoissonVI: Analyzing quantitative scATAC-seq fragment counts
+- [072](072_tutorials_notebooks_atac_scbasset.md) — ScBasset: Analyzing scATACseq data
+- [073](073_tutorials_notebooks_atac_scbasset_batch.md) — scBasset: Batch correction of scATACseq data
+- [074](074_tutorials_notebooks_custom_dl_ann_collection.md) — Train a scVI model using Anncollection dataloader wrapper
+- [075](075_tutorials_notebooks_custom_dl_api_overview_annbatch.md) — Introduction to scvi-tools with Annbatch and Rapids-singlecell
+- [076](076_tutorials_notebooks_custom_dl_lamin.md) — Train a scVI model using Lamin
+- [077](077_tutorials_notebooks_custom_dl_tiledb.md) — Train a scVI model using Census data
+- [078](078_tutorials_notebooks_cytometry_CytoVI_advanced_tutorial.md) — Advanced Tutorial: Multi-Panel Integration and Downstream Analysis with CytoVI
+- [079](079_tutorials_notebooks_cytometry_CytoVI_batch_correction_tutorial.md) — Quick start tutorial for CytoVI
+- [080](080_tutorials_notebooks_dev_data_tutorial.md) — Data handling in scvi-tools
+- [081](081_tutorials_notebooks_dev_model_user_guide.md) — Constructing a high-level model
+- [082](082_tutorials_notebooks_dev_module_user_guide.md) — Constructing a probabilistic module
+- [083](083_tutorials_notebooks_hub_Tahoe100.md) — Use pretrained models of scVI-hub for Tahoe100M
+- [084](084_tutorials_notebooks_hub_cellxgene_census_model.md) — Use pretrained models of scVI-hub for CELLxGENE
+- [085](085_tutorials_notebooks_hub_query_hlca_knn.md) — Querying the Human Lung Cell Atlas
+- [086](086_tutorials_notebooks_hub_scvi_hub_intro_and_download.md) — Using scvi-hub to download pretrained scvi-tools models
+- [087](087_tutorials_notebooks_hub_scvi_hub_upload_and_large_files.md) — Using scvi-hub to upload pretrained scvi-tools models
+- [088](088_tutorials_notebooks_multimodal_DiagVI_spatial_proteomics.md) — Integration of scRNA-seq and spatial proteomics data with DiagVI
+- [089](089_tutorials_notebooks_multimodal_DiagVI_spatial_transcriptomics.md) — Integration of scRNA-seq and spatial transcriptomics data with DiagVI
+- [090](090_tutorials_notebooks_multimodal_MultiVI_tutorial.md) — Joint analysis of paired and unpaired multiomic data with MultiVI
+- [091](091_tutorials_notebooks_multimodal_cite_scrna_integration_w_totalVI.md) — Integration of CITE-seq and scRNA-seq data
+- [092](092_tutorials_notebooks_multimodal_scarches_scvi_tools.md) — Reference mapping with SCVI-Tools
+- [093](093_tutorials_notebooks_multimodal_totalVI.md) — CITE-seq analysis with totalVI
+- [094](094_tutorials_notebooks_multimodal_totalVI_reference_mapping.md) — CITE-seq reference mapping with totalVI
+- [095](095_tutorials_notebooks_multimodal_totalanvi.md) — Semi-supervised CITE-seq analysis with TotalANVI
+- [096](096_tutorials_notebooks_quick_start_api_overview.md) — Introduction to scvi-tools
+- [097](097_tutorials_notebooks_quick_start_data_loading.md) — Data loading and preparation
+- [098](098_tutorials_notebooks_r_DestVI_in_R.md) — Multi-resolution deconvolution of spatial transcriptomics in R
+- [099](099_tutorials_notebooks_r_api_overview_in_R.md) — Introduction to scvi-tools in R
+- [100](100_tutorials_notebooks_r_peakvi_in_R.md) — ATAC-seq analysis in R
+- [101](101_tutorials_notebooks_r_python_in_R.md) — Using Python in R with reticulate
+- [102](102_tutorials_notebooks_r_scvi_in_R.md) — Integrating datasets with scVI in R
+- [103](103_tutorials_notebooks_r_totalvi_in_R.md) — CITE-seq analysis in R
+- [104](104_tutorials_notebooks_scbs_MethylVI_batch.md) — Integrating single-cell methylation data from different scBS-seq experiments with methylVI
+- [105](105_tutorials_notebooks_scrna_AutoZI_tutorial.md) — Identification of zero-inflated genes
+- [106](106_tutorials_notebooks_scrna_DRVI_pipeline.md) — Disentangled representation learning with DRVI
+- [107](107_tutorials_notebooks_scrna_JointEmbeddingSCVI_tutorial.md) — Improving embeddings for low-count cells with JointEmbeddingSCVI
+- [108](108_tutorials_notebooks_scrna_MrVI_tutorial.md) — MrVI Quick Start Tutorial
+- [109](109_tutorials_notebooks_scrna_Tahoe100_mrVI.md) — MrVI analysis over Tahoe100M cells dataset
+- [110](110_tutorials_notebooks_scrna_amortized_lda.md) — Topic Modeling with Amortized LDA
+- [111](111_tutorials_notebooks_scrna_cellassign_tutorial.md) — Annotation with CellAssign
+- [112](112_tutorials_notebooks_scrna_contrastiveVI_tutorial.md) — Isolating perturbation-induced variations with contrastiveVI
+- [113](113_tutorials_notebooks_scrna_decipher_tutorial.md) — Decipher Quick Start Tutorial
+- [114](114_tutorials_notebooks_scrna_harmonization.md) — Atlas-level integration of lung data
+- [115](115_tutorials_notebooks_scrna_linear_decoder.md) — Linearly decoded VAE
+- [116](116_tutorials_notebooks_scrna_scVI_DE_worm.md) — Differential expression on C. elegans data
+- [117](117_tutorials_notebooks_scrna_scanvi_fix.md) — Benchmarking the scANVI fix
+- [118](118_tutorials_notebooks_scrna_seed_labeling.md) — Seed labeling with scANVI
+- [119](119_tutorials_notebooks_scrna_sysVI.md) — Integration of scRNA-seq data with substantial batch effects using sysVI
+- [120](120_tutorials_notebooks_scrna_tabula_muris.md) — Integration and label transfer with Tabula Muris
+- [121](121_tutorials_notebooks_scrna_velovi.md) — Variational inference for RNA velocity with VeloVI
+- [122](122_tutorials_notebooks_spatial_DestVI_tutorial.md) — Multi-resolution deconvolution of spatial transcriptomics
+- [123](123_tutorials_notebooks_spatial_cell2location_lymph_node_spatial_tutorial.md) — Mapping human lymph node cell types to 10X Visium with Cell2location
+- [124](124_tutorials_notebooks_spatial_gimvi_tutorial.md) — Introduction to gimVI
+- [125](125_tutorials_notebooks_spatial_resolVI_tutorial.md) — ResolVI to address noise and biases in spatial transcriptomics
+- [126](126_tutorials_notebooks_spatial_scVIVA_tutorial.md) — scVIVA for representing cells and their environment in spatial transcriptomics
+- [127](127_tutorials_notebooks_spatial_stereoscope_heart_LV_tutorial.md) — Stereoscope applied to left ventricule data
+- [128](128_tutorials_notebooks_spatial_tangram_scvi_tools.md) — Spatial mapping with Tangram
+- [129](129_tutorials_notebooks_use_cases_VIVS_niche_gene_selection.md) — VIVS: identifying genes that depend on the cellular niche
+- [130](130_tutorials_notebooks_use_cases_autotune_scvi.md) — Model hyperparameter tuning with scVI
+- [131](131_tutorials_notebooks_use_cases_interpretability.md) — Using SHAP values and IntegratedGradients for cell type classification interpretability
+- [132](132_tutorials_notebooks_use_cases_minification.md) — Minification
+- [133](133_tutorials_notebooks_use_cases_multiGPU.md) — Train a scVI model using multiGPU
+- [134](134_tutorials_notebooks_use_cases_preprocessing.md) — Preprocessing datasets for analysis with scvi-tools
+- [135](135_developer_code.md) — Contributing code
+- [136](136_developer_index.md) — Developer documentation
+- [137](137_developer_maintenance.md) — Maintenance guide
+- [138](138_api_datasets.md) — Datasets
+- [139](139_api_developer.md) — Developer
+- [140](140_api_index.md) — API
+- [141](141_api_reference_scvi._settings.ScviConfig.md) — scvi._settings.ScviConfig
+- [142](142_api_reference_scvi.autotune.AutotuneExperiment.md) — scvi.autotune.AutotuneExperiment
+- [143](143_api_reference_scvi.autotune.run_autotune.md) — scvi.autotune.run_autotune
+- [144](144_api_reference_scvi.criticism.PosteriorPredictiveCheck.md) — scvi.criticism.PosteriorPredictiveCheck
+- [145](145_api_reference_scvi.criticism.create_criticism_report.md) — scvi.criticism.create_criticism_report
+- [146](146_api_reference_scvi.data.AnnDataManager.md) — scvi.data.AnnDataManager
+- [147](147_api_reference_scvi.data.AnnDataManagerValidationCheck.md) — scvi.data.AnnDataManagerValidationCheck
+- [148](148_api_reference_scvi.data.AnnTorchDataset.md) — scvi.data.AnnTorchDataset
+- [149](149_api_reference_scvi.data.add_dna_sequence.md) — scvi.data.add_dna_sequence
+- [150](150_api_reference_scvi.data.brainlarge_dataset.md) — scvi.data.brainlarge_dataset
+- [151](151_api_reference_scvi.data.breast_cancer_dataset.md) — scvi.data.breast_cancer_dataset
+- [152](152_api_reference_scvi.data.cellxgene.md) — scvi.data.cellxgene
+- [153](153_api_reference_scvi.data.cortex.md) — scvi.data.cortex
+- [154](154_api_reference_scvi.data.dataset_10x.md) — scvi.data.dataset_10x
+- [155](155_api_reference_scvi.data.fields.BaseAnnDataField.md) — scvi.data.fields.BaseAnnDataField
+- [156](156_api_reference_scvi.data.fields.BaseMuDataWrapperClass.md) — scvi.data.fields.BaseMuDataWrapperClass
+- [157](157_api_reference_scvi.data.fields.CategoricalJointObsField.md) — scvi.data.fields.CategoricalJointObsField
+- [158](158_api_reference_scvi.data.fields.CategoricalJointVarField.md) — scvi.data.fields.CategoricalJointVarField
+- [159](159_api_reference_scvi.data.fields.CategoricalObsField.md) — scvi.data.fields.CategoricalObsField
+- [160](160_api_reference_scvi.data.fields.CategoricalVarField.md) — scvi.data.fields.CategoricalVarField
+- [161](161_api_reference_scvi.data.fields.LabelsWithUnlabeledObsField.md) — scvi.data.fields.LabelsWithUnlabeledObsField
+- [162](162_api_reference_scvi.data.fields.LayerField.md) — scvi.data.fields.LayerField
+- [163](163_api_reference_scvi.data.fields.MuDataCategoricalJointObsField.md) — scvi.data.fields.MuDataCategoricalJointObsField
+- [164](164_api_reference_scvi.data.fields.MuDataCategoricalJointVarField.md) — scvi.data.fields.MuDataCategoricalJointVarField
+- [165](165_api_reference_scvi.data.fields.MuDataCategoricalObsField.md) — scvi.data.fields.MuDataCategoricalObsField
+- [166](166_api_reference_scvi.data.fields.MuDataCategoricalVarField.md) — scvi.data.fields.MuDataCategoricalVarField
+- [167](167_api_reference_scvi.data.fields.MuDataLayerField.md) — scvi.data.fields.MuDataLayerField
+- [168](168_api_reference_scvi.data.fields.MuDataNumericalJointObsField.md) — scvi.data.fields.MuDataNumericalJointObsField
+- [169](169_api_reference_scvi.data.fields.MuDataNumericalJointVarField.md) — scvi.data.fields.MuDataNumericalJointVarField
+- [170](170_api_reference_scvi.data.fields.MuDataNumericalObsField.md) — scvi.data.fields.MuDataNumericalObsField
+- [171](171_api_reference_scvi.data.fields.MuDataNumericalVarField.md) — scvi.data.fields.MuDataNumericalVarField
+- [172](172_api_reference_scvi.data.fields.MuDataObsmField.md) — scvi.data.fields.MuDataObsmField
+- [173](173_api_reference_scvi.data.fields.MuDataProteinLayerField.md) — scvi.data.fields.MuDataProteinLayerField
+- [174](174_api_reference_scvi.data.fields.MuDataVarmField.md) — scvi.data.fields.MuDataVarmField
+- [175](175_api_reference_scvi.data.fields.MuDataWrapper.md) — scvi.data.fields.MuDataWrapper
+- [176](176_api_reference_scvi.data.fields.NumericalJointObsField.md) — scvi.data.fields.NumericalJointObsField
+- [177](177_api_reference_scvi.data.fields.NumericalJointVarField.md) — scvi.data.fields.NumericalJointVarField
+- [178](178_api_reference_scvi.data.fields.ObsmField.md) — scvi.data.fields.ObsmField
+- [179](179_api_reference_scvi.data.fields.ProteinObsmField.md) — scvi.data.fields.ProteinObsmField
+- [180](180_api_reference_scvi.data.fields.StringUnsField.md) — scvi.data.fields.StringUnsField
+- [181](181_api_reference_scvi.data.fields.VarmField.md) — scvi.data.fields.VarmField
+- [182](182_api_reference_scvi.data.frontalcortex_dropseq.md) — scvi.data.frontalcortex_dropseq
+- [183](183_api_reference_scvi.data.heart_cell_atlas_subsampled.md) — scvi.data.heart_cell_atlas_subsampled
+- [184](184_api_reference_scvi.data.mouse_ob_dataset.md) — scvi.data.mouse_ob_dataset
+- [185](185_api_reference_scvi.data.organize_cite_seq_10x.md) — scvi.data.organize_cite_seq_10x
+- [186](186_api_reference_scvi.data.organize_multiome_anndatas.md) — scvi.data.organize_multiome_anndatas
+- [187](187_api_reference_scvi.data.pbmc_dataset.md) — scvi.data.pbmc_dataset
+- [188](188_api_reference_scvi.data.pbmc_seurat_v4_cite_seq.md) — scvi.data.pbmc_seurat_v4_cite_seq
+- [189](189_api_reference_scvi.data.pbmcs_10x_cite_seq.md) — scvi.data.pbmcs_10x_cite_seq
+- [190](190_api_reference_scvi.data.poisson_gene_selection.md) — scvi.data.poisson_gene_selection
+- [191](191_api_reference_scvi.data.prefrontalcortex_starmap.md) — scvi.data.prefrontalcortex_starmap
+- [192](192_api_reference_scvi.data.purified_pbmc_dataset.md) — scvi.data.purified_pbmc_dataset
+- [193](193_api_reference_scvi.data.read_10x_atac.md) — scvi.data.read_10x_atac
+- [194](194_api_reference_scvi.data.read_10x_multiome.md) — scvi.data.read_10x_multiome
+- [195](195_api_reference_scvi.data.read_csv.md) — scvi.data.read_csv
+- [196](196_api_reference_scvi.data.read_h5ad.md) — scvi.data.read_h5ad
+- [197](197_api_reference_scvi.data.read_loom.md) — scvi.data.read_loom
+- [198](198_api_reference_scvi.data.read_text.md) — scvi.data.read_text
+- [199](199_api_reference_scvi.data.reads_to_fragments.md) — scvi.data.reads_to_fragments
+- [200](200_api_reference_scvi.data.retina.md) — scvi.data.retina
+- [201](201_api_reference_scvi.data.smfish.md) — scvi.data.smfish
+- [202](202_api_reference_scvi.data.spleen_lymph_cite_seq.md) — scvi.data.spleen_lymph_cite_seq
+- [203](203_api_reference_scvi.data.synthetic_iid.md) — scvi.data.synthetic_iid
+- [204](204_api_reference_scvi.dataloaders.AnnDataLoader.md) — scvi.dataloaders.AnnDataLoader
+- [205](205_api_reference_scvi.dataloaders.AnnbatchDataModule.md) — scvi.dataloaders.AnnbatchDataModule
+- [206](206_api_reference_scvi.dataloaders.BatchDistributedSampler.md) — scvi.dataloaders.BatchDistributedSampler
+- [207](207_api_reference_scvi.dataloaders.CollectionAdapter.md) — scvi.dataloaders.CollectionAdapter
+- [208](208_api_reference_scvi.dataloaders.ConcatDataLoader.md) — scvi.dataloaders.ConcatDataLoader
+- [209](209_api_reference_scvi.dataloaders.DataSplitter.md) — scvi.dataloaders.DataSplitter
+- [210](210_api_reference_scvi.dataloaders.MappedCollectionDataModule.md) — scvi.dataloaders.MappedCollectionDataModule
+- [211](211_api_reference_scvi.dataloaders.SemiSupervisedDataLoader.md) — scvi.dataloaders.SemiSupervisedDataLoader
+- [212](212_api_reference_scvi.dataloaders.SemiSupervisedDataSplitter.md) — scvi.dataloaders.SemiSupervisedDataSplitter
+- [213](213_api_reference_scvi.dataloaders.TileDBDataModule.md) — scvi.dataloaders.TileDBDataModule
+- [214](214_api_reference_scvi.distributions.BetaBinomial.md) — scvi.distributions.BetaBinomial
+- [215](215_api_reference_scvi.distributions.Log1pNormal.md) — scvi.distributions.Log1pNormal
+- [216](216_api_reference_scvi.distributions.NegativeBinomial.md) — scvi.distributions.NegativeBinomial
+- [217](217_api_reference_scvi.distributions.NegativeBinomialMixture.md) — scvi.distributions.NegativeBinomialMixture
+- [218](218_api_reference_scvi.distributions.Normal.md) — scvi.distributions.Normal
+- [219](219_api_reference_scvi.distributions.Poisson.md) — scvi.distributions.Poisson
+- [220](220_api_reference_scvi.distributions.ZeroInflatedGamma.md) — scvi.distributions.ZeroInflatedGamma
+- [221](221_api_reference_scvi.distributions.ZeroInflatedLogNormal.md) — scvi.distributions.ZeroInflatedLogNormal
+- [222](222_api_reference_scvi.distributions.ZeroInflatedNegativeBinomial.md) — scvi.distributions.ZeroInflatedNegativeBinomial
+- [223](223_api_reference_scvi.external.CYTOVI.md) — scvi.external.CYTOVI
+- [224](224_api_reference_scvi.external.CellAssign.md) — scvi.external.CellAssign
+- [225](225_api_reference_scvi.external.ContrastiveVI.md) — scvi.external.ContrastiveVI
+- [226](226_api_reference_scvi.external.DIAGVI.md) — scvi.external.DIAGVI
+- [227](227_api_reference_scvi.external.DRVI.md) — scvi.external.DRVI
+- [228](228_api_reference_scvi.external.Decipher.md) — scvi.external.Decipher
+- [229](229_api_reference_scvi.external.GIMVI.md) — scvi.external.GIMVI
+- [230](230_api_reference_scvi.external.JointEmbeddingSCVI.md) — scvi.external.JointEmbeddingSCVI
+- [231](231_api_reference_scvi.external.JointEmbeddingVAE.md) — scvi.external.JointEmbeddingVAE
+- [232](232_api_reference_scvi.external.METHYLANVI.md) — scvi.external.METHYLANVI
+- [233](233_api_reference_scvi.external.METHYLVI.md) — scvi.external.METHYLVI
+- [234](234_api_reference_scvi.external.MRVI.md) — scvi.external.MRVI
+- [235](235_api_reference_scvi.external.POISSONVI.md) — scvi.external.POISSONVI
+- [236](236_api_reference_scvi.external.RESOLVI.md) — scvi.external.RESOLVI
+- [237](237_api_reference_scvi.external.RNAStereoscope.md) — scvi.external.RNAStereoscope
+- [238](238_api_reference_scvi.external.SCAR.md) — scvi.external.SCAR
+- [239](239_api_reference_scvi.external.SCBASSET.md) — scvi.external.SCBASSET
+- [240](240_api_reference_scvi.external.SCVIVA.md) — scvi.external.SCVIVA
+- [241](241_api_reference_scvi.external.SOLO.md) — scvi.external.SOLO
+- [242](242_api_reference_scvi.external.SpatialStereoscope.md) — scvi.external.SpatialStereoscope
+- [243](243_api_reference_scvi.external.SysVI.md) — scvi.external.SysVI
+- [244](244_api_reference_scvi.external.TOTALANVI.md) — scvi.external.TOTALANVI
+- [245](245_api_reference_scvi.external.Tangram.md) — scvi.external.Tangram
+- [246](246_api_reference_scvi.external.VELOVI.md) — scvi.external.VELOVI
+- [247](247_api_reference_scvi.external.VIVS.md) — scvi.external.VIVS
+- [248](248_api_reference_scvi.external.cellassign.CellAssignModule.md) — scvi.external.cellassign.CellAssignModule
+- [249](249_api_reference_scvi.external.contrastivevi.ContrastiveDataLoader.md) — scvi.external.contrastivevi.ContrastiveDataLoader
+- [250](250_api_reference_scvi.external.contrastivevi.ContrastiveDataSplitter.md) — scvi.external.contrastivevi.ContrastiveDataSplitter
+- [251](251_api_reference_scvi.external.contrastivevi.ContrastiveVAE.md) — scvi.external.contrastivevi.ContrastiveVAE
+- [252](252_api_reference_scvi.external.cytovi.CytoVAE.md) — scvi.external.cytovi.CytoVAE
+- [253](253_api_reference_scvi.external.decipher.DecipherPyroModule.md) — scvi.external.decipher.DecipherPyroModule
+- [254](254_api_reference_scvi.external.decipher._trainingplan.DecipherTrainingPlan.md) — scvi.external.decipher._trainingplan.DecipherTrainingPlan
+- [255](255_api_reference_scvi.external.decipher.utils.Trajectory.md) — scvi.external.decipher.utils.Trajectory
+- [256](256_api_reference_scvi.external.diagvi.DIAGVAE.md) — scvi.external.diagvi.DIAGVAE
+- [257](257_api_reference_scvi.external.drvi.DRVIModule.md) — scvi.external.drvi.DRVIModule
+- [258](258_api_reference_scvi.external.drvi.DecoderDRVI.md) — scvi.external.drvi.DecoderDRVI
+- [259](259_api_reference_scvi.external.drvi.LogNegativeBinomial.md) — scvi.external.drvi.LogNegativeBinomial
+- [260](260_api_reference_scvi.external.drvi.SplitFCLayers.md) — scvi.external.drvi.SplitFCLayers
+- [261](261_api_reference_scvi.external.drvi.StackedLinearLayer.md) — scvi.external.drvi.StackedLinearLayer
+- [262](262_api_reference_scvi.external.gimvi.JVAE.md) — scvi.external.gimvi.JVAE
+- [263](263_api_reference_scvi.external.gimvi._task.CyclicMultiDataLoader.md) — scvi.external.gimvi._task.CyclicMultiDataLoader
+- [264](264_api_reference_scvi.external.gimvi._task.GIMVITrainingPlan.md) — scvi.external.gimvi._task.GIMVITrainingPlan
+- [265](265_api_reference_scvi.external.methylvi.BSSeqMixin.md) — scvi.external.methylvi.BSSeqMixin
+- [266](266_api_reference_scvi.external.methylvi.BSSeqModuleMixin.md) — scvi.external.methylvi.BSSeqModuleMixin
+- [267](267_api_reference_scvi.external.methylvi.DecoderMETHYLVI.md) — scvi.external.methylvi.DecoderMETHYLVI
+- [268](268_api_reference_scvi.external.methylvi.METHYLANVAE.md) — scvi.external.methylvi.METHYLANVAE
+- [269](269_api_reference_scvi.external.methylvi.METHYLVAE.md) — scvi.external.methylvi.METHYLVAE
+- [270](270_api_reference_scvi.external.mrvi.MRVAE.md) — scvi.external.mrvi.MRVAE
+- [271](271_api_reference_scvi.external.mrvi._types.MRVIReduction.md) — scvi.external.mrvi._types.MRVIReduction
+- [272](272_api_reference_scvi.external.resolvi.RESOLVAE.md) — scvi.external.resolvi.RESOLVAE
+- [273](273_api_reference_scvi.external.scbasset.ScBassetModule.md) — scvi.external.scbasset.ScBassetModule
+- [274](274_api_reference_scvi.external.scviva.NicheLossOutput.md) — scvi.external.scviva.NicheLossOutput
+- [275](275_api_reference_scvi.external.scviva.differential_expression.DifferentialExpressionResults.md) — scvi.external.scviva.differential_expression.DifferentialExpressionResults
+- [276](276_api_reference_scvi.external.scviva.nicheVAE.md) — scvi.external.scviva.nicheVAE
+- [277](277_api_reference_scvi.external.stereoscope.RNADeconv.md) — scvi.external.stereoscope.RNADeconv
+- [278](278_api_reference_scvi.external.stereoscope.SpatialDeconv.md) — scvi.external.stereoscope.SpatialDeconv
+- [279](279_api_reference_scvi.external.sysvi.SysVAE.md) — scvi.external.sysvi.SysVAE
+- [280](280_api_reference_scvi.external.tangram.TangramMapper.md) — scvi.external.tangram.TangramMapper
+- [281](281_api_reference_scvi.external.totalanvi.TOTALANVAE.md) — scvi.external.totalanvi.TOTALANVAE
+- [282](282_api_reference_scvi.external.velovi.VELOVAE.md) — scvi.external.velovi.VELOVAE
+- [283](283_api_reference_scvi.hub.HubMetadata.md) — scvi.hub.HubMetadata
+- [284](284_api_reference_scvi.hub.HubModel.md) — scvi.hub.HubModel
+- [285](285_api_reference_scvi.hub.HubModelCardHelper.md) — scvi.hub.HubModelCardHelper
+- [286](286_api_reference_scvi.model.AUTOZI.md) — scvi.model.AUTOZI
+- [287](287_api_reference_scvi.model.AmortizedLDA.md) — scvi.model.AmortizedLDA
+- [288](288_api_reference_scvi.model.CondSCVI.md) — scvi.model.CondSCVI
+- [289](289_api_reference_scvi.model.DestVI.md) — scvi.model.DestVI
+- [290](290_api_reference_scvi.model.LinearSCVI.md) — scvi.model.LinearSCVI
+- [291](291_api_reference_scvi.model.MULTIVI.md) — scvi.model.MULTIVI
+- [292](292_api_reference_scvi.model.PEAKVI.md) — scvi.model.PEAKVI
+- [293](293_api_reference_scvi.model.SCANVI.md) — scvi.model.SCANVI
+- [294](294_api_reference_scvi.model.SCVI.md) — scvi.model.SCVI
+- [295](295_api_reference_scvi.model.TOTALVI.md) — scvi.model.TOTALVI
+- [296](296_api_reference_scvi.model.base.ArchesMixin.md) — scvi.model.base.ArchesMixin
+- [297](297_api_reference_scvi.model.base.BaseMinifiedModeModelClass.md) — scvi.model.base.BaseMinifiedModeModelClass
+- [298](298_api_reference_scvi.model.base.BaseModelClass.md) — scvi.model.base.BaseModelClass
+- [299](299_api_reference_scvi.model.base.DifferentialComputation.md) — scvi.model.base.DifferentialComputation
+- [300](300_api_reference_scvi.model.base.EmbeddingMixin.md) — scvi.model.base.EmbeddingMixin
+- [301](301_api_reference_scvi.model.base.PyroJitGuideWarmup.md) — scvi.model.base.PyroJitGuideWarmup
+- [302](302_api_reference_scvi.model.base.PyroModelGuideWarmup.md) — scvi.model.base.PyroModelGuideWarmup
+- [303](303_api_reference_scvi.model.base.PyroSampleMixin.md) — scvi.model.base.PyroSampleMixin
+- [304](304_api_reference_scvi.model.base.PyroSviTrainMixin.md) — scvi.model.base.PyroSviTrainMixin
+- [305](305_api_reference_scvi.model.base.RNASeqMixin.md) — scvi.model.base.RNASeqMixin
+- [306](306_api_reference_scvi.model.base.SemisupervisedTrainingMixin.md) — scvi.model.base.SemisupervisedTrainingMixin
+- [307](307_api_reference_scvi.model.base.UnsupervisedTrainingMixin.md) — scvi.model.base.UnsupervisedTrainingMixin
+- [308](308_api_reference_scvi.model.base.VAEMixin.md) — scvi.model.base.VAEMixin
+- [309](309_api_reference_scvi.model.get_max_epochs_heuristic.md) — scvi.model.get_max_epochs_heuristic
+- [310](310_api_reference_scvi.model.mlxSCVI.md) — scvi.model.mlxSCVI
+- [311](311_api_reference_scvi.model.utils.get_minified_adata_scrna.md) — scvi.model.utils.get_minified_adata_scrna
+- [312](312_api_reference_scvi.module.AmortizedLDAPyroModule.md) — scvi.module.AmortizedLDAPyroModule
+- [313](313_api_reference_scvi.module.AutoZIVAE.md) — scvi.module.AutoZIVAE
+- [314](314_api_reference_scvi.module.Classifier.md) — scvi.module.Classifier
+- [315](315_api_reference_scvi.module.LDVAE.md) — scvi.module.LDVAE
+- [316](316_api_reference_scvi.module.MRDeconv.md) — scvi.module.MRDeconv
+- [317](317_api_reference_scvi.module.MULTIVAE.md) — scvi.module.MULTIVAE
+- [318](318_api_reference_scvi.module.PEAKVAE.md) — scvi.module.PEAKVAE
+- [319](319_api_reference_scvi.module.SCANVAE.md) — scvi.module.SCANVAE
+- [320](320_api_reference_scvi.module.TOTALVAE.md) — scvi.module.TOTALVAE
+- [321](321_api_reference_scvi.module.VAE.md) — scvi.module.VAE
+- [322](322_api_reference_scvi.module.VAEC.md) — scvi.module.VAEC
+- [323](323_api_reference_scvi.module.base.BaseMinifiedModeModuleClass.md) — scvi.module.base.BaseMinifiedModeModuleClass
+- [324](324_api_reference_scvi.module.base.BaseModuleClass.md) — scvi.module.base.BaseModuleClass
+- [325](325_api_reference_scvi.module.base.EmbeddingModuleMixin.md) — scvi.module.base.EmbeddingModuleMixin
+- [326](326_api_reference_scvi.module.base.LossOutput.md) — scvi.module.base.LossOutput
+- [327](327_api_reference_scvi.module.base.PyroBaseModuleClass.md) — scvi.module.base.PyroBaseModuleClass
+- [328](328_api_reference_scvi.module.base.SupervisedModuleClass.md) — scvi.module.base.SupervisedModuleClass
+- [329](329_api_reference_scvi.module.base.auto_move_data.md) — scvi.module.base.auto_move_data
+- [330](330_api_reference_scvi.nn.Decoder.md) — scvi.nn.Decoder
+- [331](331_api_reference_scvi.nn.DecoderSCVI.md) — scvi.nn.DecoderSCVI
+- [332](332_api_reference_scvi.nn.DecoderTOTALVI.md) — scvi.nn.DecoderTOTALVI
+- [333](333_api_reference_scvi.nn.Embedding.md) — scvi.nn.Embedding
+- [334](334_api_reference_scvi.nn.Encoder.md) — scvi.nn.Encoder
+- [335](335_api_reference_scvi.nn.EncoderTOTALVI.md) — scvi.nn.EncoderTOTALVI
+- [336](336_api_reference_scvi.nn.FCLayers.md) — scvi.nn.FCLayers
+- [337](337_api_reference_scvi.nn.LinearDecoderSCVI.md) — scvi.nn.LinearDecoderSCVI
+- [338](338_api_reference_scvi.nn.MultiDecoder.md) — scvi.nn.MultiDecoder
+- [339](339_api_reference_scvi.nn.MultiEncoder.md) — scvi.nn.MultiEncoder
+- [340](340_api_reference_scvi.nn.one_hot.md) — scvi.nn.one_hot
+- [341](341_api_reference_scvi.train.AdversarialTrainingPlan.md) — scvi.train.AdversarialTrainingPlan
+- [342](342_api_reference_scvi.train.AdversarialTrainingPlanConfig.md) — scvi.train.AdversarialTrainingPlanConfig
+- [343](343_api_reference_scvi.train.ClassifierTrainingPlan.md) — scvi.train.ClassifierTrainingPlan
+- [344](344_api_reference_scvi.train.ClassifierTrainingPlanConfig.md) — scvi.train.ClassifierTrainingPlanConfig
+- [345](345_api_reference_scvi.train.KwargsConfig.md) — scvi.train.KwargsConfig
+- [346](346_api_reference_scvi.train.LoudEarlyStopping.md) — scvi.train.LoudEarlyStopping
+- [347](347_api_reference_scvi.train.LowLevelPyroTrainingPlan.md) — scvi.train.LowLevelPyroTrainingPlan
+- [348](348_api_reference_scvi.train.LowLevelPyroTrainingPlanConfig.md) — scvi.train.LowLevelPyroTrainingPlanConfig
+- [349](349_api_reference_scvi.train.PyroTrainingPlan.md) — scvi.train.PyroTrainingPlan
+- [350](350_api_reference_scvi.train.PyroTrainingPlanConfig.md) — scvi.train.PyroTrainingPlanConfig
+- [351](351_api_reference_scvi.train.SaveCheckpoint.md) — scvi.train.SaveCheckpoint
+- [352](352_api_reference_scvi.train.ScibCallback.md) — scvi.train.ScibCallback
+- [353](353_api_reference_scvi.train.SemiSupervisedAdversarialTrainingPlan.md) — scvi.train.SemiSupervisedAdversarialTrainingPlan
+- [354](354_api_reference_scvi.train.SemiSupervisedAdversarialTrainingPlanConfig.md) — scvi.train.SemiSupervisedAdversarialTrainingPlanConfig
+- [355](355_api_reference_scvi.train.SemiSupervisedTrainingPlan.md) — scvi.train.SemiSupervisedTrainingPlan
+- [356](356_api_reference_scvi.train.SemiSupervisedTrainingPlanConfig.md) — scvi.train.SemiSupervisedTrainingPlanConfig
+- [357](357_api_reference_scvi.train.TrainRunner.md) — scvi.train.TrainRunner
+- [358](358_api_reference_scvi.train.Trainer.md) — scvi.train.Trainer
+- [359](359_api_reference_scvi.train.TrainerConfig.md) — scvi.train.TrainerConfig
+- [360](360_api_reference_scvi.train.TrainingPlan.md) — scvi.train.TrainingPlan
+- [361](361_api_reference_scvi.train.TrainingPlanConfig.md) — scvi.train.TrainingPlanConfig
+- [362](362_api_reference_scvi.train._metrics.ElboMetric.md) — scvi.train._metrics.ElboMetric
+- [363](363_api_reference_scvi.utils.attrdict.md) — scvi.utils.attrdict
+- [364](364_api_reference_scvi.utils.setup_anndata_dsp.md) — scvi.utils.setup_anndata_dsp
+- [365](365_api_reference_scvi.utils.track.md) — scvi.utils.track
+- [366](366_api_user.md) — User

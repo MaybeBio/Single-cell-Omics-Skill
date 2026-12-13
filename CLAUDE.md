@@ -9,7 +9,7 @@ A coding-first single-cell multi-omics **agent skill plus its documentation corp
 Three layers:
 
 1. **Skill (repository root)** — `SKILL.md` + `modules/` + `templates/` + `reference/` + `appendix/` + `glossary.md` / `patterns.md` / `cheatsheet.md`. This is version 2; v1 (chapter-style) was released and is not in the working tree.
-2. **Documentation corpus (`manuals/`)** — numbered markdown mirrors of four official doc sites (Seurat 300, sc-best-practices 53, Scanpy 310, AnnData 193 pages) plus six community tool catalogs (seandavi, mdozmorov scRNA/scATAC/scHiC, crazyhottommy scRNA/spatial).
+2. **Documentation corpus (`manuals/`)** — numbered markdown mirrors of five official doc sites (Seurat 300, sc-best-practices 53, Scanpy 310, AnnData 193, scvi-tools 366 pages) plus six community tool catalogs (seandavi, mdozmorov scRNA/scATAC/scHiC, crazyhottommy scRNA/spatial).
 3. **Tooling (`tools/`)** — scripts that fetch/refresh the mirrors, verify them, and regenerate `manuals/README.md`.
 
 The mirrored pages are read-only snapshots: their code examples reference datasets that are not included, so they cannot be executed here.
@@ -39,6 +39,7 @@ Module numbering maps to the analysis pipeline: m01 data/IO → m02 QC → m03 n
 | `manuals/sc-best-practices/` | sc-best-practices.org | 53 |
 | `manuals/scanpy/` | scanpy.scverse.org/en/stable | 310 |
 | `manuals/anndata/` | anndata.scverse.org/en/stable | 193 |
+| `manuals/scvi-tools/` | docs.scvi-tools.org/en/stable | 366 |
 
 Each mirrored folder holds `NNN_<slug>.md` (title + `> Source: <url>` + body), `_INDEX.md`, `_MANIFEST.tsv`, `_SITEMAP.tsv`, and provenance (`_sitemap.xml` or `_searchindex.js`). Community catalogs sit beside them: `seandavi_awesome-single-cell_README.md`, `scRNA-seq/` (2), `scATAC-seq/`, `scHiC/`, `spatial_omics/`.
 

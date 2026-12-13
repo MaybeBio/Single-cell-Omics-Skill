@@ -50,6 +50,12 @@ SITES = {
         "mode": "searchindex",
         "searchindex": "https://anndata.scverse.org/en/stable/searchindex.js",
     },
+    "scvi-tools": {
+        "base": "https://docs.scvi-tools.org/en/stable",
+        "sitemap": "https://docs.scvi-tools.org/sitemap.xml",
+        "mode": "searchindex",
+        "searchindex": "https://docs.scvi-tools.org/en/stable/searchindex.js",
+    },
 }
 
 MAIN_SELECTORS = ["article.bd-article", "main#main-content", "main",

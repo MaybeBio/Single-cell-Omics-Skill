@@ -35,6 +35,10 @@ load → QC(per sample) → doublets → normalize → HVG → PCA
 | Proportions | scCODA / propeller |
 | Fast integration | Harmony |
 | Counts integration, GPU | scVI/scANVI |
+| Semi-supervised labels | scANVI (`from_scvi_model`) |
+| RNA+ADT (deep model) | totalVI |
+| RNA+ATAC (deep model) | MultiVI |
+| Model-based DE | `model.differential_expression(groupby=)` |
 | Reference → query | ingest / scArches / MapQuery |
 | Paired RNA+ADT | totalVI / WNN |
 | Unpaired RNA+ATAC | GLUE |
